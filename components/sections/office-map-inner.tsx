@@ -9,7 +9,7 @@ const offices = [
   {
     name: 'Mumbai Office',
     position: [19.076, 72.8777] as [number, number],
-    address: '309, Crescent Business Square, Khairani Rd, Saki Naka, Mumbai 400072',
+    address: '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra 400072',
   },
 ]
 

@@ -125,7 +125,7 @@ export function Footer() {
               </p>
               <p>
                 <span className="block text-white font-medium">Mumbai Office</span>
-                309, Crescent Business Square, Khairani Rd, Saki Naka, Mumbai, Maharashtra
+                205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra
                 400072
               </p>
             </div>

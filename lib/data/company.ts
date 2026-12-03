@@ -55,7 +55,7 @@ export const company: CompanyData = {
     {
       city: 'Mumbai',
       address:
-        '309, Crescent Business Square, Khairani Rd, Saki Naka, Mumbai, Maharashtra 400072',
+        '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra 400072',
     },
   ],
   stats: {

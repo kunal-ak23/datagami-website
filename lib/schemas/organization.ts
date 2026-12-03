@@ -13,7 +13,7 @@ export const organizationSchema = {
   address: [
     {
       '@type': 'PostalAddress',
-      streetAddress: '309, Crescent Business Square, Khairani Rd, Saki Naka',
+      streetAddress: '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East',
       addressLocality: 'Mumbai',
       addressRegion: 'Maharashtra',
       postalCode: '400072',
@@ -63,7 +63,7 @@ export const localBusinessSchemas = [
     email: 'query@datagami.in',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '309, Crescent Business Square, Khairani Rd, Saki Naka',
+      streetAddress: '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East',
       addressLocality: 'Mumbai',
       addressRegion: 'Maharashtra',
       postalCode: '400072',

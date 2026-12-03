@@ -59,7 +59,7 @@ const aboutFaqs = [
   },
   {
     question: "Where are Datagami's offices located?",
-    answer: "Datagami's office is in Mumbai (309, Crescent Business Square, Saki Naka), serving universities and businesses across India.",
+    answer: "Datagami's office is in Mumbai (205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra 400072), serving universities and businesses across India.",
   },
   {
     question: "What is Datagami's mission?",
