@@ -22,7 +22,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <ol className="flex items-center gap-1 text-sm text-muted-brand">
+      <ol className="flex flex-wrap items-center gap-1 text-sm text-muted-brand">
         {items.map((item, i) => {
           const isLast = i === items.length - 1
 

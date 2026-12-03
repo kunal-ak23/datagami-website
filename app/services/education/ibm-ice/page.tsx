@@ -170,14 +170,14 @@ export default function IBMICEPage() {
         stats={heroStats}
         ctaText="Partner With Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-ibm-ice.png"
+        backgroundImage="/images/hero/hero-ibm-ice.jpg"
         logoSrc="/images/ibm-ice/logo.jpg"
         logoAlt="IBM Innovation Centre for Education"
         align="center"
       />
 
       {/* The skill gap */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -231,7 +231,7 @@ export default function IBMICEPage() {
       </section>
 
       {/* Integrated into any degree */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader title="Integrated into your degree programs" description="IBM ICE specialisations are embedded into existing graduate and postgraduate programs, in collaboration with your institution." />
@@ -323,7 +323,7 @@ export default function IBMICEPage() {
       </section>
 
       {/* Future-Ready PBL Framework */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -367,7 +367,7 @@ export default function IBMICEPage() {
       </section>
 
       {/* IBM Digital Badges */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             <FadeIn>
@@ -421,7 +421,7 @@ export default function IBMICEPage() {
       </section>
 
       {/* Success stories & placements */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader title="Success stories & placements" description="Industry has welcomed ICE students with record placements across MNCs, R&D organisations, ISVs and start-ups." />

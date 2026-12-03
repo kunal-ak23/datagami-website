@@ -120,7 +120,7 @@ export default function AIFinancialEngineeringPage() {
         stats={heroStats}
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.png"
+        backgroundImage="/images/hero/hero-techlearn.jpg"
       />
 
       {/* Integrate band */}
@@ -168,7 +168,7 @@ export default function AIFinancialEngineeringPage() {
       </section>
 
       {/* Journey */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader title="The learning journey" description="Each stage builds on prior knowledge — from foundations to a deployable capstone." />
@@ -188,7 +188,7 @@ export default function AIFinancialEngineeringPage() {
       </section>
 
       {/* Where freshers start */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader title="Where freshers start" description="Entry-level roles a graduate can target straight out of the program — across analytics, quant, risk, AI and FinTech, at banks, NBFCs, funds and product companies." />

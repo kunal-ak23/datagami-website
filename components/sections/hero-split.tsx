@@ -52,7 +52,7 @@ export function HeroSplit({
             </p>
             <Link
               href={ctaHref}
-              className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-8 py-3 rounded-full font-semibold cursor-pointer hover:bg-[#1A1A1A]/90 transition-colors"
+              className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-8 py-3 font-semibold cursor-pointer hover:bg-[#1A1A1A]/90 transition-colors"
             >
               {ctaText}
               <ArrowRight className="size-5" />
@@ -80,7 +80,7 @@ export function HeroSplit({
               </h3>
               <Link
                 href={floatingCard.ctaHref}
-                className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-6 py-2.5 rounded-full text-sm font-semibold cursor-pointer hover:bg-[#1A1A1A]/90 transition-colors"
+                className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-6 py-2.5 text-sm font-semibold cursor-pointer hover:bg-[#1A1A1A]/90 transition-colors"
               >
                 {floatingCard.ctaText}
                 <ArrowRight className="size-4" />

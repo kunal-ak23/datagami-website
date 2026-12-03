@@ -71,7 +71,7 @@ export default function StudentPlacementPage() {
       <HeroFull
         heading={studentPlacement.name}
         subtitle={studentPlacement.description}
-        backgroundImage="/images/hero/hero-student-placement.png"
+        backgroundImage="/images/hero/hero-student-placement.jpg"
       />
 
       {/* What We Do */}
@@ -104,7 +104,7 @@ export default function StudentPlacementPage() {
       </section>
 
       {/* Our Process */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader

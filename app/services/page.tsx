@@ -44,7 +44,7 @@ export default function ServicesPage() {
       <HeroFull
         heading="Our Solutions"
         subtitle="Explore our comprehensive range of education programs, enterprise products, and professional services"
-        backgroundImage="/images/hero/hero-services.png"
+        backgroundImage="/images/hero/hero-services.jpg"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

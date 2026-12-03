@@ -232,7 +232,7 @@ dev compiles clean; HTTP 200.
 
 ---
 
-# Current Task — Replace FinLEARN with AAFM programs (AWAITING APPROVAL)
+# Done — Replace FinLEARN with AAFM programs (PR 16)
 
 ## Goal
 FinLEARN is discontinued. Replace it with the AAFM India partnership and its four degree programs.
@@ -306,3 +306,76 @@ centre image. Compress before use. The existing AAFM logo moves into this folder
 - Five pages work in light and dark mode, on phone and desktop
 - Old URLs redirect; a search finds FinLEARN only in history, redirects and archived docs
 - Build passes and the pages are checked in a browser
+
+---
+
+# Current Task — Website revamp: "The Academic Partner" (THEME APPROVED)
+
+## Goal
+Give Datagami a personality people remember, without changing what it sells.
+Readers: university leaders first, then businesses and students.
+Tech stack, hosting, login, URLs and database do not change, except for contact messages (below).
+
+## Owner decisions
+- Theme approved. Existing words, facts, links and section order stay unchanged on every page.
+- The moving logo carousel stays.
+- The Voice, Pages content changes, Degree Explorer and contact-message database are NOT in scope.
+
+## What is wrong now
+- Nearly every page has the same dark banner, centred heading and grid of similar cards.
+- Banner photos are so faint on the main pages that they look like black boxes.
+- Copy is generic ("Transforming Higher Education Through Innovation").
+- Content fades in late, so pages can look blank at first.
+- The gallery's first items show the Datagami logo instead of photos.
+- EduDron, Short-Term Courses and Enterprise pages are about 19,000–21,000 pixels long on a phone.
+- The contact page is 14 pixels too wide on a phone.
+- The contact form opens the visitor's email app; it does not send a message itself.
+- 50 images are over 800 KB (80 MB in total).
+
+## The idea
+Datagami should feel like a trusted academic partner: serious, clear and confident. The owner rejected
+origami and craft imagery as not serious enough for education. Personality comes from real academic
+substance: curricula, semesters, labs, partners and named people.
+
+## Look
+- White and soft ivory, charcoal, restrained gold. Keep the current fonts and dark mode.
+- Straight edges, fine rules, generous space, clear photographs. No paper props, jokes or tilted notes.
+- One signature feature: a Degree Explorer that shows what students learn, semester by semester.
+- Motion is small and useful. Content is visible without animation.
+
+## Voice
+Confident, plain and specific. Home: "Degrees designed for the working world."
+No invented facts, numbers, quotes or founder stories.
+
+## Pages
+| Group | Change |
+|---|---|
+| Home | Degree Explorer, clear paths by visitor type, real proof, shorter page |
+| Services | Clear guide by visitor need instead of a card wall |
+| About | Real team, plain story, clear timeline |
+| Program pages (TechLEARN + 4, IBM ICE, Clinomic, Short-Term, AAFM + 4) | Shared prospectus layout; semester path; collapsed course lists |
+| Products (EduDron, Total ERP) | Big product screens, problem → result, jump menu, shorter phone page |
+| Hiring (3 pages) and Enterprise | Real process, fewer cards, clear first step |
+| Case studies (list + 3) | Challenge → approach → result layout |
+| Gallery, Blog and articles | Real photos first, better reading layout |
+| Contact | Working form, fixed phone width, what happens next |
+| Privacy, Terms | Not included: need text from the owner or their lawyer |
+
+## Contact messages
+Save to a new database table and show in admin. Includes spam protection. Needs a database change,
+which will be shown for approval before it runs on the live database.
+
+## Images
+25 scenes, each with a desktop and a phone version (50 files). Plain `<img>` / `<picture>` only, compressed.
+Team, gallery, campus, student-story and client photos must be real, so the owner supplies them.
+
+## Order (one pull request each)
+1. Style, menu, footer, home page
+2. Services and all program pages
+3. Products, hiring and enterprise
+4. About, contact, gallery, blog and case studies
+
+## Done means
+- Each group checked on phone and desktop, light and dark, with the keyboard and reduced motion
+- No sideways scrolling; no hidden content without animation
+- URLs, page titles and search data kept or improved; build passes

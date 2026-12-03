@@ -175,7 +175,7 @@ export default function ContactPage() {
                   </div>
                   <button
                     type="submit"
-                    className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-semibold bg-brand text-dark hover:bg-brand/90 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 px-8 py-3 font-semibold bg-brand text-dark hover:bg-brand/90 transition-colors cursor-pointer"
                   >
                     Send Message
                     <ArrowRight className="size-5" />

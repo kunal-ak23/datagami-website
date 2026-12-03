@@ -110,7 +110,7 @@ export default function CloudCyberSecurityPage() {
         stats={heroStats}
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.png"
+        backgroundImage="/images/hero/hero-techlearn.jpg"
       />
 
       {/* Integrate into any degree band */}
@@ -150,7 +150,7 @@ export default function CloudCyberSecurityPage() {
       </section>
 
       {/* Curriculum journey */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader title="The learning journey" description="Each stage layers in-demand, job-aligned skills — foundations through capstone." />
@@ -192,7 +192,7 @@ export default function CloudCyberSecurityPage() {
       </section>
 
       {/* Career outcomes */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader title="Fresher career outcomes" description="Entry-level roles a graduate can target straight out of the program — from L0/L1 support to cloud, security and DevOps engineering. Stacked certifications open the higher-value roles faster." />

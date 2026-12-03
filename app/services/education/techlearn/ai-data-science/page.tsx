@@ -117,7 +117,7 @@ export default function AIDataSciencePage() {
         stats={heroStats}
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.png"
+        backgroundImage="/images/hero/hero-techlearn.jpg"
       />
 
       {/* Integrate band */}
@@ -174,7 +174,7 @@ export default function AIDataSciencePage() {
       </section>
 
       {/* Journey */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader title="The learning journey" description="From technical foundations to production AI — with real projects and internships." />
@@ -212,7 +212,7 @@ export default function AIDataSciencePage() {
       </section>
 
       {/* Careers */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader title="Where freshers start" description="Because the program gives hands-on exposure to both data/AI and cloud/cyber security, graduates can target entry-level roles across both fields." />

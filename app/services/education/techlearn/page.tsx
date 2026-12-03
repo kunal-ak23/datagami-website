@@ -118,7 +118,7 @@ export default function TechLEARNPage() {
         badgeText="Technology Education"
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.png"
+        backgroundImage="/images/hero/hero-techlearn.jpg"
       />
 
       {/* Integrated Specialisations */}
@@ -169,7 +169,7 @@ export default function TechLEARNPage() {
       </section>
 
       {/* Short-Term Courses */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader

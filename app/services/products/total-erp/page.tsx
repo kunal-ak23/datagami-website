@@ -143,7 +143,7 @@ export default function TotalErpPage() {
       <HeroFull
         heading={totalErp.name}
         subtitle={totalErp.tagline}
-        backgroundImage="/images/hero/hero-total-erp.png"
+        backgroundImage="/images/hero/hero-total-erp.jpg"
       />
 
       {/* Product Overview */}
@@ -158,7 +158,7 @@ export default function TotalErpPage() {
       </section>
 
       {/* Key Features */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader

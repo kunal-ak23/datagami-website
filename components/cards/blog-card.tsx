@@ -21,7 +21,7 @@ export function BlogCard({
   return (
     <Link
       href={`/blog/${slug}`}
-      className="block glass-card dark:liquid-glass rounded-xl overflow-hidden hover:-translate-y-1 hover:shadow-brand-lg transition-all duration-300 cursor-pointer"
+      className="block glass-card dark:liquid-glass rounded-xl overflow-hidden hover:shadow-brand-lg transition-all duration-300 cursor-pointer"
     >
       {imageSrc && (
         <Image

@@ -6,6 +6,7 @@ import {
   ArrowRight, CheckCircle, Layers, Target, Scale, Clock, BarChart3,
 } from "lucide-react"
 
+import { HeroShell, heroButton, heroHeading, heroText } from "@/components/sections/hero-shell"
 import { SectionHeader } from "@/components/sections/section-header"
 import { FeatureGrid } from "@/components/sections/feature-grid"
 import { CTASection } from "@/components/sections/cta-section"
@@ -207,58 +208,38 @@ export default function Home() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="relative bg-[#1A1A1A] overflow-hidden bg-pattern flex items-center min-h-[calc(100svh-4rem)]">
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <div className="max-w-3xl">
-            <div className="mb-5 inline-block bg-white rounded-xl p-2 shadow-lg">
-              <Image
-                src="/images/logo/datagami-logo.webp"
-                alt="Datagami"
-                width={128}
-                height={80}
-                priority
-                className="h-8 w-auto block"
-              />
-            </div>
-            <span className="block text-brand text-xs sm:text-sm font-semibold uppercase tracking-wider mb-3">
-              Education · Platform · Talent · Software
-            </span>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white mb-4">
-              Bridging academia and industry — with programs, platforms and people
-            </h1>
-            <p className="text-base md:text-lg leading-relaxed text-white/70 mb-6 max-w-2xl">
-              Datagami helps universities and businesses close the gap between learning and the real world — through degree-integrated programs, an AI-powered learning platform, recruitment &amp; staffing, and custom enterprise software.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <Link
-                href="#pillars"
-                className="inline-flex items-center gap-2 bg-brand text-[#1A1A1A] px-7 py-2.5 rounded-full font-semibold hover:bg-brand/90 transition-colors"
-              >
-                Explore Solutions
-                <ArrowRight className="size-5" />
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 border border-white/30 text-white px-7 py-2.5 rounded-full font-semibold hover:bg-white/10 transition-colors"
-              >
-                Partner with Us
-              </Link>
-            </div>
-          </div>
-
-          {/* Hero stats */}
-          <div className="mt-8 pt-6 border-t border-white/10">
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              {heroStats.map((stat) => (
-                <div key={stat.label}>
-                  <span className="text-2xl md:text-3xl font-bold text-brand">{stat.target}</span>
-                  <p className="text-xs sm:text-sm text-white/60 mt-1">{stat.label}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+      <HeroShell
+        image="/images/aafm/hero-aafm.jpg"
+        mobileImage="/images/aafm/hero-aafm-mobile.jpg"
+        stats={heroStats.map((s) => ({ value: s.target, label: s.label }))}
+      >
+        <img
+          src="/images/logo/datagami-logo.webp"
+          alt="Datagami"
+          className="h-12 w-auto block mb-5 bg-white p-1"
+        />
+        <span className="block text-brand text-xs sm:text-sm font-semibold uppercase tracking-wider mb-3">
+          Education · Platform · Talent · Software
+        </span>
+        <h1 className={heroHeading}>
+          Bridging academia and industry — with programs, platforms and people
+        </h1>
+        <p className={heroText}>
+          Datagami helps universities and businesses close the gap between learning and the real world — through degree-integrated programs, an AI-powered learning platform, recruitment &amp; staffing, and custom enterprise software.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <Link href="#pillars" className={heroButton}>
+            Explore Solutions
+            <ArrowRight className="size-5" />
+          </Link>
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-2 border border-dark text-dark px-7 py-3 font-semibold hover:bg-background transition-colors"
+          >
+            Partner with Us
+          </Link>
         </div>
-      </section>
+      </HeroShell>
 
       {/* 2. Trusted-by ticker */}
       <section className="py-12 border-b border-border-custom">
@@ -276,14 +257,14 @@ export default function Home() {
           <SectionHeader
             title="Four ways we partner with you"
             description="One company across the full arc — from designing programs to placing graduates and building the systems that run it all."
-            gradient
+            
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {pillars.map((p) => (
               <div key={p.title}>
                 <Link
                   href={p.href}
-                  className="group flex flex-col h-full glass-card dark:liquid-glass rounded-2xl p-7 border border-transparent hover:border-brand/30 hover:-translate-y-1 hover:shadow-brand-md transition-all"
+                  className="group flex flex-col h-full glass-card dark:liquid-glass rounded-2xl p-7 border border-transparent hover:border-brand/30 hover:shadow-brand-md transition-all"
                 >
                   <div className="w-14 h-14 rounded-xl bg-brand/10 flex items-center justify-center mb-4 text-brand">
                     {p.icon}
@@ -301,12 +282,12 @@ export default function Home() {
       </section>
 
       {/* 4. Education programs */}
-      <section id="education" className="py-16 md:py-20 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="education" className="py-16 md:py-20 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             title="Education programs that embed into your degrees"
             description="Industry-aligned programs and skill-based courses universities plug into any curriculum — with certifications, hands-on projects and placement support."
-            gradient
+            
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {educationPrograms.map((p) => (
@@ -372,7 +353,7 @@ export default function Home() {
 
                     <Link
                       href={row.href}
-                      className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#1A1A1A]/90 transition-colors"
+                      className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-8 py-3 font-semibold hover:bg-[#1A1A1A]/90 transition-colors"
                     >
                       {row.cta}
                       <ArrowRight className="size-5" />
@@ -414,7 +395,7 @@ export default function Home() {
           <SectionHeader
             title="Industries we serve"
             description="Powering future-ready skills and digital transformation across sectors."
-            gradient
+            
           />
           <IndustriesGrid />
         </div>

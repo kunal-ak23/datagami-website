@@ -254,7 +254,7 @@ export default function EnterpriseSolutionsPage() {
         stats={heroStats}
         ctaText="Book a Consultation"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-team-innovation.png"
+        backgroundImage="/images/hero/hero-team-innovation.jpg"
       />
 
       {/* Philosophy */}
@@ -311,7 +311,7 @@ export default function EnterpriseSolutionsPage() {
               <StaggerItem key={c.href}>
                 <a
                   href={c.href}
-                  className="group flex items-center gap-3 glass-card dark:liquid-glass rounded-xl p-4 hover:-translate-y-1 hover:shadow-brand-md transition-all duration-300 cursor-pointer h-full"
+                  className="group flex items-center gap-3 glass-card dark:liquid-glass rounded-xl p-4 hover:shadow-brand-md transition-all duration-300 cursor-pointer h-full"
                 >
                   <div className="w-10 h-10 rounded-lg bg-brand/10 flex items-center justify-center shrink-0">
                     {c.icon}
@@ -327,7 +327,7 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Four Capability Pillars */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -396,7 +396,7 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Enterprise Infrastructure */}
-      <section id="infrastructure" className="py-16 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="infrastructure" className="py-16 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -488,7 +488,7 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Architecture & Design Principles */}
-      <section id="architecture" className="py-16 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="architecture" className="py-16 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -556,7 +556,7 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Delivery Lifecycle */}
-      <section id="delivery" className="py-16 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="delivery" className="py-16 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -610,7 +610,7 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Industries Served */}
-      <section id="industries" className="py-16 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="industries" className="py-16 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
