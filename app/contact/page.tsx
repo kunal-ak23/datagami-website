@@ -240,7 +240,14 @@ export default function ContactPage() {
                         <MapPin className="size-5 text-brand shrink-0" />
                         <h4 className="font-semibold text-dark">{office.city}</h4>
                       </div>
-                      <p className="text-sm text-body leading-relaxed pl-8">{office.address}</p>
+                      <a
+                        href="https://maps.app.goo.gl/jQhLgkHmpEAGwkpU6"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block text-sm text-body leading-relaxed pl-8 hover:text-brand hover:underline"
+                      >
+                        {office.address}
+                      </a>
                     </div>
                   ))}
                 </div>
