@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
-import { Linkedin } from 'lucide-react'
+import { Instagram, Linkedin } from 'lucide-react'
 
 const quickLinks = [
   { label: 'Home', href: '/' },
@@ -23,6 +23,7 @@ const programs = [
 
 const socialLinks = [
   { icon: Linkedin, href: 'https://www.linkedin.com/company/datagami', label: 'Datagami on LinkedIn' },
+  { icon: Instagram, href: 'https://www.instagram.com/datagami_/', label: 'Datagami on Instagram' },
 ]
 
 export function Footer() {
@@ -135,6 +136,7 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="mt-12 border-t border-gray-700 pt-8 text-center text-sm text-gray-300 sm:text-left">
           <p>&copy; 2026 Datagami Technology Services Private Limited. All rights reserved.</p>
+          <p className="mt-2">GST: 27AAHCD8847L1ZY</p>
         </div>
       </div>
     </footer>

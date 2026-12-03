@@ -45,10 +45,11 @@ export const organizationSchema = {
     'Recruitment & Staffing',
     'Enterprise Software Development',
   ],
-  // Add more verified profiles here (Twitter/X, Instagram, YouTube, Facebook)
+  // Add more verified profiles here (Twitter/X, YouTube, Facebook)
   // to strengthen Google's Knowledge Panel.
   sameAs: [
     'https://www.linkedin.com/company/datagami',
+    'https://www.instagram.com/datagami_/',
   ],
 }
 
