@@ -170,7 +170,7 @@ export default function IBMICEPage() {
         stats={heroStats}
         ctaText="Partner With Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-ibm-ice.jpg"
+        backgroundImage="/images/site/ibm-ice-desktop.jpg"
         logoSrc="/images/ibm-ice/logo.jpg"
         logoAlt="IBM Innovation Centre for Education"
         align="center"

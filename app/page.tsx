@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import {
   GraduationCap, Code, Award, BookOpen, Monitor, Users, Server,
@@ -123,7 +122,7 @@ const featureRows = [
     ],
     href: "/services/products/edudron-lms",
     cta: "Explore EduDron",
-    image: "/images/hero/hero-edudron-lms.png",
+    image: "/images/site/edudron-lms-mobile.jpg",
     imageAlt: "EduDron AI-powered learning platform",
   },
   {
@@ -145,7 +144,7 @@ const featureRows = [
     ],
     href: "/services/hiring/talent-acquisition",
     cta: "Explore Recruitment & Staffing",
-    image: "/images/hero/hero-talent-acquisition.png",
+    image: "/images/site/talent-acquisition-mobile.jpg",
     imageAlt: "Recruitment and staffing professionals",
   },
   {
@@ -167,7 +166,7 @@ const featureRows = [
     ],
     href: "/services/software/enterprise-solutions",
     cta: "Explore Enterprise Solutions",
-    image: "/images/hero/hero-team-innovation.png",
+    image: "/images/site/enterprise-solutions-mobile.jpg",
     imageAlt: "Enterprise software and infrastructure team",
   },
 ]
@@ -209,8 +208,7 @@ export default function Home() {
     <>
       {/* 1. Hero */}
       <HeroShell
-        image="/images/aafm/hero-aafm.jpg"
-        mobileImage="/images/aafm/hero-aafm-mobile.jpg"
+        image="/images/site/home-desktop.jpg"
         stats={heroStats.map((s) => ({ value: s.target, label: s.label }))}
       >
         <img
@@ -314,13 +312,11 @@ export default function Home() {
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Image */}
                 <div className={imageFirst ? "lg:order-1" : "lg:order-2"}>
-                  <Image
+                  <img
                     src={row.image}
                     alt={row.imageAlt}
-                    width={768}
-                    height={480}
-                    sizes="(min-width: 1024px) 50vw, 100vw"
-                    className="rounded-2xl shadow-lg w-full object-cover aspect-[16/10] max-h-[380px]"
+                    loading="lazy"
+                    className="w-full object-cover object-bottom aspect-[16/10]"
                   />
                 </div>
 

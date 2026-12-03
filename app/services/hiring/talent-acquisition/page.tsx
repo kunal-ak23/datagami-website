@@ -181,7 +181,7 @@ export default function RecruitmentStaffingPage() {
         stats={heroStats}
         ctaText="Let's Connect"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-talent-acquisition.jpg"
+        backgroundImage="/images/site/talent-acquisition-desktop.jpg"
         align="center"
       />
 

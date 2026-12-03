@@ -75,6 +75,7 @@ export default function CloudComputingPage() {
 
       {/* Hero */}
       <HeroDark
+        backgroundImage="/images/site/cloud-computing-desktop.jpg"
         heading={track.name}
         subtitle={track.description}
         accentColor="text-brand"

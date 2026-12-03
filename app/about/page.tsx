@@ -74,7 +74,7 @@ export default function AboutPage() {
       <HeroFull
         heading="Transforming Higher Education Through Innovation"
         subtitle="Datagami Technology Services Private Limited is a pioneering B2B education technology and consulting company dedicated to helping universities, institutions, and businesses navigate complex policy implementations, strengthen industry partnerships, and enhance student career readiness."
-        backgroundImage="/images/hero/hero-about.jpg"
+        backgroundImage="/images/site/about-desktop.jpg"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -120,7 +120,7 @@ export default function AIFinancialEngineeringPage() {
         stats={heroStats}
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.jpg"
+        backgroundImage="/images/site/ai-financial-engineering-desktop.jpg"
       />
 
       {/* Integrate band */}

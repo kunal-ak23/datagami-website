@@ -104,7 +104,7 @@ export default async function BlogPage() {
 
   return (
     <>
-      <HeroMinimal
+      <HeroMinimal image="/images/site/blog-desktop.jpg"
         heading="Blog"
         subtitle="Insights on education technology and digital transformation"
       />

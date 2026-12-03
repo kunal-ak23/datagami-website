@@ -118,7 +118,7 @@ export default function TechLEARNPage() {
         badgeText="Technology Education"
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.jpg"
+        backgroundImage="/images/site/techlearn-desktop.jpg"
       />
 
       {/* Integrated Specialisations */}

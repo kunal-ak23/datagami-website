@@ -14,7 +14,7 @@ export function AafmHero({ badge, heading, subtitle, image, stats }: {
   stats: { value: string; label: string }[]
 }) {
   return (
-    <HeroShell image={image} mobileImage={image.replace(".jpg", "-mobile.jpg")} stats={stats}>
+    <HeroShell image={image} stats={stats}>
       <p className="text-brand text-sm font-semibold mb-4">{badge}</p>
       <h1 className={heroHeading}>{heading}</h1>
       <p className={heroText}>{subtitle}</p>

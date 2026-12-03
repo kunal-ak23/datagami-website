@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 export default function CaseStudiesPage() {
   return (
     <>
-      <HeroMinimal
+      <HeroMinimal image="/images/site/case-studies-desktop.jpg"
         heading="Case Studies"
         subtitle="Real results from real partnerships"
       />

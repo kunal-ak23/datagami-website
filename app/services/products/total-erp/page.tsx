@@ -143,7 +143,7 @@ export default function TotalErpPage() {
       <HeroFull
         heading={totalErp.name}
         subtitle={totalErp.tagline}
-        backgroundImage="/images/hero/hero-total-erp.jpg"
+        backgroundImage="/images/site/total-erp-desktop.jpg"
       />
 
       {/* Product Overview */}

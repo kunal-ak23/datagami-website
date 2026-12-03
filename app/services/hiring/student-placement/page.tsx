@@ -71,7 +71,7 @@ export default function StudentPlacementPage() {
       <HeroFull
         heading={studentPlacement.name}
         subtitle={studentPlacement.description}
-        backgroundImage="/images/hero/hero-student-placement.jpg"
+        backgroundImage="/images/site/student-placement-desktop.jpg"
       />
 
       {/* What We Do */}

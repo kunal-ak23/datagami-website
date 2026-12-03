@@ -110,7 +110,7 @@ export default function CloudCyberSecurityPage() {
         stats={heroStats}
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.jpg"
+        backgroundImage="/images/site/cloud-cybersecurity-desktop.jpg"
       />
 
       {/* Integrate into any degree band */}

@@ -254,7 +254,7 @@ export default function EnterpriseSolutionsPage() {
         stats={heroStats}
         ctaText="Book a Consultation"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-team-innovation.jpg"
+        backgroundImage="/images/site/enterprise-solutions-desktop.jpg"
       />
 
       {/* Philosophy */}

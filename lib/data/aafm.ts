@@ -6,6 +6,7 @@ import type { FAQ } from './programs'
 const BASE = '/services/education/aafm'
 
 const IMG = '/images/aafm'
+const SITE = '/images/site'
 
 export interface AafmProgram {
   slug: string
@@ -61,8 +62,8 @@ export const aafmPrograms: AafmProgram[] = [
     ],
     summary:
       'A job-focused B.Tech that joins AI engineering with finance. Delivered by the university, AAFM India and Datagami (IBM).',
-    heroImage: `${IMG}/hero-btech.jpg`,
-    cardImage: `${IMG}/hero-btech-mobile.jpg`,
+    heroImage: `${SITE}/aafm-btech-desktop.jpg`,
+    cardImage: `${SITE}/aafm-btech-mobile.jpg`,
     stats: [
       { value: '4', label: 'Years' },
       { value: '160', label: 'Credits' },
@@ -209,8 +210,8 @@ export const aafmPrograms: AafmProgram[] = [
     ],
     summary:
       'A job-focused BBA that joins management with banking, investment and wealth, with industry certifications built in.',
-    heroImage: `${IMG}/hero-bba.jpg`,
-    cardImage: `${IMG}/hero-bba-mobile.jpg`,
+    heroImage: `${SITE}/aafm-bba-desktop.jpg`,
+    cardImage: `${SITE}/aafm-bba-mobile.jpg`,
     stats: [
       { value: '3', label: 'Years' },
       { value: '120', label: 'Credits' },
@@ -355,8 +356,8 @@ export const aafmPrograms: AafmProgram[] = [
     ],
     summary:
       'A practice-led Masters for newsroom-ready business journalists. Delivered by AAFM India, Amar Ujala and the university.',
-    heroImage: `${IMG}/hero-journalism.jpg`,
-    cardImage: `${IMG}/hero-journalism-mobile.jpg`,
+    heroImage: `${SITE}/aafm-journalism-desktop.jpg`,
+    cardImage: `${SITE}/aafm-journalism-mobile.jpg`,
     stats: [
       { value: '2', label: 'Years' },
       { value: '80', label: 'Credits' },
@@ -491,8 +492,8 @@ export const aafmPrograms: AafmProgram[] = [
     ],
     summary:
       'An applied program for careers in investment banking, equity research, wealth, alternatives, credit and FinTech.',
-    heroImage: `${IMG}/hero-wealth.jpg`,
-    cardImage: `${IMG}/hero-wealth-mobile.jpg`,
+    heroImage: `${SITE}/aafm-wealth-desktop.jpg`,
+    cardImage: `${SITE}/aafm-wealth-mobile.jpg`,
     stats: [
       { value: '2', label: 'Semesters' },
       { value: '18', label: 'Courses' },
@@ -576,7 +577,7 @@ export const aafm = {
     'Bring finance degrees to your university with AAFM India: B.Tech, BBA and Masters programs, NISM exams, and an ACFE centre on campus.',
   description:
     'Four finance degree programs with AAFM India, plus a Centre for Financial Excellence (ACFE®) on your campus.',
-  heroImage: `${IMG}/hero-aafm.jpg`,
+  heroImage: `${SITE}/aafm-desktop.jpg`,
   cardImage: `${IMG}/card-aafm.jpg`,
   centreImage: `${IMG}/acfe-centre.jpg`,
   logo: '/images/aafm/aafm-logo.jpg',

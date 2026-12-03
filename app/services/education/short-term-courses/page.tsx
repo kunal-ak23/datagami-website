@@ -346,7 +346,7 @@ export default function ShortTermCoursesPage() {
         stats={heroStats}
         ctaText="Partner With Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-students-collaborating.jpg"
+        backgroundImage="/images/site/short-term-courses-desktop.jpg"
       />
 
       {/* Why Take Datagami's Skill-Based Short-Term Courses (UGC-aligned) */}

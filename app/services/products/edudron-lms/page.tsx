@@ -332,7 +332,7 @@ export default function EduDronLmsPage() {
         stats={heroStats}
         ctaText="Request a Demo"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-edudron-lms.jpg"
+        backgroundImage="/images/site/edudron-lms-desktop.jpg"
         align="center"
         logoSrc="/images/edudron-lms/logo.png"
         logoAlt="EduDron logo"

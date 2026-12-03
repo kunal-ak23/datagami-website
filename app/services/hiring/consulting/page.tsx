@@ -71,7 +71,7 @@ export default function ConsultingPage() {
       <HeroFull
         heading={strategicConsulting.name}
         subtitle={strategicConsulting.description}
-        backgroundImage="/images/hero/hero-consulting.jpg"
+        backgroundImage="/images/site/consulting-desktop.jpg"
       />
 
       {/* What We Do */}

@@ -67,7 +67,7 @@ export default function AafmPage() {
         <div className="grid md:grid-cols-2 gap-6">
           {aafmPrograms.map((p) => (
             <Link key={p.slug} href={p.href} className="glass-card dark:liquid-glass rounded-xl overflow-hidden hover:shadow-brand-md transition-all">
-              <img src={p.cardImage} alt="" loading="lazy" className="w-full aspect-[16/9] object-cover object-[center_30%]" />
+              <img src={p.cardImage} alt="" loading="lazy" className="w-full aspect-[16/9] object-cover object-bottom" />
               <div className="p-6">
                 <p className="text-sm font-semibold text-brand">{p.level} · {p.duration}</p>
                 <h3 className="text-xl font-semibold text-dark mt-1 mb-2">{p.name}</h3>

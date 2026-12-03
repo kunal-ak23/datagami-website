@@ -117,7 +117,7 @@ export default function AIDataSciencePage() {
         stats={heroStats}
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.jpg"
+        backgroundImage="/images/site/ai-data-science-desktop.jpg"
       />
 
       {/* Integrate band */}

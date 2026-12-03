@@ -132,7 +132,7 @@ export default function ClinomicPage() {
         accentColor="text-brand"
         badgeText="6-Month Program"
         stats={stats}
-        backgroundImage="/images/hero/hero-clinomic.jpg"
+        backgroundImage="/images/site/clinomic-desktop.jpg"
       />
 
       {/* About */}

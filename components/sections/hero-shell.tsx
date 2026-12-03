@@ -1,40 +1,47 @@
 import type { ReactNode } from "react"
 
+// Stops a device downloading the photo meant for the other screen size.
+const EMPTY = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+
 interface HeroShellProps {
   children: ReactNode
+  /** Desktop photo named "*-desktop.jpg". The matching "*-mobile.jpg" is used on phones. */
   image?: string
-  mobileImage?: string
   stats?: Array<{ value: string; label: string }>
 }
 
-/** Shared page opening: text on the left, clear photo on the right. */
-export function HeroShell({ children, image, mobileImage, stats }: HeroShellProps) {
+/** Shared page opening. Wide screens put text over the photo's plain left side; small screens stack. */
+export function HeroShell({ children, image, stats }: HeroShellProps) {
   return (
     <section className="bg-alt border-b border-border-custom">
-      <div className={image ? "grid lg:grid-cols-2 lg:min-h-[540px]" : ""}>
-        <div
-          className={
-            image
-              ? "self-center px-4 sm:px-6 py-14 lg:py-20 lg:pr-14 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))]"
-              : "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20"
-          }
-        >
-          <div className="max-w-3xl">{children}</div>
-        </div>
+      <div className="relative">
         {image && (
-          <div className="relative h-72 sm:h-96 lg:h-auto">
+          <div className="hidden lg:block absolute inset-0">
             <picture>
-              {mobileImage && <source media="(max-width: 767px)" srcSet={mobileImage} />}
-              <img
-                src={image}
-                alt=""
-                fetchPriority="high"
-                className="absolute inset-0 w-full h-full object-cover object-[75%_center]"
-              />
+              <source media="(max-width: 1023px)" srcSet={EMPTY} />
+              <img src={image} alt="" fetchPriority="high" className="w-full h-full object-cover object-right" />
             </picture>
+            <div className="absolute inset-0 bg-gradient-to-r from-alt from-38% to-transparent to-62%" />
           </div>
         )}
+        <div
+          className={`relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 ${
+            image ? "lg:min-h-[600px] lg:flex lg:items-center" : ""
+          }`}
+        >
+          <div className={image ? "lg:w-[38%]" : "max-w-3xl"}>{children}</div>
+        </div>
       </div>
+      {image && (
+        <picture>
+          <source media="(min-width: 1024px)" srcSet={EMPTY} />
+          <img
+            src={image.replace("-desktop", "-mobile")}
+            alt=""
+            className="block lg:hidden w-full aspect-[5/4] object-cover object-bottom"
+          />
+        </picture>
+      )}
       {stats && stats.length > 0 && (
         <div className="bg-background border-t border-border-custom">
           <div
@@ -55,7 +62,7 @@ export function HeroShell({ children, image, mobileImage, stats }: HeroShellProp
   )
 }
 
-export const heroHeading = "text-4xl md:text-5xl leading-tight text-dark mb-5"
-export const heroText = "text-lg leading-relaxed text-muted-brand mb-8"
+export const heroHeading = "text-4xl xl:text-5xl leading-tight text-dark mb-5"
+export const heroText = "text-lg leading-relaxed text-body mb-8"
 export const heroButton =
   "inline-flex items-center gap-2 bg-brand text-[#20211F] px-7 py-3 font-semibold hover:bg-brand-dark transition-colors"
