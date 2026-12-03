@@ -111,7 +111,7 @@ export const company: CompanyData = {
       image: '/images/team/sanjay-daga-portrait.jpg',
     },
     {
-      name: 'Dr Anoop Swaroep',
+      name: 'Dr Anoop Swarup',
       title: 'Partner & Advisor',
       bio: 'Senior advisor with extensive experience in education consulting and strategic guidance, providing invaluable insights for our institutional clients.',
       image: '/images/team/anoop-swaroep-portrait.jpg',
