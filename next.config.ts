@@ -31,7 +31,27 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/programs/finlearn",
-        destination: "/services/education/finlearn",
+        destination: "/services/education/aafm",
+        permanent: true,
+      },
+      {
+        source: "/services/education/finlearn",
+        destination: "/services/education/aafm",
+        permanent: true,
+      },
+      {
+        source: "/services/education/finlearn/business-finance-journalism",
+        destination: "/services/education/aafm/masters-business-finance-journalism",
+        permanent: true,
+      },
+      {
+        source: "/services/education/finlearn/wealth-management-investment-banking",
+        destination: "/services/education/aafm/masters-wealth-management-investment-banking",
+        permanent: true,
+      },
+      {
+        source: "/services/education/finlearn/fintech-investment-banking",
+        destination: "/services/education/aafm/masters-wealth-management-investment-banking",
         permanent: true,
       },
       {

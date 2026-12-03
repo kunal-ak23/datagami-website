@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const staticGalleryItems = [
   { title: "Annual Tech Summit 2025", category: "Events", aspect: "4/3", image: "/images/gallery/event-conference.png" },
   { title: "Mumbai Office Campus", category: "Campus", aspect: "16/9", image: "/images/gallery/campus-building.png" },
-  { title: "FinLEARN Workshop Session", category: "Workshops", aspect: "4/3", image: "/images/gallery/workshop-coding.png" },
+  { title: "Finance Workshop Session", category: "Workshops", aspect: "4/3", image: "/images/gallery/workshop-coding.png" },
   { title: "Industry Partner Meet", category: "Events", aspect: "16/9", image: "/images/gallery/event-guest-lecture.png" },
   { title: "Bengaluru Campus Tour", category: "Campus", aspect: "4/3", image: "/images/gallery/campus-courtyard.png" },
   { title: "TechLEARN Hands-on Lab", category: "Workshops", aspect: "16/9", image: "/images/gallery/workshop-electronics.png" },

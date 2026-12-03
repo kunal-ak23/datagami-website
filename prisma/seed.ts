@@ -286,34 +286,6 @@ async function main() {
   // ──────────────────────────────────────────────
   const testimonials = [
     {
-      student_name: 'Mrunali Patil',
-      program: 'FinLEARN',
-      quote: 'We\u2019re proud to share that Mrunali Patil, a FinLEARN by Datagami student, has been successfully placed with Axis Bank. Her achievement reflects the program\u2019s focus on practical learning and career readiness.',
-      rating: 5,
-      is_featured: true,
-    },
-    {
-      student_name: 'Janhavi Makwana',
-      program: 'FinLEARN',
-      quote: 'We\u2019re delighted to announce that Janhavi Makwana, a FinLEARN by Datagami student, has been placed with Axis Bank. Her success highlights our focus on applied learning and industry-linked outcomes.',
-      rating: 5,
-      is_featured: true,
-    },
-    {
-      student_name: 'Rahul Gupta',
-      program: 'FinLEARN',
-      quote: 'We\u2019re proud to share that Rahul Gupta, a FinLEARN by Datagami student, has been placed with Muthoot Finance as a Junior Relationship Executive. His achievement reflects the program\u2019s strong emphasis on practical training and industry readiness.',
-      rating: 5,
-      is_featured: true,
-    },
-    {
-      student_name: 'Priya Sharma',
-      program: 'FinLEARN',
-      quote: 'The FinLEARN program completely transformed my understanding of banking and finance. The hands-on projects with real payment systems gave me skills that set me apart in job interviews. I landed a role at a leading fintech company within two months of completing the program.',
-      rating: 5,
-      is_featured: true,
-    },
-    {
       student_name: 'Rahul Mehta',
       program: 'TechLEARN',
       quote: 'TechLEARN gave me the cloud computing certifications and practical experience I needed to transition into a DevOps role. The instructors were industry professionals who shared real-world insights that you simply cannot get from textbooks alone.',

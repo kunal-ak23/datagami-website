@@ -36,7 +36,6 @@ const heroStats = [
   { target: company.stats.partnerUniversities, label: "Universities" },
   { target: company.stats.studentsImpacted, label: "Students Impacted" },
   { target: company.stats.programsDelivered, label: "Programs Delivered" },
-  { target: "95%", label: "Placement Rate" },
 ]
 
 const pillars = [
@@ -68,12 +67,12 @@ const pillars = [
 
 const educationPrograms = [
   {
-    title: "FinLEARN",
-    href: "/services/education/finlearn",
+    title: "AAFM Programs",
+    href: "/services/education/aafm",
     icon: <GraduationCap className="size-6" />,
-    image: "/images/cards/finlearn-card.png",
+    image: "/images/aafm/card-aafm.jpg",
     description:
-      "Integrated BFSI & finance degree programs and short-term certifications — in association with AAFM, with a 95% placement rate.",
+      "Four finance degree programs with AAFM India, plus a Centre for Financial Excellence on your campus.",
   },
   {
     title: "TechLEARN",
@@ -185,7 +184,7 @@ const homeFaqs = [
   {
     question: "What does Datagami offer?",
     answer:
-      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (FinLEARN, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions — for universities, institutions and businesses.",
+      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (AAFM Programs, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions — for universities, institutions and businesses.",
   },
   {
     question: "How many universities does Datagami partner with?",
@@ -249,7 +248,7 @@ export default function Home() {
 
           {/* Hero stats */}
           <div className="mt-8 pt-6 border-t border-white/10">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               {heroStats.map((stat) => (
                 <div key={stat.label}>
                   <span className="text-2xl md:text-3xl font-bold text-brand">{stat.target}</span>
