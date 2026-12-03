@@ -118,6 +118,8 @@ export const company: CompanyData = {
     },
     {
       name: 'Aashruti Shah',
+      title: 'Program Director',
+      bio: 'Heads the delivery team at Datagami and oversees how our programs are planned and delivered with partner institutions.',
       image: '/images/team/aashruti-shah-portrait.jpg',
     },
   ],
