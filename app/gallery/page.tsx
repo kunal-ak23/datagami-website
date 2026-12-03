@@ -3,6 +3,7 @@ import Link from "next/link"
 import { HeroMinimal } from "@/components/sections/hero-minimal"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { prisma } from "@/lib/db"
+import { isAvailableGalleryMedia } from "@/lib/gallery-media"
 import { GalleryLightbox, type GalleryMediaItem } from "@/components/gallery/gallery-lightbox"
 
 import { FadeIn } from "@/components/motion/fade-in"
@@ -24,22 +25,6 @@ export const metadata: Metadata = {
   },
 }
 
-// Static fallback data used when no gallery items exist in the database
-const staticGalleryItems = [
-  { title: "Annual Tech Summit 2025", category: "Events", aspect: "4/3", image: "/images/gallery/event-conference.png" },
-  { title: "Mumbai Office Campus", category: "Campus", aspect: "16/9", image: "/images/gallery/campus-building.png" },
-  { title: "Finance Workshop Session", category: "Workshops", aspect: "4/3", image: "/images/gallery/workshop-coding.png" },
-  { title: "Industry Partner Meet", category: "Events", aspect: "16/9", image: "/images/gallery/event-guest-lecture.png" },
-  { title: "Bengaluru Campus Tour", category: "Campus", aspect: "4/3", image: "/images/gallery/campus-courtyard.png" },
-  { title: "TechLEARN Hands-on Lab", category: "Workshops", aspect: "16/9", image: "/images/gallery/workshop-electronics.png" },
-  { title: "Graduation Ceremony 2025", category: "Events", aspect: "4/3", image: "/images/gallery/event-graduation.png" },
-  { title: "Student Common Area", category: "Campus", aspect: "16/9", image: "/images/gallery/campus-library.png" },
-  { title: "Cloud Computing Bootcamp", category: "Workshops", aspect: "4/3", image: "/images/gallery/workshop-cloud.png" },
-  { title: "University Partnership Signing", category: "Events", aspect: "16/9", image: "/images/gallery/event-hackathon.png" },
-  { title: "Training Lab Setup", category: "Campus", aspect: "4/3", image: "/images/gallery/campus-computer-lab.png" },
-  { title: "IBM ICE Badge Ceremony", category: "Workshops", aspect: "16/9", image: "/images/gallery/workshop-training.png" },
-]
-
 interface PageProps {
   searchParams: Promise<{ category?: string }>
 }
@@ -52,33 +37,28 @@ export default async function GalleryPage({ searchParams }: PageProps) {
     orderBy: { sortOrder: "asc" },
   })
 
-  const hasDbItems = dbItems.length > 0
+  // Only publish records with usable event media. An empty database should
+  // show an empty gallery, never invented events or stock-photo placeholders.
+  const normalizedItems = await Promise.all(dbItems.map(async (item) => {
+    if (!(await isAvailableGalleryMedia(item.mediaUrl))) return null
+    const hasThumbnail = item.thumbnailUrl
+      ? await isAvailableGalleryMedia(item.thumbnailUrl)
+      : false
+    if (item.mediaType === "VIDEO" && !hasThumbnail) return null
+    return {
+      id: item.id,
+      title: item.title,
+      category: item.category,
+      mediaType: item.mediaType,
+      src: item.mediaUrl,
+      thumbnail: hasThumbnail ? item.thumbnailUrl! : item.mediaUrl,
+      alt: item.altText || item.title,
+      aspect: "4/3",
+    } satisfies GalleryMediaItem
+  }))
+  const allItems = normalizedItems.filter((item) => item !== null)
 
-  // Normalize DB and static items into a single shape the viewer understands
-  const allItems: GalleryMediaItem[] = hasDbItems
-    ? dbItems.map((item) => ({
-        id: item.id,
-        title: item.title,
-        category: item.category,
-        mediaType: item.mediaType,
-        src: item.mediaUrl,
-        thumbnail: item.thumbnailUrl || item.mediaUrl,
-        alt: item.altText || item.title,
-        aspect: "4/3",
-      }))
-    : staticGalleryItems.map((item, i) => ({
-        id: `static-${i}`,
-        title: item.title,
-        category: item.category,
-        mediaType: "IMAGE" as const,
-        src: item.image,
-        thumbnail: item.image,
-        alt: item.title,
-        aspect: item.aspect,
-      }))
-
-  // Build the filter list dynamically from the categories that actually exist,
-  // so the buttons always match the real data (DB or static fallback).
+  // Derive filters from the records that can actually be displayed.
   const categories = ["All", ...Array.from(new Set(allItems.map((i) => i.category)))]
 
   // Filter by category if not "All"

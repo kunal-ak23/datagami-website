@@ -9,7 +9,6 @@ const quickLinks = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
   { label: 'Services', href: '/services' },
-  { label: 'Case Studies', href: '/case-studies' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'Blog', href: '/blog' },
   { label: 'Contact', href: '/contact' },
@@ -38,12 +37,16 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Column 1: Brand */}
           <div>
-            <Image
-              src="/images/logo/datagami-logo.webp"
-              alt="Datagami"
-              width={50}
-              height={35}
-            />
+            <Link href="/" aria-label="Datagami home" className="inline-flex rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+              <Image
+                src="/images/logo/datagami-footer-font.png"
+                alt="Datagami"
+                width={1800}
+                height={400}
+                sizes="240px"
+                className="h-auto w-60 max-w-full"
+              />
+            </Link>
             <p className="mt-3 font-semibold text-white">Lead Digital Technology</p>
             <p className="mt-2 text-sm text-gray-300">
               Empowering Institutions, Universities &amp; Businesses Through Technology,

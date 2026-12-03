@@ -30,6 +30,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/case-studies",
+        destination: "/about",
+        permanent: true,
+      },
+      {
+        source: "/case-studies/:slug",
+        destination: "/about",
+        permanent: true,
+      },
+      {
         source: "/programs/finlearn",
         destination: "/services/education/aafm",
         permanent: true,

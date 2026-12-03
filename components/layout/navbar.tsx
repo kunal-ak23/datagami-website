@@ -18,7 +18,6 @@ import { ThemeToggle } from "@/components/layout/theme-toggle"
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services", hasDropdown: true },
-  { label: "Case Studies", href: "/case-studies" },
   { label: "About Us", href: "/about" },
   { label: "Gallery", href: "/gallery" },
   { label: "Blog", href: "/blog" },

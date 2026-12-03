@@ -102,25 +102,19 @@ export const company: CompanyData = {
       name: 'Dhaval Shah',
       title: 'Founder & Chief Executive Officer',
       bio: 'Forward-focused leader with 25+ years of experience driving business development strategy across domains and aligning teams to deliver on strategic goals, as alliance and practice head.',
-      image: '/images/team/dhaval-shah.png',
+      image: '/images/team/dhaval-shah-portrait.jpg',
     },
     {
       name: 'Dr Sanjay Daga',
       title: 'Partner & Director Business Development',
       bio: 'Strategic partnerships expert with a proven track record in building robust industry relationships and expanding our reach within the education sector.',
-      image: '/images/team/sanjay-daga.jpeg',
+      image: '/images/team/sanjay-daga-portrait.jpg',
     },
     {
       name: 'Dr Anoop Swaroep',
       title: 'Partner & Advisor',
       bio: 'Senior advisor with extensive experience in education consulting and strategic guidance, providing invaluable insights for our institutional clients.',
-      image: '/images/team/anoop-swaroep.jpeg',
-    },
-    {
-      name: 'Prof. Dr. Joseph David Ponmany',
-      title: 'Dean \u2013 Financial Programs & Business Head',
-      bio: 'Academic leader with deep expertise in financial education and program development, ensuring our offerings meet the highest standards for universities.',
-      image: '/images/instructors/dr-joseph-ponmany.png',
+      image: '/images/team/anoop-swaroep-portrait.jpg',
     },
   ],
   whyChooseUs: [
