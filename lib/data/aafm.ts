@@ -1,5 +1,5 @@
 // AAFM India partnership: overview content and the four degree programs.
-// Facts come from the AAFM/ACFE deck, the four curriculum PDFs and the placement list.
+// Facts come from the AAFM/ACFE deck and the four curriculum PDFs.
 
 import type { FAQ } from './programs'
 
@@ -686,38 +686,3 @@ export const aafm = {
     },
   ] satisfies FAQ[],
 }
-
-// AAFM placement list: names only. Spelling corrected where the source had typing errors.
-export const aafmHiringNetwork = [
-  {
-    title: 'Pan-India',
-    companies: [
-      'Aditya Birla Sun Life AMC', 'Alankit', 'Axis Bank', 'Bajaj Capital Ltd.', 'BFSI Sector Skill Council of India',
-      'Funds India', 'HDFC Asset Management Co. Ltd.', 'HDFC Securities', 'HSBC India', 'Motilal Oswal AMC',
-      'Motilal Oswal Financial Services Ltd.', 'Nirmal Bang', 'Religare Broking Ltd.', 'Saraswat Co-operative Bank',
-      'SBI Pension Funds Ltd.', 'Spellcaster Financial Services', 'WealthTrust Capital Services',
-    ],
-  },
-  {
-    title: 'Regional',
-    companies: [
-      'Accord Fintech Pvt. Ltd.', 'ATS Share Brokers Pvt. Ltd.', 'Evalueserve Pvt. Ltd.', 'Finowise Freedom LifeX Group',
-      'I Arista Artha Pvt. Ltd.', 'Ladderup Asset Managers Pvt. Ltd.', 'Maxiom Wealth', 'Mfins Pvt. Ltd.',
-      'Prudent Wealth', 'The Sanmar Group',
-    ],
-  },
-  {
-    title: 'Local',
-    companies: [
-      'Abhishek Bansal Distribution Pvt. Ltd.', 'Addwell Wealth', 'Aksha Moneyworks4u Pvt. Ltd.', 'Birjuacharya CFP CWM',
-      'Calibre Investments', 'Capricorne Mindframe', 'Derivative Global Financial Services',
-      'Dhulji Financial Services IMF Pvt. Ltd.', 'Dilzer Consultants Pvt. Ltd.', 'FA Finvest Services Pvt. Ltd.',
-      'Financial Friend', 'FinAtoZ', 'IFANOW', 'Innovate Financial Services', 'Krown Kumarappa', 'Lakhani Investments',
-      'Let Money Work', 'Linac Financial Services', 'MidasX | Vijya Fintech', 'Paisa Invest', 'PlusCash',
-      'Proventos Wealth Pvt. Ltd.', 'Provitt Consultants', 'Saksham Wealth Pvt. Ltd.', 'Satco Wealth Pvt. Ltd.',
-      'Simply Wealth Financial Services Pvt. Ltd.', 'Sinhasi Consultants Pvt. Ltd.', 'The Pro Wealth',
-      'Valency Networks Pvt. Ltd.', 'V-Financial Services', 'Vinca Wealth', 'WealthDirect Portfolio Pvt. Ltd.',
-      'Western Prime', 'Woodpecker Wealth',
-    ],
-  },
-]

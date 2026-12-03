@@ -190,7 +190,7 @@ export default function AboutPage() {
           <FadeIn>
             <h2 className="text-2xl font-bold text-dark mb-10 text-center">Our Leadership Team</h2>
           </FadeIn>
-          <StaggerChildren className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <StaggerChildren className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {team.map((member) => (
               <StaggerItem key={member.name}>
                 <div className="glass-card dark:liquid-glass rounded-2xl p-6 text-center h-full flex flex-col items-center hover:shadow-brand-md transition-all">
@@ -203,11 +203,13 @@ export default function AboutPage() {
                     className="mb-5 w-full max-w-64 aspect-square object-cover"
                   />
                   <h3 className="text-base font-bold text-dark">{member.name}</h3>
-                  <p className="text-sm font-medium text-brand mt-1 mb-3 min-h-[2.5rem] flex items-center justify-center">
-                    {member.title}
-                  </p>
+                  {member.title && (
+                    <p className="text-sm font-medium text-brand mt-1 mb-3 min-h-[2.5rem] flex items-center justify-center">
+                      {member.title}
+                    </p>
+                  )}
                   {'subtitle' in member && member.subtitle && (
-                    <p className="text-xs text-muted-brand leading-relaxed line-clamp-4">{member.subtitle}</p>
+                    <p className="text-xs text-muted-brand leading-relaxed">{member.subtitle}</p>
                   )}
                 </div>
               </StaggerItem>

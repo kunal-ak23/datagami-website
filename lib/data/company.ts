@@ -19,8 +19,8 @@ export interface CoreValue {
 
 export interface LeadershipMember {
   name: string
-  title: string
-  bio: string
+  title?: string
+  bio?: string
   image?: string
 }
 
@@ -115,6 +115,10 @@ export const company: CompanyData = {
       title: 'Partner & Advisor',
       bio: 'Senior advisor with extensive experience in education consulting and strategic guidance, providing invaluable insights for our institutional clients.',
       image: '/images/team/anoop-swaroep-portrait.jpg',
+    },
+    {
+      name: 'Aashruti Shah',
+      image: '/images/team/aashruti-shah-portrait.jpg',
     },
   ],
   whyChooseUs: [

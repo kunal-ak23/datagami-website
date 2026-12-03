@@ -5,7 +5,7 @@ import { AafmHero, Block, CheckList, InfoCards, aafmCard } from "@/components/se
 import { CTASection } from "@/components/sections/cta-section"
 import { FAQSection } from "@/components/sections/faq-section"
 import { generateItemListSchema } from "@/lib/schemas/item-list"
-import { aafm, aafmHiringNetwork, aafmPrograms } from "@/lib/data/aafm"
+import { aafm, aafmPrograms } from "@/lib/data/aafm"
 
 export const metadata: Metadata = {
   title: "AAFM Finance Degree Programs for Universities",
@@ -27,8 +27,6 @@ export const metadata: Metadata = {
     images: [aafm.heroImage],
   },
 }
-
-const companyCount = aafmHiringNetwork.reduce((n, g) => n + g.companies.length, 0)
 
 const listSchema = generateItemListSchema("AAFM degree programs", aafmPrograms)
 
@@ -114,22 +112,6 @@ export default function AafmPage() {
 
       <Block title="Steps to launch">
         <InfoCards items={aafm.launchSteps.map((s, i) => ({ ...s, label: `Step ${i + 1}` }))} />
-      </Block>
-
-      <Block title="Hiring network" description={`${companyCount} companies in AAFM’s placement list.`} shaded>
-        <div className="space-y-8">
-          {aafmHiringNetwork.map((g) => (
-            <div key={g.title}>
-              <h3 className="text-lg font-semibold text-dark mb-3">{g.title} ({g.companies.length})</h3>
-              <ul className="flex flex-wrap gap-2">
-                {g.companies.map((c) => (
-                  <li key={c} className="glass-card dark:liquid-glass rounded-full px-4 py-1.5 text-sm text-dark">{c}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-        <p className="text-xs text-muted-brand mt-6">A listing does not guarantee a job or an open vacancy.</p>
       </Block>
 
       <FAQSection faqs={aafm.faqs} />

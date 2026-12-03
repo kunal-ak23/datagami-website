@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
 const stats = [
   { value: "100+", label: "Projects Delivered" },
-  { value: "50+", label: "Institutional Clients" },
+  { value: "30+", label: "Institutional Clients" },
   { value: "95%", label: "Client Satisfaction" },
 ]
 
