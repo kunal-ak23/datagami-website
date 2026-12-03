@@ -5,7 +5,7 @@ import {
   ArrowRight, CheckCircle, Layers, Target, Scale, Clock, BarChart3,
 } from "lucide-react"
 
-import { HeroShell, heroButton, heroHeading, heroText } from "@/components/sections/hero-shell"
+import { HeroShell } from "@/components/sections/hero-shell"
 import { SectionHeader } from "@/components/sections/section-header"
 import { FeatureGrid } from "@/components/sections/feature-grid"
 import { CTASection } from "@/components/sections/cta-section"
@@ -203,6 +203,9 @@ const homeFaqs = [
   },
 ]
 
+const homeButton =
+  "inline-flex items-center gap-2 bg-brand text-[#20211F] px-4 xl:px-6 py-3 text-sm xl:text-base font-semibold hover:bg-brand-dark transition-colors"
+
 export default function Home() {
   return (
     <>
@@ -211,28 +214,23 @@ export default function Home() {
         image="/images/site/home-desktop.jpg"
         stats={heroStats.map((s) => ({ value: s.target, label: s.label }))}
       >
-        <img
-          src="/images/logo/datagami-logo.webp"
-          alt="Datagami"
-          className="h-12 w-auto block mb-5 bg-white p-1"
-        />
         <span className="block text-brand text-xs sm:text-sm font-semibold uppercase tracking-wider mb-3">
           Education · Platform · Talent · Software
         </span>
-        <h1 className={heroHeading}>
-          Bridging academia and industry — with programs, platforms and people
+        <h1 className="text-3xl xl:text-[2.6rem] leading-tight text-dark mb-4">
+          Bridging academia and industry with programs, platforms and people
         </h1>
-        <p className={heroText}>
+        <p className="text-base xl:text-lg leading-relaxed text-body mb-7">
           Datagami helps universities and businesses close the gap between learning and the real world — through degree-integrated programs, an AI-powered learning platform, recruitment &amp; staffing, and custom enterprise software.
         </p>
         <div className="flex flex-wrap gap-3">
-          <Link href="#pillars" className={heroButton}>
+          <Link href="#pillars" className={homeButton}>
             Explore Solutions
             <ArrowRight className="size-5" />
           </Link>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 border border-dark text-dark px-7 py-3 font-semibold hover:bg-background transition-colors"
+            className="inline-flex items-center gap-2 border border-dark text-dark px-4 xl:px-6 py-3 text-sm xl:text-base font-semibold hover:bg-background transition-colors"
           >
             Partner with Us
           </Link>
