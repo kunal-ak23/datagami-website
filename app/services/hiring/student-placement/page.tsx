@@ -13,21 +13,21 @@ import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-childr
 export const metadata: Metadata = {
   title: "Student Placement Services for Colleges",
   description:
-    "Comprehensive placement support with 10K+ students placed across 200+ universities. Resume building, interview prep, industry networking, and job matching services.",
+    "Comprehensive placement support with 10K+ students placed across 30+ universities. Resume building, interview prep, industry networking, and job matching services.",
   alternates: {
     canonical: "https://www.datagami.in/services/hiring/student-placement",
   },
   openGraph: {
     title: "Student Placement Services - 10K+ Students Placed Across India",
     description:
-      "Comprehensive placement support with 10K+ students placed across 200+ universities. Resume building, interview prep, industry networking, and job matching services.",
+      "Comprehensive placement support with 10K+ students placed across 30+ universities. Resume building, interview prep, industry networking, and job matching services.",
     images: ["/images/hero/hero-students-collaborating.png"],
   },
 }
 
 const stats = [
   { value: "10K+", label: "Students Placed" },
-  { value: "200+", label: "University Partners" },
+  { value: "30+", label: "University Partners" },
   { value: "85%", label: "First-Job Placement" },
 ]
 
@@ -36,7 +36,7 @@ const focusAreas = [
     icon: <GraduationCap className="size-6" />,
     title: "University Partnerships",
     description:
-      "Deep collaborations with 200+ universities and colleges to identify and prepare top graduating talent.",
+      "Deep collaborations with 30+ universities and colleges to identify and prepare top graduating talent.",
   },
   {
     icon: <Building2 className="size-6" />,

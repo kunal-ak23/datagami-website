@@ -45,7 +45,7 @@ const processSteps = [
   {
     icon: Rocket,
     title: "Partnership Launch",
-    description: "We kick off execution together — from onboarding to delivery — ensuring a seamless experience.",
+    description: "We kick off execution together, from onboarding to delivery, ensuring a seamless experience.",
   },
 ]
 

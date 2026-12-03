@@ -48,7 +48,7 @@ const pillars = [
   {
     icon: <Monitor className="size-7" />,
     title: "Learning Platform",
-    description: "EduDron — an AI-powered LMS that runs the entire learner journey from one platform.",
+    description: "EduDron, an AI-powered LMS that runs the entire learner journey from one platform.",
     href: "#platform",
   },
   {
@@ -80,7 +80,7 @@ const educationPrograms = [
     icon: <Code className="size-6" />,
     image: "/images/cards/techlearn-card.png",
     description:
-      "Industry-ready specialisations in cloud, cyber security, AI, data science and financial engineering — integrate them into any IT degree.",
+      "Industry-ready specialisations in cloud, cyber security, AI, data science and financial engineering. Integrate them into any IT degree.",
   },
   {
     title: "IBM ICE",
@@ -96,7 +96,7 @@ const educationPrograms = [
     icon: <BookOpen className="size-6" />,
     image: "/images/short-term-courses/program-in-action.png",
     description:
-      "UGC & NEP 2020-aligned, credit-linked skill courses for UG & PG students — career-ready credentials across 10+ in-demand domains.",
+      "UGC & NEP 2020-aligned, credit-linked skill courses for UG & PG students: career-ready credentials across 10+ in-demand domains.",
   },
 ]
 
@@ -104,9 +104,9 @@ const featureRows = [
   {
     id: "platform",
     eyebrow: "Learning Platform",
-    title: "EduDron — the entire learner journey on one AI-powered platform",
+    title: "EduDron: the entire learner journey on one AI-powered platform",
     description:
-      "EduDron replaces 3–5 disconnected tools with a single intelligent LMS — AI-built courses, proctored exams, verified certificates, business simulations, career mapping and a built-in jobs portal.",
+      "EduDron replaces 3–5 disconnected tools with a single intelligent LMS: AI-built courses, proctored exams, verified certificates, business simulations, career mapping and a built-in jobs portal.",
     points: [
       "AI-assisted course authoring",
       "Proctored exams (instructor or AI-evaluated)",
@@ -128,9 +128,9 @@ const featureRows = [
   {
     id: "talent",
     eyebrow: "Talent & Hiring",
-    title: "Recruitment & Staffing — delivered as a service",
+    title: "Recruitment & Staffing: delivered as a service",
     description:
-      "We connect organisations with high-caliber professionals across technology, life sciences, engineering, finance and more — handling everything from sourcing and screening to onboarding, so you hire faster and smarter.",
+      "We connect organisations with high-caliber professionals across technology, life sciences, engineering, finance and more, handling everything from sourcing and screening to onboarding, so you hire faster and smarter.",
     points: [
       "Recruitment as a Service (RaaS)",
       "Permanent, contract & contract-to-hire",
@@ -152,7 +152,7 @@ const featureRows = [
     eyebrow: "Enterprise Software",
     title: "Custom enterprise software, AI platforms & managed infrastructure",
     description:
-      "Custom software engineering, AI-enabled platforms, and NOC/SOC enterprise infrastructure for institutions that demand control. We architect systems — we don't deploy templates.",
+      "Custom software engineering, AI-enabled platforms, and NOC/SOC enterprise infrastructure for institutions that demand control. We architect systems. We don't deploy templates.",
     points: [
       "Custom enterprise software in production",
       "Enterprise infrastructure & managed services",
@@ -184,12 +184,12 @@ const homeFaqs = [
   {
     question: "What does Datagami offer?",
     answer:
-      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (AAFM Programs, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions — for universities, institutions and businesses.",
+      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (AAFM Programs, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions, for universities, institutions and businesses.",
   },
   {
     question: "How many universities does Datagami partner with?",
     answer:
-      "Datagami partners with 50+ universities and institutions, impacting over 10,000 students through 200+ programs delivered across BFSI, technology, AI, data science, cyber security and more.",
+      "Datagami partners with 30+ universities and institutions, impacting over 10,000 students through 200+ programs delivered across BFSI, technology, AI, data science, cyber security and more.",
   },
   {
     question: "Who is Datagami for?",
@@ -221,7 +221,7 @@ export default function Home() {
           Bridging academia and industry with programs, platforms and people
         </h1>
         <p className="text-base xl:text-lg leading-relaxed text-body mb-7">
-          Datagami helps universities and businesses close the gap between learning and the real world — through degree-integrated programs, an AI-powered learning platform, recruitment &amp; staffing, and custom enterprise software.
+          Datagami helps universities and businesses close the gap between learning and the real world, through degree-integrated programs, an AI-powered learning platform, recruitment &amp; staffing, and custom enterprise software.
         </p>
         <div className="flex flex-wrap gap-3">
           <Link href="#pillars" className={homeButton}>
@@ -252,7 +252,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             title="Four ways we partner with you"
-            description="One company across the full arc — from designing programs to placing graduates and building the systems that run it all."
+            description="One company across the full arc, from designing programs to placing graduates and building the systems that run it all."
             
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -282,7 +282,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             title="Education programs that embed into your degrees"
-            description="Industry-aligned programs and skill-based courses universities plug into any curriculum — with certifications, hands-on projects and placement support."
+            description="Industry-aligned programs and skill-based courses universities plug into any curriculum, with certifications, hands-on projects and placement support."
             
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -363,7 +363,7 @@ export default function Home() {
       {/* 6. Mid CTA */}
       <CTASection
         title="Ready to transform your institution or business?"
-        description="Tell us your goals — we'll tailor the programs, platform, talent or software to fit."
+        description="Tell us your goals. We'll tailor the programs, platform, talent or software to fit."
         buttonText="Partner with Datagami"
         buttonHref="/contact"
         variant="primary"

@@ -65,7 +65,7 @@ const deliverHighlights = [
   {
     icon: <Boxes className="size-8 text-brand" />,
     title: "10+ In-Demand Domains",
-    description: "AI/ML, Data Science, Cybersecurity, Cloud, and more — pick what fits your departments.",
+    description: "AI/ML, Data Science, Cybersecurity, Cloud, and more. Pick what fits your departments.",
   },
   {
     icon: <Clock className="size-8 text-brand" />,
@@ -280,12 +280,12 @@ const whySkillBased = [
   {
     icon: <GraduationCap className="size-8 text-brand" />,
     title: "NEP 2020 & UGC Aligned",
-    description: "Built around the UGC's 2024 Guidelines for Skill-Based Courses & Micro-Credentials — the official framework realising NEP 2020's shift to holistic, skill-oriented education.",
+    description: "Built around the UGC's 2024 Guidelines for Skill-Based Courses & Micro-Credentials: the official framework realising NEP 2020's shift to holistic, skill-oriented education.",
   },
   {
     icon: <Layers3 className="size-8 text-brand" />,
     title: "Credit-Linked (NCrF)",
-    description: "Structured for the National Credit Framework, where students can earn up to 50% of their degree credits through skill-based courses — bankable in the Academic Bank of Credits.",
+    description: "Structured for the National Credit Framework, where students can earn up to 50% of their degree credits through skill-based courses, bankable in the Academic Bank of Credits.",
   },
   {
     icon: <Briefcase className="size-8 text-brand" />,
@@ -295,17 +295,17 @@ const whySkillBased = [
   {
     icon: <Building2 className="size-8 text-brand" />,
     title: "Industry-Led Delivery",
-    description: "Taught by industry experts with real projects — the academia–industry collaboration model the UGC framework explicitly promotes for up-to-date, hands-on learning.",
+    description: "Taught by industry experts with real projects: the academia–industry collaboration model the UGC framework explicitly promotes for up-to-date, hands-on learning.",
   },
   {
     icon: <Award className="size-8 text-brand" />,
     title: "Stackable Micro-Credentials",
-    description: "Short-term, targeted and stackable — supporting the lifelong-learning, upskilling and reskilling pathways at the heart of the micro-credential model.",
+    description: "Short-term, targeted and stackable, supporting the lifelong-learning, upskilling and reskilling pathways at the heart of the micro-credential model.",
   },
   {
     icon: <FileCheck className="size-8 text-brand" />,
     title: "Recognised & Verifiable",
-    description: "Verifiable certification aligned to national frameworks (NCrF / NSQF level 4.5+), giving credits genuine recognition and mobility — and strengthening every student's placement profile.",
+    description: "Verifiable certification aligned to national frameworks (NCrF / NSQF level 4.5+), giving credits genuine recognition and mobility, and strengthening every student's placement profile.",
   },
 ]
 
@@ -340,7 +340,7 @@ export default function ShortTermCoursesPage() {
       {/* Hero */}
       <HeroDark
         heading="Skill-Based Short-Term Courses"
-        subtitle="UGC & NEP 2020-aligned, credit-linked skill-based courses for undergraduate and postgraduate students — layered on top of your curriculum to produce career-ready graduates with verifiable credentials."
+        subtitle="UGC & NEP 2020-aligned, credit-linked skill-based courses for undergraduate and postgraduate students, layered on top of your curriculum to produce career-ready graduates with verifiable credentials."
         accentColor="text-brand"
         badgeText="University Partnership Proposal"
         stats={heroStats}
@@ -355,7 +355,7 @@ export default function ShortTermCoursesPage() {
           <FadeIn>
             <SectionHeader
               title="Why Take Datagami's Skill-Based Short-Term Courses"
-              description="Our programs are built to the University Grants Commission's 2024 Guidelines for Skill-Based Courses & Micro-Credentials — so the skills students gain come with real academic recognition."
+              description="Our programs are built to the University Grants Commission's 2024 Guidelines for Skill-Based Courses & Micro-Credentials, so the skills students gain come with real academic recognition."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -385,7 +385,7 @@ export default function ShortTermCoursesPage() {
           <FadeIn>
             <SectionHeader
               title="Today's Graduates Need Both"
-              description="Academic depth and applied, industry-current skills — together."
+              description="Academic depth and applied, industry-current skills, together."
             />
           </FadeIn>
           <div className="grid md:grid-cols-[1fr_auto_1fr_auto_1fr] gap-6 items-stretch max-w-6xl mx-auto">
@@ -412,7 +412,7 @@ export default function ShortTermCoursesPage() {
                 <span className="text-xs font-semibold uppercase tracking-wider text-brand">We Add</span>
                 <h3 className="text-xl font-bold text-dark mt-2 mb-3">Applied Layer</h3>
                 <p className="text-sm text-muted-brand">
-                  Hands-on tooling, current tech stacks, real industry projects, and verifiable certifications — layered on top of your curriculum.
+                  Hands-on tooling, current tech stacks, real industry projects, and verifiable certifications, layered on top of your curriculum.
                 </p>
               </div>
             </FadeIn>
@@ -427,7 +427,7 @@ export default function ShortTermCoursesPage() {
                 <span className="text-xs font-semibold uppercase tracking-wider text-brand">The Result</span>
                 <h3 className="text-xl font-bold text-dark mt-2 mb-3">Career-Ready Graduates</h3>
                 <p className="text-sm text-muted-brand">
-                  With academic credentials, applied portfolios, and industry-recognised certifications — the full package employers are hiring for.
+                  With academic credentials, applied portfolios, and industry-recognised certifications: the full package employers are hiring for.
                 </p>
               </div>
             </FadeIn>
@@ -607,7 +607,7 @@ export default function ShortTermCoursesPage() {
           <FadeIn>
             <SectionHeader
               title="Certification & Recognition"
-              description="Every student who clears all three assessment components receives a Certificate of Completion issued by Datagami in association with industry partners — with verifiable IDs and QR-based authentication."
+              description="Every student who clears all three assessment components receives a Certificate of Completion issued by Datagami in association with industry partners, with verifiable IDs and QR-based authentication."
             />
           </FadeIn>
           <div className="grid lg:grid-cols-2 gap-8 items-center max-w-6xl mx-auto">
@@ -621,7 +621,7 @@ export default function ShortTermCoursesPage() {
                   loading="lazy"
                 />
                 <figcaption className="text-center text-xs text-muted-brand mt-3 mb-1">
-                  Sample certificate — co-branded &amp; QR-verifiable
+                  Sample certificate: co-branded &amp; QR-verifiable
                 </figcaption>
               </figure>
             </FadeIn>
@@ -652,7 +652,7 @@ export default function ShortTermCoursesPage() {
           <FadeIn>
             <SectionHeader
               title="Course Catalogue"
-              description="A wide catalogue of programs across in-demand categories — pick what fits your departments. Detailed module-wise syllabus & tooling list shared on confirmation of selected courses."
+              description="A wide catalogue of programs across in-demand categories. Pick what fits your departments. Detailed module-wise syllabus & tooling list shared on confirmation of selected courses."
             />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -679,14 +679,14 @@ export default function ShortTermCoursesPage() {
           <FadeIn>
             <SectionHeader
               title="Program in Action"
-              description="On-campus delivery at our partner universities — hands-on training, SME sessions, and bootcamps."
+              description="On-campus delivery at our partner universities: hands-on training, SME sessions, and bootcamps."
             />
           </FadeIn>
           <FadeIn>
             <div className="rounded-2xl overflow-hidden glass-card dark:liquid-glass p-2 max-w-5xl mx-auto">
               <img
                 src="/images/short-term-courses/program-in-action.png"
-                alt="Datagami short-term course delivery on campus — classroom training, lectures, and bootcamp sessions"
+                alt="Datagami short-term course delivery on campus: classroom training, lectures, and bootcamp sessions"
                 className="w-full rounded-xl object-cover"
                 loading="lazy"
               />
@@ -701,7 +701,7 @@ export default function ShortTermCoursesPage() {
           <FadeIn>
             <SectionHeader
               title="Faculty & Student Testimonials"
-              description="Real voices from our partner universities — shared publicly on LinkedIn by faculty and students."
+              description="Real voices from our partner universities, shared publicly on LinkedIn by faculty and students."
             />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto">
@@ -744,7 +744,7 @@ export default function ShortTermCoursesPage() {
           <FadeIn>
             <SectionHeader
               title="Engagement Process"
-              description="From conversation to certification — a transparent, milestone-based partnership."
+              description="From conversation to certification: a transparent, milestone-based partnership."
             />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -771,7 +771,7 @@ export default function ShortTermCoursesPage() {
           <FadeIn>
             <SectionHeader
               title="Why Datagami"
-              description="NEP 2020 aligned — ready-to-deploy skill-based components that strengthen NEP compliance."
+              description="NEP 2020 aligned: ready-to-deploy skill-based components that strengthen NEP compliance."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

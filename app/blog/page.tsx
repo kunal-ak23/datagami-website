@@ -32,7 +32,7 @@ const staticFeaturedPost = {
   title: "The Future of EdTech in India",
   category: "Technology",
   excerpt:
-    "How artificial intelligence, cloud computing, and digital-first curricula are reshaping higher education across India — and what institutions need to do to stay ahead.",
+    "How artificial intelligence, cloud computing, and digital-first curricula are reshaping higher education across India, and what institutions need to do to stay ahead.",
   date: "March 10, 2026",
   slug: "#",
 }
@@ -42,7 +42,7 @@ const staticBlogPosts = [
     title: "How UPI is Transforming Financial Literacy",
     category: "Finance",
     excerpt:
-      "The UPI revolution isn't just about payments — it's creating an unprecedented opportunity to build financial literacy from the ground up.",
+      "The UPI revolution isn't just about payments. It's creating an unprecedented opportunity to build financial literacy from the ground up.",
     date: "February 28, 2026",
     slug: "#",
     imageSrc: "/images/blog/upi-fintech.png",
@@ -60,7 +60,7 @@ const staticBlogPosts = [
     title: "Cloud Computing Career Paths in 2026",
     category: "Careers",
     excerpt:
-      "From cloud architect to DevOps engineer — the most in-demand cloud roles and the certifications that matter.",
+      "From cloud architect to DevOps engineer: the most in-demand cloud roles and the certifications that matter.",
     date: "January 30, 2026",
     slug: "#",
     imageSrc: "/images/blog/cloud-computing-careers.png",

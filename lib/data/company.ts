@@ -59,12 +59,12 @@ export const company: CompanyData = {
     },
   ],
   stats: {
-    partnerUniversities: '50+',
+    partnerUniversities: '30+',
     studentsImpacted: '10K+',
     programsDelivered: '200+',
   },
   about:
-    'Datagami is a trusted education and enterprise solutions partner. We empower universities, institutions, businesses, and corporates to bridge the gap between academia and industry. We provide comprehensive education technology and consulting services including LMS and ERP implementation, industry-aligned training programs, recruitment and placement assistance, and strategic consulting for measurable success.\n\nWith expertise across multiple sectors — BFSI, information technology, healthcare, agriculture, management, cybersecurity, cloud computing, manufacturing, and data analytics — we help organizations deliver future-ready, skill-based education that meets global standards and drives workforce transformation.',
+    'Datagami is a trusted education and enterprise solutions partner. We empower universities, institutions, businesses, and corporates to bridge the gap between academia and industry. We provide comprehensive education technology and consulting services including LMS and ERP implementation, industry-aligned training programs, recruitment and placement assistance, and strategic consulting for measurable success.\n\nWith expertise across multiple sectors (BFSI, information technology, healthcare, agriculture, management, cybersecurity, cloud computing, manufacturing, and data analytics), we help organizations deliver future-ready, skill-based education that meets global standards and drives workforce transformation.',
   mission:
     'To transform education by creating meaningful connections between learning and real-world application, leveraging cutting-edge technology solutions that bridge the skills gap effectively, and ensuring every student graduates with the skills and confidence to thrive in tomorrow\'s economy.',
   vision:
@@ -92,7 +92,7 @@ export const company: CompanyData = {
     },
     {
       title: 'Inclusivity',
-      description: 'We champion equal access to quality education, ensuring that every learner — regardless of background — has opportunities to succeed and grow.',
+      description: 'We champion equal access to quality education, ensuring that every learner, regardless of background, has opportunities to succeed and grow.',
     },
   ],
   story:

@@ -42,12 +42,12 @@ const heroStats = [
 const skillGap = [
   { icon: <TrendingUp className="size-6 text-brand" />, title: "Technology is disrupting faster than curricula", description: "Business models and tech change rapidly, while university curricula struggle to keep pace." },
   { icon: <Users className="size-6 text-brand" />, title: "Graduates aren't readily deployable", description: "Industry adds cost in time and money re-skilling fresh graduates for real-world roles." },
-  { icon: <Target className="size-6 text-brand" />, title: "ICE closes the gap", description: "Industry-aligned, project-based skilling embedded inside the degree — so students graduate job-ready." },
+  { icon: <Target className="size-6 text-brand" />, title: "ICE closes the gap", description: "Industry-aligned, project-based skilling embedded inside the degree, so students graduate job-ready." },
 ]
 
 const whatSetsApart = [
   { icon: <Target className="size-7 text-brand" />, title: "Focus on Industry Preparedness", description: "Curriculum, projects and mentoring designed around real industry problems and current technology stacks." },
-  { icon: <GraduationCap className="size-7 text-brand" />, title: "Well-Planned Teaching Methodology", description: "A structured Project-Based Learning model — faculty trained by IBM, delivered through workshops, labs and guest lectures." },
+  { icon: <GraduationCap className="size-7 text-brand" />, title: "Well-Planned Teaching Methodology", description: "A structured Project-Based Learning model: faculty trained by IBM, delivered through workshops, labs and guest lectures." },
   { icon: <Briefcase className="size-7 text-brand" />, title: "Enhanced Employability", description: "IBM-recognised digital badges and a portfolio of real projects that employers actively recruit for." },
 ]
 
@@ -91,8 +91,8 @@ const components = [
   { icon: <BookOpen className="size-6 text-brand" />, title: "Curriculum Workshop", description: "Joint workshops to map the IBM curriculum onto your academic structure." },
   { icon: <GraduationCap className="size-6 text-brand" />, title: "Teach-the-Trainer (T3)", description: "IBM trains your faculty to deliver the specialisation in-house." },
   { icon: <Mic className="size-6 text-brand" />, title: "Industry Guest Lectures", description: "Webinars and seminars led by IBM and industry experts." },
-  { icon: <BookMarked className="size-6 text-brand" />, title: "Content Delivery — Books", description: "Physical course content and reference material for students." },
-  { icon: <Monitor className="size-6 text-brand" />, title: "Content Delivery — Online Portal", description: "Digital learning content delivered through the IBM ICE portal." },
+  { icon: <BookMarked className="size-6 text-brand" />, title: "Content Delivery: Books", description: "Physical course content and reference material for students." },
+  { icon: <Monitor className="size-6 text-brand" />, title: "Content Delivery: Online Portal", description: "Digital learning content delivered through the IBM ICE portal." },
   { icon: <Package className="size-6 text-brand" />, title: "Student & Faculty Kits", description: "Non-academic delivery kits for students and faculty." },
   { icon: <Trophy className="size-6 text-brand" />, title: "National Hackathons", description: "Competitive national hackathons that put learning into practice." },
 ]
@@ -124,15 +124,15 @@ const ibmIceFaqs = [
   },
   {
     question: "How is IBM ICE delivered?",
-    answer: "Through curriculum workshops, Teach-the-Trainer (T3) faculty enablement, industry guest lectures, physical and online content, student & faculty kits, and national hackathons — built around a Project-Based Learning model with real IBM mentors.",
+    answer: "Through curriculum workshops, Teach-the-Trainer (T3) faculty enablement, industry guest lectures, physical and online content, student & faculty kits, and national hackathons, built around a Project-Based Learning model with real IBM mentors.",
   },
   {
     question: "What credentials do students earn?",
-    answer: "Students earn globally recognised IBM Digital Badges — verifiable credentials that validate real, industry-aligned skills and strengthen employability.",
+    answer: "Students earn globally recognised IBM Digital Badges: verifiable credentials that validate real, industry-aligned skills and strengthen employability.",
   },
   {
     question: "What are the placement outcomes?",
-    answer: "ICE students have been placed across MNCs, global system integrators, ISVs and R&D organisations — including IBM, Dell R&D, Cognizant, Infosys, Wipro, Qualcomm, Tech Mahindra and more.",
+    answer: "ICE students have been placed across MNCs, global system integrators, ISVs and R&D organisations, including IBM, Dell R&D, Cognizant, Infosys, Wipro, Qualcomm, Tech Mahindra and more.",
   },
 ]
 
@@ -164,7 +164,7 @@ export default function IBMICEPage() {
       {/* Hero */}
       <HeroDark
         heading="IBM ICE"
-        subtitle="IBM Innovation Centre for Education — the future is now. Industry-aligned, IBM-certified technology specialisations embedded into your degree programs through Project-Based Learning."
+        subtitle="IBM Innovation Centre for Education: the future is now. Industry-aligned, IBM-certified technology specialisations embedded into your degree programs through Project-Based Learning."
         accentColor="text-brand"
         badgeText="IBM University Partnership"
         stats={heroStats}
@@ -203,7 +203,7 @@ export default function IBMICEPage() {
             {/* Chart on the right */}
             <FadeIn className="order-1 lg:order-2">
               <figure className="glass-card dark:liquid-glass rounded-2xl p-4 bg-white max-w-md mx-auto lg:max-w-none">
-                <img src="/images/ibm-ice/skill-gap-chart.png" alt="The widening student skill gap — change in disruptive technology versus change in business models and processes over time" className="w-full rounded-lg" loading="lazy" />
+                <img src="/images/ibm-ice/skill-gap-chart.png" alt="The widening student skill gap: change in disruptive technology versus change in business models and processes over time" className="w-full rounded-lg" loading="lazy" />
               </figure>
             </FadeIn>
           </div>
@@ -328,13 +328,13 @@ export default function IBMICEPage() {
           <FadeIn>
             <SectionHeader
               title="The Future-Ready learning framework"
-              description="A Project-Based Learning model: foundation courses, deep technical skills (AI/ML) and an industry domain, all built around a real project — leading to MVPs, internships, placement or higher studies."
+              description="A Project-Based Learning model: foundation courses, deep technical skills (AI/ML) and an industry domain, all built around a real project, leading to MVPs, internships, placement or higher studies."
             />
           </FadeIn>
           <div className="grid lg:grid-cols-2 gap-6 max-w-6xl mx-auto items-start">
             <FadeIn>
               <figure className="glass-card dark:liquid-glass rounded-2xl p-3 bg-white">
-                <img src="/images/ibm-ice/future-ready-framework.png" alt="IBM ICE Framework for Future-Ready Learners — foundation courses, deep technical AI/ML skills and industry domain, around a project, across semesters" className="w-full rounded-xl" loading="lazy" />
+                <img src="/images/ibm-ice/future-ready-framework.png" alt="IBM ICE Framework for Future-Ready Learners: foundation courses, deep technical AI/ML skills and industry domain, around a project, across semesters" className="w-full rounded-xl" loading="lazy" />
               </figure>
             </FadeIn>
             <FadeIn>
@@ -376,7 +376,7 @@ export default function IBMICEPage() {
               </div>
               <h2 className="text-3xl font-bold text-dark mb-4">Globally recognised IBM Digital Badges</h2>
               <p className="text-muted-brand mb-4">
-                Every specialisation culminates in verifiable IBM Digital Badges — credentials students can share with employers that validate real, industry-aligned skills.
+                Every specialisation culminates in verifiable IBM Digital Badges: credentials students can share with employers that validate real, industry-aligned skills.
               </p>
               <div className="space-y-2">
                 {["Verifiable, shareable credential", "Recognised by employers worldwide", "Backed by the IBM brand"].map((p) => (
@@ -406,7 +406,7 @@ export default function IBMICEPage() {
               </figure>
             </FadeIn>
             <FadeIn>
-              <SectionHeader title="Real projects, real mentors" description="Learning is anchored to live industry problems — not just lectures." align="left" />
+              <SectionHeader title="Real projects, real mentors" description="Learning is anchored to live industry problems, not just lectures." align="left" />
               <div className="space-y-3">
                 {projectPoints.map((p) => (
                   <div key={p} className="flex items-start gap-3">

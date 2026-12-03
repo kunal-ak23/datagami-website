@@ -63,7 +63,7 @@ export const techlearn: TechLEARNProgram = {
     {
       question: 'Do I need prior programming experience to join TechLEARN?',
       answer:
-        'Not necessarily. Each specialisation starts with foundational modules — Linux, programming and networking basics — that bring all students up to speed before the advanced cloud, security, AI and data topics.',
+        'Not necessarily. Each specialisation starts with foundational modules (Linux, programming and networking basics) that bring all students up to speed before the advanced cloud, security, AI and data topics.',
     },
     {
       question: 'Are TechLEARN certifications industry-recognized?',
@@ -78,12 +78,12 @@ export const techlearn: TechLEARNProgram = {
     {
       question: 'Can these specialisations be integrated into any degree?',
       answer:
-        'Yes. Each TechLEARN specialisation is designed to be embedded into any IT-related degree — BSc, BCA, B.Tech, MCA or similar — as an integrated, credit-aligned track, or taken as a standalone program.',
+        'Yes. Each TechLEARN specialisation is designed to be embedded into any IT-related degree (BSc, BCA, B.Tech, MCA or similar) as an integrated, credit-aligned track, or taken as a standalone program.',
     },
     {
       question: 'What is the mode of delivery for TechLEARN programs?',
       answer:
-        'TechLEARN uses a blended learning model — instructor-led sessions, hands-on labs, and self-paced online modules — ensuring flexibility without compromising quality.',
+        'TechLEARN uses a blended learning model (instructor-led sessions, hands-on labs, and self-paced online modules), ensuring flexibility without compromising quality.',
     },
   ],
 }
@@ -237,7 +237,7 @@ export const clinomic: ClinomicProgram = {
     {
       question: 'Is the 6-month duration full-time or part-time?',
       answer:
-        'The standard program is full-time. However, select batches offer weekend or evening schedules for working professionals — please contact the admissions team for current availability.',
+        'The standard program is full-time. However, select batches offer weekend or evening schedules for working professionals. Please contact the admissions team for current availability.',
     },
     {
       question: 'What is the placement record for Clinomic graduates?',

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AI & Data Science (GenAI + MLOps) | TechLEARN by Datagami",
     description:
-      "Python → AI/GenAI → Data Science → production MLOps, with BI, cloud and security foundations — cert-benchmarked to CCNA, AWS, Azure, CEH and PL-300.",
+      "Python → AI/GenAI → Data Science → production MLOps, with BI, cloud and security foundations, cert-benchmarked to CCNA, AWS, Azure, CEH and PL-300.",
     images: ["/images/hero/hero-techlearn.png"],
   },
 }
@@ -54,7 +54,7 @@ const foundationModules = [
 ]
 
 const journey = [
-  { num: "01", title: "Foundations", description: "Linux & OS, Python programming and Cisco networking — the technical base." },
+  { num: "01", title: "Foundations", description: "Linux & OS, Python programming and Cisco networking: the technical base." },
   { num: "02", title: "Cloud & Data", description: "AWS cloud administration, Microsoft Azure, statistics and SQL for data." },
   { num: "03", title: "AI & Data Science", description: "AI & Generative AI for app development, plus data science and BI with Power BI and Tableau." },
   { num: "04", title: "Security & Storytelling", description: "Ethical hacking & penetration testing and data visualisation & storytelling." },
@@ -86,7 +86,7 @@ const cloudSecRoles = [
 ]
 
 const courseSchema = generateCourseSchema({
-  name: "AI & Data Science (GenAI + MLOps) — TechLEARN by Datagami",
+  name: "AI & Data Science (GenAI + MLOps) | TechLEARN by Datagami",
   description:
     "A practitioner specialisation from Python and SQL through AI, Generative AI and data science to production MLOps, embeddable into any IT degree and cert-benchmarked to CCNA, AWS, Azure, CEH and PL-300.",
   url: "/services/education/techlearn/ai-data-science",
@@ -111,7 +111,7 @@ export default function AIDataSciencePage() {
 
       <HeroDark
         heading="AI & Data Science"
-        subtitle="A practitioner path from Python and SQL through AI, Generative AI and data science to production-grade MLOps — with business intelligence, cloud and security foundations, benchmarked to recognised industry certifications."
+        subtitle="A practitioner path from Python and SQL through AI, Generative AI and data science to production-grade MLOps, with business intelligence, cloud and security foundations, benchmarked to recognised industry certifications."
         accentColor="text-brand"
         badgeText="Integrated Specialisation · GenAI + MLOps"
         stats={heroStats}
@@ -129,7 +129,7 @@ export default function AIDataSciencePage() {
                 <GraduationCap className="size-7 text-brand" />
               </div>
               <p className="text-muted-brand">
-                <span className="font-semibold text-dark">Integrates into any IT degree.</span> Embed this specialisation as a credit-aligned track within a <span className="font-medium text-dark">BSc, BCA, B.Tech, MCA</span> or any IT-related program — or run it standalone.
+                <span className="font-semibold text-dark">Integrates into any IT degree.</span> Embed this specialisation as a credit-aligned track within a <span className="font-medium text-dark">BSc, BCA, B.Tech, MCA</span> or any IT-related program, or run it standalone.
               </p>
             </div>
           </FadeIn>
@@ -177,7 +177,7 @@ export default function AIDataSciencePage() {
       <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="The learning journey" description="From technical foundations to production AI — with real projects and internships." />
+            <SectionHeader title="The learning journey" description="From technical foundations to production AI, with real projects and internships." />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {journey.map((j) => (
