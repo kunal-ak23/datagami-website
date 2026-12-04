@@ -105,7 +105,7 @@ export const company: CompanyData = {
       linkedin: 'https://www.linkedin.com/in/dhaval-shah-064482a/',
       title: 'Founder & Chief Executive Officer',
       bio: 'Forward-focused leader with 25+ years of experience driving business development strategy across domains and aligning teams to deliver on strategic goals, as alliance and practice head.',
-      image: '/images/team/dhaval-shah-linkedin.png',
+      image: '/images/team/dhaval-shah-linkedin-aligned.png',
     },
     {
       name: 'Dr Sanjay Daga',

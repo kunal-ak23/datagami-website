@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Image from "next/image"
 import { mumbaiOfficeFullAddress } from "@/lib/data/office"
 import { MapPin, Target, Eye, Linkedin } from "lucide-react"
 import { HeroFull } from "@/components/sections/hero-full"
@@ -196,14 +197,15 @@ export default function AboutPage() {
             {team.map((member) => (
               <StaggerItem key={member.name}>
                 <div className="glass-card dark:liquid-glass rounded-2xl p-6 text-center h-full flex flex-col items-center hover:shadow-brand-md transition-all">
-                  <img
+                  {member.image && <Image
                     src={member.image}
                     alt={member.name}
                     width={640}
                     height={640}
+                    sizes="(max-width: 640px) 256px, (max-width: 1024px) 40vw, 256px"
                     loading="lazy"
                     className="mb-5 w-full max-w-64 aspect-square object-cover"
-                  />
+                  />}
                   <h3 className="text-base font-bold text-dark">{member.name}</h3>
                   {member.title && (
                     <p className="text-sm font-medium text-brand mt-1 mb-3 min-h-[2.5rem] flex items-center justify-center">
