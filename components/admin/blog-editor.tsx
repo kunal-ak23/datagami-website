@@ -84,7 +84,7 @@ export function BlogEditor({ initialData, onSubmit, submitLabel }: BlogEditorPro
   const [seoOpen, setSeoOpen] = useState(false)
   const [geoOpen, setGeoOpen] = useState(false)
   const [showImageUpload, setShowImageUpload] = useState(false)
-  const [slugManuallyEdited, setSlugManuallyEdited] = useState(false)
+  const [slugManuallyEdited, setSlugManuallyEdited] = useState(Boolean(initialData?.slug))
 
   const editor = useEditor({
     extensions: [
@@ -181,7 +181,7 @@ export function BlogEditor({ initialData, onSubmit, submitLabel }: BlogEditorPro
           value={title}
           onChange={(e) => setTitle(e.target.value)}
           placeholder="Post title"
-          className="w-full text-2xl font-bold bg-transparent border-none text-white placeholder:text-gray-500 focus:outline-none"
+          className="w-full text-2xl font-bold bg-transparent border-none text-dark placeholder:text-gray-500 focus:outline-none"
         />
 
         {/* Slug */}
