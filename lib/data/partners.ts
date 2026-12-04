@@ -15,7 +15,7 @@ export const universityPartners: Partner[] = [
   { name: 'Marwadi University', logo: '/images/logos/universities/marwadi.png', website: 'https://www.marwadiuniversity.ac.in/' },
   { name: 'MGM University', logo: '/images/logos/universities/mgm.png', website: 'https://www.mgmu.ac.in/' },
   { name: 'Pillai University', logo: '/images/logos/universities/pillai.png' },
-  { name: 'Bharatiya Vidyapeeth University', logo: '/images/logos/universities/bharati-vidyapeeth.webp', website: 'https://www.bvuniversity.edu.in/' },
+  { name: 'Bharati Vidyapeeth', logo: '/images/logos/universities/bharati-vidyapeeth.webp', website: 'https://www.bvuniversity.edu.in/' },
   { name: 'Sankalchand Patel University', logo: '/images/logos/universities/sankalchand-patel.png' },
   { name: 'Kaveri University', logo: '/images/logos/universities/kaveri.svg' },
   { name: 'Amity University, Chandigarh', logo: '/images/logos/universities/amity-chandigarh.jpeg' },
