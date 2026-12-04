@@ -11,6 +11,8 @@ import { FadeIn } from "@/components/motion/fade-in"
 
 export const dynamic = "force-dynamic"
 
+const PAGE_SIZE = 12
+
 export const metadata: Metadata = {
   title: "University Partnerships, Events & Campus Gallery",
   description:
@@ -27,15 +29,15 @@ export const metadata: Metadata = {
 }
 
 interface PageProps {
-  searchParams: Promise<{ category?: string }>
+  searchParams: Promise<{ category?: string; page?: string }>
 }
 
 export default async function GalleryPage({ searchParams }: PageProps) {
-  const { category } = await searchParams
+  const { category, page } = await searchParams
   const activeCategory = category || "All"
 
   const dbItems = await prisma.galleryItem.findMany({
-    orderBy: { sortOrder: "asc" },
+    orderBy: [{ sortOrder: "asc" }, { createdAt: "desc" }, { id: "asc" }],
   })
 
   // Only publish records with usable event media. An empty database should
@@ -68,10 +70,26 @@ export default async function GalleryPage({ searchParams }: PageProps) {
   const categories = ["All", ...Array.from(new Set(allItems.map((i) => i.category)))]
 
   // Filter by category if not "All"
-  const items =
+  const filteredItems =
     activeCategory === "All"
       ? allItems
       : allItems.filter((item) => item.category === activeCategory)
+
+  const totalPages = Math.max(1, Math.ceil(filteredItems.length / PAGE_SIZE))
+  const requestedPage = typeof page === "string" && /^[1-9]\d*$/.test(page) ? Number(page) : 1
+  const currentPage = Math.min(Number.isSafeInteger(requestedPage) ? requestedPage : 1, totalPages)
+  const start = (currentPage - 1) * PAGE_SIZE
+  const items = filteredItems.slice(start, start + PAGE_SIZE)
+  const pageNumbers = Array.from(new Set([1, currentPage - 1, currentPage, currentPage + 1, totalPages]))
+    .filter((number) => number >= 1 && number <= totalPages)
+    .sort((a, b) => a - b)
+  const pageHref = (number: number) => {
+    const params = new URLSearchParams()
+    if (activeCategory !== "All") params.set("category", activeCategory)
+    if (number > 1) params.set("page", String(number))
+    return `/gallery${params.size ? `?${params.toString()}` : ""}#gallery-results`
+  }
+  const pageLinkClass = "inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-3 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
 
   return (
     <>
@@ -110,9 +128,41 @@ export default async function GalleryPage({ searchParams }: PageProps) {
         </section>
 
         {/* Gallery Grid */}
-        <section className="pb-16">
+        <section id="gallery-results" className="pb-16 scroll-mt-28" aria-label="Gallery results">
           {items.length > 0 ? (
-            <GalleryLightbox items={items} />
+            <>
+              <p className="mb-6 text-sm text-muted-brand" role="status">
+                Showing {start + 1}–{start + items.length} of {filteredItems.length} posts
+              </p>
+              <GalleryLightbox key={`${activeCategory}:${currentPage}`} items={items} />
+              {totalPages > 1 && (
+                <nav aria-label="Gallery pagination" className="mt-10 flex flex-wrap items-center justify-center gap-2">
+                  {currentPage > 1 ? (
+                    <Link href={pageHref(currentPage - 1)} rel="prev" className={`${pageLinkClass} bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700`}>Previous</Link>
+                  ) : (
+                    <span aria-disabled="true" className={`${pageLinkClass} text-muted-brand opacity-50`}>Previous</span>
+                  )}
+                  {pageNumbers.map((number, index) => (
+                    <span key={number} className="inline-flex items-center gap-2">
+                      {index > 0 && number - pageNumbers[index - 1] > 1 && <span aria-hidden="true" className="px-1 text-muted-brand">…</span>}
+                      <Link
+                        href={pageHref(number)}
+                        aria-label={`Page ${number}`}
+                        aria-current={number === currentPage ? "page" : undefined}
+                        className={`${pageLinkClass} ${number === currentPage ? "bg-brand text-dark" : "bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700"}`}
+                      >
+                        {number}
+                      </Link>
+                    </span>
+                  ))}
+                  {currentPage < totalPages ? (
+                    <Link href={pageHref(currentPage + 1)} rel="next" className={`${pageLinkClass} bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700`}>Next</Link>
+                  ) : (
+                    <span aria-disabled="true" className={`${pageLinkClass} text-muted-brand opacity-50`}>Next</span>
+                  )}
+                </nav>
+              )}
+            </>
           ) : (
             <FadeIn>
               <p className="text-center text-muted-brand py-16">
