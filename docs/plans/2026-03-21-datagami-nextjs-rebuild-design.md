@@ -268,5 +268,5 @@ Every page gets unique: title, description, OG tags, Twitter cards, canonical UR
 
 - **Email:** query@datagami.in
 - **Phone:** +91 97029 34397 / +91 77381 70621
-- **Mumbai:** 309, Crescent Business Square, Khairani Rd, Saki Naka, Mumbai, Maharashtra 400072
+- **Mumbai:** 205, 2nd Floor, Trade Corner, Sakinaka Junction, Saki Vihar Rd, Andheri East, Mumbai, Maharashtra 400072 (address updated 4 December 2026)
 - **Bengaluru:** 191, 2nd Floor, Appanna Building, K V Byregowda Circle, Jakkuru, Bengaluru, Karnataka 560064

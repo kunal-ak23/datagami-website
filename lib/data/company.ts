@@ -1,3 +1,5 @@
+import { mumbaiOfficeFullAddress } from './office'
+
 // ---------------------------------------------------------------------------
 // Company – static content data
 // ---------------------------------------------------------------------------
@@ -54,8 +56,7 @@ export const company: CompanyData = {
   offices: [
     {
       city: 'Mumbai',
-      address:
-        '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra 400072',
+      address: mumbaiOfficeFullAddress,
     },
   ],
   stats: {

@@ -1,3 +1,5 @@
+import { mumbaiOfficeAddress } from '@/lib/data/office'
+
 export const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
@@ -13,11 +15,7 @@ export const organizationSchema = {
   address: [
     {
       '@type': 'PostalAddress',
-      streetAddress: '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East',
-      addressLocality: 'Mumbai',
-      addressRegion: 'Maharashtra',
-      postalCode: '400072',
-      addressCountry: 'IN',
+      ...mumbaiOfficeAddress,
     },
   ],
   // Datagami serves institutions and businesses across India.
@@ -64,11 +62,7 @@ export const localBusinessSchemas = [
     email: 'query@datagami.in',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East',
-      addressLocality: 'Mumbai',
-      addressRegion: 'Maharashtra',
-      postalCode: '400072',
-      addressCountry: 'IN',
+      ...mumbaiOfficeAddress,
     },
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
