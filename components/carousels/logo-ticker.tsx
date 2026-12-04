@@ -9,11 +9,13 @@ export function LogoTicker({ logos }: LogoTickerProps) {
   const allLogos = [...logos, ...logos]
 
   return (
-    <div className="overflow-hidden">
-      <div className="flex animate-scroll gap-8 items-center">
+    <div className="logo-ticker overflow-hidden focus-visible:outline-2 focus-visible:outline-brand" tabIndex={0} role="region" aria-label="University and industry partners">
+      {/* The trailing gap makes each duplicated half exactly the same width. */}
+      <div className="flex w-max animate-scroll gap-8 pr-8 items-center">
         {allLogos.map((logo, i) => (
           <div
             key={i}
+            aria-hidden={i >= logos.length ? true : undefined}
             className="flex-shrink-0 transition-all duration-300"
           >
             {logo.src ? (

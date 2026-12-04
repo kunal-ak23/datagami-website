@@ -245,12 +245,24 @@
 }
 
 .animate-scroll {
-  animation: scroll 30s linear infinite;
+  /* Traverse the full logo row instead of half the viewport. */
+  animation: scroll 60s linear infinite;
+}
+
+.logo-ticker:hover .animate-scroll,
+.logo-ticker:focus-within .animate-scroll {
+  animation-play-state: paused;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .animate-scroll {
     animation: none;
+  }
+  .logo-ticker {
+    overflow-x: auto;
+  }
+  .logo-ticker [aria-hidden="true"] {
+    display: none;
   }
 }
 
