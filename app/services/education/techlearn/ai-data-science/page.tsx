@@ -50,7 +50,7 @@ const foundationModules = [
   { icon: <Cloud className="size-6 text-brand" />, title: "AWS Cloud Administration" },
   { icon: <Server className="size-6 text-brand" />, title: "Microsoft Azure" },
   { icon: <Lock className="size-6 text-brand" />, title: "Ethical Hacking & Pentest" },
-  { icon: <Briefcase className="size-6 text-brand" />, title: "Projects & Internships" },
+  { icon: <Briefcase className="size-6 text-brand" />, title: "Projects & Internship" },
 ]
 
 const journey = [
@@ -58,7 +58,7 @@ const journey = [
   { num: "02", title: "Cloud & Data", description: "AWS cloud administration, Microsoft Azure, statistics and SQL for data." },
   { num: "03", title: "AI & Data Science", description: "AI & Generative AI for app development, plus data science and BI with Power BI and Tableau." },
   { num: "04", title: "Security & Storytelling", description: "Ethical hacking & penetration testing and data visualisation & storytelling." },
-  { num: "05", title: "Production & Practice", description: "MLOps & AI production, a secure cloud-infrastructure project and structured internships." },
+  { num: "05", title: "Production & Practice", description: "MLOps & AI production, a secure cloud-infrastructure project and one structured internship." },
 ]
 
 const certs = ["CCNA 200-301", "AWS SAA-C03", "Microsoft AZ-104", "EC-Council CEH", "Microsoft PL-300 (Power BI)", "Tableau Desktop Specialist"]
@@ -177,7 +177,7 @@ export default function AIDataSciencePage() {
       <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="The learning journey" description="From technical foundations to production AI, with real projects and internships." />
+            <SectionHeader title="The learning journey" description="From technical foundations to production AI, with real projects and one internship." />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {journey.map((j) => (
@@ -249,7 +249,7 @@ export default function AIDataSciencePage() {
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-10 text-sm text-muted-brand">
               <span className="flex items-center gap-1.5"><CheckCircle className="size-4 text-brand" /> Outcome-based, NEP 2020 aligned</span>
               <span className="flex items-center gap-1.5"><Workflow className="size-4 text-brand" /> Production MLOps practice</span>
-              <span className="flex items-center gap-1.5"><Briefcase className="size-4 text-brand" /> Project + internships</span>
+              <span className="flex items-center gap-1.5"><Briefcase className="size-4 text-brand" /> Project + 1 internship</span>
             </div>
           </FadeIn>
         </div>

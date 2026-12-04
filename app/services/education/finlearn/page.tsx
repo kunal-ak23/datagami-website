@@ -6,6 +6,8 @@ import { SectionHeader } from "@/components/sections/section-header"
 import { StatsBar } from "@/components/sections/stats-bar"
 import { FAQSection } from "@/components/sections/faq-section"
 import { CTASection } from "@/components/sections/cta-section"
+import { ProgramPartnerLogos } from "@/components/sections/aafm-blocks"
+import { aafmPrograms } from "@/lib/data/aafm"
 import { finlearn } from "@/lib/data/programs"
 import { alumniCompanies } from "@/lib/data/partners"
 import { generateCourseSchema } from "@/lib/schemas/course"
@@ -290,7 +292,7 @@ export default function FinLEARNPage() {
                 <span className="text-xs font-semibold uppercase tracking-wider text-brand">Degree-Integrated</span>
                 <h3 className="text-xl font-bold text-dark mt-2 mb-3">Integrated Degree Programs</h3>
                 <p className="text-sm text-muted-brand">
-                  Industry-integrated programs in FinTech & Investment Banking, Wealth Management, and Business & Finance Journalism that embed into any undergraduate or postgraduate degree. Built with hands-on labs, internships and capstones, in association with AAFM.
+                  Industry-integrated programs in FinTech & Investment Banking, Wealth Management, and Business & Finance Journalism that embed into any undergraduate or postgraduate degree. Built with hands-on labs, one internship per degree program and capstones, in association with AAFM.
                 </p>
               </div>
             </StaggerItem>
@@ -354,6 +356,7 @@ export default function FinLEARNPage() {
                       </span>
                     </div>
                     <h4 className="text-lg font-bold text-dark mb-2">{p.name}</h4>
+                    <ProgramPartnerLogos partners={aafmPrograms.find((program) => program.href === p.href)!.partners} />
                     <p className="text-sm text-muted-brand mb-4">{p.description}</p>
                     <ul className="space-y-2 mb-5">
                       {p.focus.map((f) => (

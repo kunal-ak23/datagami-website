@@ -102,13 +102,13 @@ export const company: CompanyData = {
       name: 'Dhaval Shah',
       title: 'Founder & Chief Executive Officer',
       bio: 'Forward-focused leader with 25+ years of experience driving business development strategy across domains and aligning teams to deliver on strategic goals, as alliance and practice head.',
-      image: '/images/team/dhaval-shah-portrait.jpg',
+      image: '/images/team/dhaval-shah-portrait-v2.jpg',
     },
     {
       name: 'Dr Sanjay Daga',
       title: 'Partner & Director Business Development',
       bio: 'Strategic partnerships expert with a proven track record in building robust industry relationships and expanding our reach within the education sector.',
-      image: '/images/team/sanjay-daga-portrait.jpg',
+      image: '/images/team/sanjay-daga-portrait-v2.jpg',
     },
     {
       name: 'Dr Anoop Swarup',

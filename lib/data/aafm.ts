@@ -1,5 +1,6 @@
 // AAFM India partnership: overview content and the four degree programs.
-// Facts come from the AAFM/ACFE deck and the four curriculum PDFs.
+// Curriculum content comes from the AAFM/ACFE deck and the four curriculum PDFs.
+// Dhaval confirmed on 4 Dec 2026: one internship per degree; this overrides older PDF counts and schedules.
 
 import type { FAQ } from './programs'
 
@@ -14,6 +15,7 @@ export interface AafmProgram {
   shortName: string
   name: string
   level: string
+  partners: ("aafm" | "ibm" | "datagami" | "amar-ujala")[]
   duration: string
   metaTitle: string
   metaDescription: string
@@ -37,6 +39,7 @@ export interface AafmProgram {
 export const aafmPrograms: AafmProgram[] = [
   {
     slug: 'btech-ai-financial-engineering',
+    partners: ["aafm", "ibm", "datagami"],
     href: `${BASE}/btech-ai-financial-engineering`,
     shortName: 'B.Tech AI with Financial Engineering',
     name: 'B.Tech in Artificial Intelligence with Financial Engineering',
@@ -44,12 +47,12 @@ export const aafmPrograms: AafmProgram[] = [
     duration: '4 years',
     metaTitle: 'B.Tech AI with Financial Engineering | AAFM',
     metaDescription:
-      'A 4-year, 160-credit B.Tech in AI with Financial Engineering for universities, with AAFM India, IBM AI courses, NISM exams and three internships.',
+      'A 4-year, 160-credit B.Tech in AI with Financial Engineering for universities, with AAFM India, IBM AI courses, NISM exams and one internship.',
     credits: 160,
     faqs: [
       {
         question: 'How long is the B.Tech in AI with Financial Engineering?',
-        answer: 'It runs for 4 years, with 8 semesters and 160 credits, including 20 internship credits.',
+        answer: 'It runs for 4 years, with 8 semesters, 160 credits and one industry internship.',
       },
       {
         question: 'Which certifications are required?',
@@ -67,8 +70,8 @@ export const aafmPrograms: AafmProgram[] = [
     stats: [
       { value: '4', label: 'Years' },
       { value: '160', label: 'Credits' },
-      { value: '3', label: 'Internships' },
-      { value: '900', label: 'Internship hours (approx.)' },
+      { value: '1', label: 'Internship' },
+      { value: '8', label: 'Semesters' },
     ],
     overview:
       'Students learn to build, price, secure and explain financial systems. Each semester ends with a portfolio piece or a certification, so they graduate with work they can show employers.',
@@ -76,7 +79,7 @@ export const aafmPrograms: AafmProgram[] = [
       { name: 'University', detail: '49 credits: engineering and computing core' },
       { name: 'AAFM India', detail: '67 credits: finance and applied AI, including a capstone' },
       { name: 'Datagami–IBM', detail: '24 credits: AI track, including a capstone' },
-      { name: 'Internships', detail: '20 credits across three internships' },
+      { name: 'Internship', detail: 'One industry internship' },
     ],
     semesters: [
       { label: 'Semester 1', title: 'Engineering Foundations for Finance and the FinTech Landscape' },
@@ -153,9 +156,7 @@ export const aafmPrograms: AafmProgram[] = [
       ],
     },
     experience: [
-      { title: 'Internship I', detail: 'About 135 hours (4 weeks) after Semester 4 · 3 credits' },
-      { title: 'Internship II', detail: 'About 225 hours (6–8 weeks) after Semester 6 · 5 credits' },
-      { title: 'Industry internship', detail: 'About 540 hours (14–16 weeks) in Semester 8 · 12 credits' },
+      { title: 'Industry internship', detail: 'One industry internship applying AI and financial engineering skills.' },
     ],
     certifications: [
       { name: 'NISM Series V-A: Mutual Fund Distributors', detail: 'Compulsory · before Semester 5' },
@@ -185,6 +186,7 @@ export const aafmPrograms: AafmProgram[] = [
   },
   {
     slug: 'bba-global-banking-investment-management',
+    partners: ["aafm", "ibm", "datagami"],
     href: `${BASE}/bba-global-banking-investment-management`,
     shortName: 'BBA Global Banking & Investment Management',
     name: 'BBA in Global Banking & Investment Management',
@@ -192,12 +194,12 @@ export const aafmPrograms: AafmProgram[] = [
     duration: '3 years',
     metaTitle: 'BBA in Global Banking & Investment | AAFM',
     metaDescription:
-      'A 3-year, 120-credit BBA in Global Banking and Investment Management for universities, with CWM, CIOB, six NISM certifications and two internships.',
+      'A 3-year, 120-credit BBA in Global Banking and Investment Management for universities, with CWM, CIOB, six NISM certifications and one internship.',
     credits: 120,
     faqs: [
       {
         question: 'How long is the BBA in Global Banking & Investment Management?',
-        answer: 'It runs for 3 years, with 6 semesters and 120 credits, including 12 internship credits.',
+        answer: 'It runs for 3 years, with 6 semesters, 120 credits and one industry internship.',
       },
       {
         question: 'Which certifications are built in?',
@@ -205,7 +207,7 @@ export const aafmPrograms: AafmProgram[] = [
       },
       {
         question: 'How many internships are there?',
-        answer: 'There are two: a summer internship after Semester 4 and an industry internship in Semester 6.',
+        answer: 'The program includes one industry internship.',
       },
     ],
     summary:
@@ -216,14 +218,14 @@ export const aafmPrograms: AafmProgram[] = [
       { value: '3', label: 'Years' },
       { value: '120', label: 'Credits' },
       { value: '6', label: 'NISM certifications' },
-      { value: '2', label: 'Internships' },
+      { value: '1', label: 'Internship' },
     ],
     overview:
       'Students prepare for retail, corporate and private banking, fund operations, wealth advice and FinTech. They also build a base for an MBA, M.Com or MSc in Finance.',
     delivery: [
       { name: 'AAFM India / Datagami', detail: '77 credits: banking, investment and wealth, including a capstone' },
       { name: 'University', detail: '31 credits: management core' },
-      { name: 'Internships', detail: '12 credits across two internships' },
+      { name: 'Internship', detail: 'One industry internship' },
     ],
     semesters: [
       { label: 'Semester 1', title: 'Global Financial Systems and Market Orientation' },
@@ -299,8 +301,7 @@ export const aafmPrograms: AafmProgram[] = [
       ],
     },
     experience: [
-      { title: 'Summer internship', detail: 'At least 120 hours (6–8 weeks) after Semester 4 · 4 credits' },
-      { title: 'Industry internship', detail: 'At least 240 hours (10–12 weeks) in Semester 6 · 8 credits' },
+      { title: 'Industry internship', detail: 'One industry internship applying banking and investment management skills.' },
       { title: 'Capstone project', detail: '120 hours in Semester 6 · 4 credits' },
     ],
     certifications: [
@@ -331,6 +332,7 @@ export const aafmPrograms: AafmProgram[] = [
   },
   {
     slug: 'masters-business-finance-journalism',
+    partners: ["aafm", "datagami", "amar-ujala"],
     href: `${BASE}/masters-business-finance-journalism`,
     shortName: 'Masters in Business & Finance Journalism',
     name: 'Masters in Business & Finance Journalism',
@@ -351,7 +353,7 @@ export const aafmPrograms: AafmProgram[] = [
       },
       {
         question: 'What practical work do students do?',
-        answer: 'Students take part in newsroom simulations and investigations, complete two internships, and produce a capstone story and dissertation.',
+        answer: 'Students take part in newsroom simulations and investigations, complete one internship, and produce a capstone story and dissertation.',
       },
     ],
     summary:
@@ -361,7 +363,7 @@ export const aafmPrograms: AafmProgram[] = [
     stats: [
       { value: '2', label: 'Years' },
       { value: '80', label: 'Credits' },
-      { value: '1,740', label: 'Hours' },
+      { value: '1', label: 'Internship' },
       { value: '6', label: 'NISM certifications' },
     ],
     overview:
@@ -371,7 +373,7 @@ export const aafmPrograms: AafmProgram[] = [
       { name: 'Amar Ujala', detail: '19 credits: reporting, data, video and Hindi journalism' },
       { name: 'AAFM + Amar Ujala', detail: '18 credits: taught jointly, including the capstone' },
       { name: 'University', detail: '13 credits: law, research, AI and dissertation' },
-      { name: 'Internships', detail: '12 credits across two internships' },
+      { name: 'Internship', detail: 'One industry internship' },
     ],
     semesters: [
       { label: 'Semester 1', title: 'Journalism Craft and Financial Literacy' },
@@ -436,8 +438,7 @@ export const aafmPrograms: AafmProgram[] = [
       ],
     },
     experience: [
-      { title: 'Summer newsroom internship', detail: 'At least 120 hours (6–8 weeks) after Semester 2 · 4 credits' },
-      { title: 'Industry internship', detail: 'At least 240 hours (10–12 weeks) in Semester 4 · 8 credits' },
+      { title: 'Newsroom internship', detail: 'One internship applying business and finance reporting skills in a newsroom.' },
       { title: 'Capstone story', detail: '120 hours in Semester 4 · 4 credits' },
       { title: 'Dissertation', detail: '180 hours, submitted in Semester 4 · 6 credits' },
     ],
@@ -467,6 +468,7 @@ export const aafmPrograms: AafmProgram[] = [
   },
   {
     slug: 'masters-wealth-management-investment-banking',
+    partners: ["aafm", "ibm", "datagami"],
     href: `${BASE}/masters-wealth-management-investment-banking`,
     shortName: 'Masters in Wealth Management & Investment Banking',
     name: 'Masters in Wealth Management & Investment Banking with Fintech',
@@ -498,7 +500,7 @@ export const aafmPrograms: AafmProgram[] = [
       { value: '2', label: 'Semesters' },
       { value: '18', label: 'Courses' },
       { value: '60', label: 'Credits' },
-      { value: '900', label: 'Hours' },
+      { value: '1', label: 'Internship' },
     ],
     overview:
       'Every course includes a project, lab, simulation or industry task. Students finish with a portfolio of professional work.',
@@ -552,6 +554,9 @@ export const aafmPrograms: AafmProgram[] = [
         'Role-plays of high-net-worth client meetings',
       ],
     },
+    experience: [
+      { title: 'Industry internship', detail: 'One industry internship applying wealth management and investment banking skills.' },
+    ],
     careers: [
       'Investment Banking Analyst (ECM / DCM / M&A)',
       'Equity Research Associate',
@@ -592,7 +597,7 @@ export const aafm = {
   acfeReasons: [
     { title: 'A finance hub on campus', detail: 'A shared centre for finance learning and excellence.' },
     { title: 'Global certifications', detail: 'Recognised finance programs and industry-ready skills.' },
-    { title: 'Better job readiness', detail: 'Internships, projects, exposure and placement support.' },
+    { title: 'Better job readiness', detail: 'One internship per degree, projects, exposure and placement support.' },
     { title: 'Innovation and research', detail: 'Work in BFSI, FinTech and wealth management.' },
     { title: 'CSR initiative', detail: 'Industry-aligned finance education for students through CSR.' },
   ],
@@ -625,10 +630,10 @@ export const aafm = {
       items: ['AI & FinTech programs', 'Understanding GIFT City', 'Capital markets', 'Equity derivatives', 'Goal planning'],
     },
     {
-      title: 'Placement and internships',
+      title: 'Placement and internship support',
       items: [
         'Dedicated placement cell support',
-        'Internship programs',
+        'One internship per degree program',
         'Placement readiness training',
         'AAFM career network access',
         'Research and competitions',
@@ -660,7 +665,7 @@ export const aafm = {
     { title: 'MoU and branding', detail: 'Agreements, branding plan and course approvals.' },
     { title: 'Rollout and training', detail: 'Curriculum launch and faculty training.' },
     { title: 'Student onboarding', detail: 'Admissions, AI lab setup and first classes.' },
-    { title: 'Industry engagement', detail: 'Internships, placement drives and industry links.' },
+    { title: 'Industry engagement', detail: 'One internship per degree, placement drives and industry links.' },
   ],
   faqs: [
     {

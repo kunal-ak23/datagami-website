@@ -255,14 +255,14 @@ Hiring network · FAQ · Contact
 
 ### Program page sections
 Hero and key facts · Overview · Semester journey · Course list by delivery partner · Practical work ·
-Internships and capstone (where the source has them) · Certifications (where the source has them) ·
+One internship per degree and capstone · Certifications (where the source has them) ·
 Careers · Contact
 
 | Program | Length | Credits | Delivered by | Certifications |
 |---|---|---|---|---|
-| B.Tech | 4 years, 8 semesters | 160 (20 internship) | University, AAFM India, Datagami–IBM | 4 required NISM exams, 1 recommended |
-| BBA | 3 years, 6 semesters | 120 (12 internship) | University, AAFM India/Datagami | CWM, CIOB, 6 NISM exams |
-| Journalism | 2 years, 4 semesters | 80 (12 internship) | AAFM India, Amar Ujala, University | 6 NISM exams |
+| B.Tech | 4 years, 8 semesters | 160 | University, AAFM India, Datagami–IBM | 4 required NISM exams, 1 recommended |
+| BBA | 3 years, 6 semesters | 120 | University, AAFM India/Datagami | CWM, CIOB, 6 NISM exams |
+| Journalism | 2 years, 4 semesters | 80 | AAFM India, Amar Ujala, University | 6 NISM exams |
 | Wealth | 2 semesters, 18 courses | 60 (900 hours) | AAFM India with a partner university | None listed in source |
 
 ## Remove
@@ -412,3 +412,10 @@ Changing FinLEARN's wording or numbers, changing AAFM pages, publishing to the l
 ## Done means
 FinLEARN page and links work on the square-corner preview, the build passes, nothing about AAFM changed,
 and the user approves before anything goes live.
+
+
+## Programme correction confirmed 4 December 2026
+- Dhaval confirmed one internship per degree programme. This overrides the older curriculum PDFs' two/three internship schedules and internship-specific credit/hour breakdowns.
+- B.Tech, BBA and Wealth Management Masters partner logos: AAFM India, IBM, Datagami.
+- Business & Finance Journalism partner logos: AAFM India, Datagami, Amar Ujala.
+- Do not restore the older internship counts from the source PDFs. Revised internship duration, semester and credits have not been confirmed.
