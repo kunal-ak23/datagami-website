@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { mumbaiOfficeFullAddress } from "@/lib/data/office"
-import { MapPin, Target, Eye } from "lucide-react"
+import { MapPin, Target, Eye, Linkedin } from "lucide-react"
 import { HeroFull } from "@/components/sections/hero-full"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { CTASection } from "@/components/sections/cta-section"
@@ -51,6 +51,7 @@ const team = company.leadership.map((m) => ({
   title: m.title,
   subtitle: m.bio,
   image: m.image,
+  linkedin: m.linkedin,
 }))
 
 const aboutFaqs = [
@@ -211,6 +212,13 @@ export default function AboutPage() {
                   )}
                   {'subtitle' in member && member.subtitle && (
                     <p className="text-xs text-muted-brand leading-relaxed">{member.subtitle}</p>
+                  )}
+                  {member.linkedin && (
+                    <a href={member.linkedin} target="_blank" rel="noopener noreferrer"
+                      aria-label={`View ${member.name} on LinkedIn (opens in a new tab)`}
+                      className="mt-5 inline-flex items-center gap-2 rounded-md px-3 py-2 text-sm font-medium text-dark hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
+                      <Linkedin className="size-4" aria-hidden="true" /> LinkedIn
+                    </a>
                   )}
                 </div>
               </StaggerItem>

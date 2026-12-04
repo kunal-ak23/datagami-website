@@ -173,10 +173,10 @@ export function Navbar() {
         <div className="hidden md:flex items-center gap-2">
           <ThemeToggle />
           <Link
-            href="/contact"
+            href="/contact#enquiry"
             className="cursor-pointer inline-flex items-center rounded-lg border-2 border-brand px-4 py-1.5 text-sm font-semibold text-dark transition-colors duration-200 hover:bg-brand hover:text-[#20211F]"
           >
-            Get Started
+            Talk to Us
           </Link>
         </div>
 
@@ -275,12 +275,12 @@ export function Navbar() {
               <SheetClose
                 render={
                   <Link
-                    href="/contact"
+                    href="/contact#enquiry"
                     className="cursor-pointer flex w-full items-center justify-center rounded-lg border-2 border-brand px-4 py-2.5 text-sm font-semibold text-dark transition-colors duration-200 hover:bg-brand hover:text-[#20211F]"
                   />
                 }
               >
-                Get Started
+                Talk to Us
               </SheetClose>
             </div>
           </SheetContent>

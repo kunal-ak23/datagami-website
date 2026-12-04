@@ -1,3 +1,4 @@
+import { AafmPlacements } from "@/components/sections/aafm-placements"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -135,6 +136,8 @@ export default async function AafmProgramPage({ params }: Props) {
       <Block title="Career paths" description="Roles this program prepares students to apply for.">
         <InfoCards items={program.careers.map((title) => ({ title, detail: "" }))} />
       </Block>
+
+      {!program.slug.includes("journalism") && <AafmPlacements compact />}
 
       <FAQSection faqs={program.faqs} />
 
