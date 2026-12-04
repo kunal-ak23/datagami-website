@@ -1,6 +1,6 @@
 'use client'
 
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { ChevronLeft, ChevronRight, X, Play } from 'lucide-react'
 import { StaggerChildren, StaggerItem } from '@/components/motion/stagger-children'
@@ -14,11 +14,16 @@ export interface GalleryMediaItem {
   thumbnail: string
   alt: string
   aspect: string
+  description?: string
+  sourceUrl?: string
+  postedOn?: string
+  preserveImage?: boolean
 }
 
 export function GalleryLightbox({ items }: { items: GalleryMediaItem[] }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
   const [mounted, setMounted] = useState(false)
+  const dialogRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => setMounted(true), [])
 
@@ -39,10 +44,20 @@ export function GalleryLightbox({ items }: { items: GalleryMediaItem[] }) {
   // Keyboard controls + body scroll lock while the viewer is open
   useEffect(() => {
     if (!isOpen) return
+    const opener = document.activeElement as HTMLElement | null
+    dialogRef.current?.querySelector<HTMLButtonElement>('button')?.focus()
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') close()
       else if (e.key === 'ArrowRight') next()
       else if (e.key === 'ArrowLeft') prev()
+      else if (e.key === 'Tab') {
+        const focusable = dialogRef.current?.querySelectorAll<HTMLElement>('button, a[href], video[controls]')
+        if (!focusable?.length) return
+        const first = focusable[0]
+        const last = focusable[focusable.length - 1]
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus() }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus() }
+      }
     }
     window.addEventListener('keydown', onKey)
     const prevOverflow = document.body.style.overflow
@@ -50,6 +65,7 @@ export function GalleryLightbox({ items }: { items: GalleryMediaItem[] }) {
     return () => {
       window.removeEventListener('keydown', onKey)
       document.body.style.overflow = prevOverflow
+      opener?.focus()
     }
   }, [isOpen, close, next, prev])
 
@@ -65,13 +81,14 @@ export function GalleryLightbox({ items }: { items: GalleryMediaItem[] }) {
               aria-label={`Open ${item.title}`}
               className="relative w-full rounded-xl overflow-hidden border border-border-custom group cursor-pointer text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand"
             >
+              <div className="relative">
               <img
                 src={item.thumbnail}
                 alt={item.alt}
                 width={600}
                 height={400}
                 loading="lazy"
-                className="w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                className={`w-full bg-gray-100 dark:bg-gray-900 transition-transform duration-300 group-hover:scale-105 ${item.preserveImage ? 'object-contain' : 'object-cover'}`}
                 style={{ aspectRatio: item.aspect }}
               />
 
@@ -89,9 +106,10 @@ export function GalleryLightbox({ items }: { items: GalleryMediaItem[] }) {
                 {item.category}
               </span>
 
-              {/* Title */}
-              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/60 to-transparent p-4">
-                <p className="text-sm font-medium text-white">{item.title}</p>
+              </div>
+              <div className="p-4 bg-white dark:bg-gray-900 min-h-24">
+                <p className="text-sm font-medium text-dark dark:text-white">{item.title}</p>
+                {item.postedOn && <p className="mt-2 text-xs text-muted-brand">Posted {new Date(`${item.postedOn}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</p>}
               </div>
             </button>
           </StaggerItem>
@@ -105,6 +123,7 @@ export function GalleryLightbox({ items }: { items: GalleryMediaItem[] }) {
       {mounted && isOpen && current &&
         createPortal(
           <div
+            ref={dialogRef}
             className="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 backdrop-blur-md p-4 sm:p-8 animate-in fade-in duration-200"
             onClick={close}
             role="dialog"
@@ -146,7 +165,7 @@ export function GalleryLightbox({ items }: { items: GalleryMediaItem[] }) {
           {/* Media */}
           <div
             key={current.id}
-            className="relative max-w-6xl w-full flex flex-col items-center animate-in zoom-in-95 duration-200"
+            className="relative max-w-6xl w-full max-h-[calc(100dvh-8rem)] overflow-y-auto flex flex-col items-center animate-in zoom-in-95 duration-200"
             onClick={(e) => e.stopPropagation()}
           >
             {current.mediaType === 'VIDEO' ? (
@@ -156,18 +175,20 @@ export function GalleryLightbox({ items }: { items: GalleryMediaItem[] }) {
                 controls
                 autoPlay
                 playsInline
-                className="max-h-[80vh] w-auto max-w-full rounded-lg bg-black"
+                className="max-h-[60dvh] w-auto max-w-full shrink-0 rounded-lg bg-black"
               />
             ) : (
               <img
                 src={current.src}
                 alt={current.alt}
-                className="max-h-[80vh] w-auto max-w-full rounded-lg object-contain"
+                className="max-h-[60dvh] w-auto max-w-full shrink-0 rounded-lg object-contain"
               />
             )}
-            <div className="mt-4 text-center">
+            <div className="mt-4 max-w-2xl px-10 text-center">
               <p className="text-white font-medium">{current.title}</p>
               <p className="text-white/60 text-sm">{current.category}</p>
+              {current.description && <p className="mt-3 text-sm leading-relaxed text-white/80">{current.description}</p>}
+              {current.sourceUrl && <a href={current.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm text-brand underline underline-offset-4">View original Instagram post ↗</a>}
             </div>
           </div>
 
