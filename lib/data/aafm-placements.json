@@ -1,0 +1,368 @@
+[
+  {
+    "id": 1,
+    "company": "Abhishek Bansal Distribution Pvt. Ltd.",
+    "role": "1. Research/ Business Analyst 2. Relationship Managers/ Wealth Manager",
+    "location": "Gurgaon, Sector 65"
+  },
+  {
+    "id": 2,
+    "company": "Accord Fintech Pvt. Ltd.",
+    "role": "Associate cChannel Sales",
+    "location": "Mumbai | Delhi"
+  },
+  {
+    "id": 3,
+    "company": "Addwell Wealth",
+    "role": "Wealth Associate",
+    "location": "Canought Place, Delhi"
+  },
+  {
+    "id": 4,
+    "company": "Aditya Birla Suns Life AMC",
+    "role": "Relationship Manager Retail Sales- Banking Channel",
+    "location": "Kolkatta"
+  },
+  {
+    "id": 5,
+    "company": "Aksha Moneyworks4u Pvt. Ltd.",
+    "role": "Relationship Manager",
+    "location": "Pune"
+  },
+  {
+    "id": 6,
+    "company": "Alankit",
+    "role": "Internship - Sales NPS | Relationship Manager",
+    "location": "Delhi NCR | Chandigarh | Mumbai"
+  },
+  {
+    "id": 7,
+    "company": "ATS Share Brokers Pvt. Ltd.",
+    "role": "Business Development Executive | Equity Dealer | Team Leader",
+    "location": "Pune |Hyderabad| Bangalore"
+  },
+  {
+    "id": 8,
+    "company": "Axis Bank (HNI City Clients)",
+    "role": "Wealth Relationship Manager (RM) - HNI Segment Specialist",
+    "location": "Pune"
+  },
+  {
+    "id": 9,
+    "company": "Bajaj Capital Ltd.",
+    "role": "Wealth Manager",
+    "location": "New Delhi"
+  },
+  {
+    "id": 10,
+    "company": "BFSI Sector Skill Council of India",
+    "role": "Manager/Regional Manager",
+    "location": "North (Delhi, UP, Punjab, Haryana) West (Maharashtra, Gujarat, Rajasthan, Goa, MP)"
+  },
+  {
+    "id": 11,
+    "company": "BIRJUACHARYA CFP CWM",
+    "role": "Tellesales",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": 12,
+    "company": "Calibre Investments",
+    "role": "Jr. Relationship Manager",
+    "location": "Barakhamba, New Delhi"
+  },
+  {
+    "id": 13,
+    "company": "Capricorne Mindframe",
+    "role": "Junior Relationship Manager | Team Leader | Sr. Advisor | Market Research Ananlyst",
+    "location": "Chennai"
+  },
+  {
+    "id": 14,
+    "company": "Derivative Global Financial Services",
+    "role": "Wealth Manager - Asset Management",
+    "location": "Bangalore"
+  },
+  {
+    "id": 15,
+    "company": "Dhulji Financial Services IMF Pvt. Ltd.",
+    "role": "Operations support",
+    "location": "Indore"
+  },
+  {
+    "id": 16,
+    "company": "Dilzer Consultants Pvt. Ltd.",
+    "role": "Planner Advisory | Reaserch",
+    "location": "Bangalore"
+  },
+  {
+    "id": 17,
+    "company": "Evalueserve Pvt. Ltd.",
+    "role": "Lead Analyst – Wealth Management",
+    "location": "Gurugram"
+  },
+  {
+    "id": 18,
+    "company": "FA Finvest Services Pvt. Ltd.",
+    "role": "Research & Analysis and Financial Planner Interns - Interns",
+    "location": "North Delhi"
+  },
+  {
+    "id": 19,
+    "company": "Financial Friend",
+    "role": "Financial Planner",
+    "location": "Jaipur"
+  },
+  {
+    "id": 20,
+    "company": "FinAtoZ",
+    "role": "Financial Advisor",
+    "location": "Bangalore"
+  },
+  {
+    "id": 21,
+    "company": "Finowise Freedom LifeX Group",
+    "role": "Relationship Manager",
+    "location": "Pune"
+  },
+  {
+    "id": 22,
+    "company": "Funds India",
+    "role": "Relationship Manager",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": 23,
+    "company": "HDFC Asset Management Co. Ltd.",
+    "role": "Client Engagement channel",
+    "location": "Hyderabad | Bangalore | Trivandrum | Vizag"
+  },
+  {
+    "id": 24,
+    "company": "HDFC Securities",
+    "role": "Sr. Relationship Manager",
+    "location": "Kolkata"
+  },
+  {
+    "id": 25,
+    "company": "HSBC India",
+    "role": "Virtual Relationship Manager",
+    "location": "Mumbai"
+  },
+  {
+    "id": 26,
+    "company": "I Arista Artha Pvt. Ltd.",
+    "role": "Wealth Manager",
+    "location": "Hyderabad | Mumbai"
+  },
+  {
+    "id": 27,
+    "company": "IFANOW",
+    "role": "Business Development Executive",
+    "location": "Mumbai"
+  },
+  {
+    "id": 28,
+    "company": "Innovate Financial Services",
+    "role": "Wealth Manager",
+    "location": "Balewadi, Pune"
+  },
+  {
+    "id": 29,
+    "company": "Krown Kumarappa",
+    "role": "Wealth Manager- PMS & Client Acquisition",
+    "location": "Madurai, Tamil Nadu"
+  },
+  {
+    "id": 30,
+    "company": "Ladderup Asset Managers Pvt. Ltd.",
+    "role": "Assistant Manager- Wealth",
+    "location": "Mumbai"
+  },
+  {
+    "id": 31,
+    "company": "Lakhani Investments",
+    "role": "Operations Executive (Junior)",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": 32,
+    "company": "Let Money Work",
+    "role": "Relationship Manager",
+    "location": "Mumbai"
+  },
+  {
+    "id": 33,
+    "company": "Linac Financial Services",
+    "role": "Executive – Operations | Service relationship Manager | Relationship Manager – (MF)",
+    "location": "Delhi NCR"
+  },
+  {
+    "id": 34,
+    "company": "Maxiom Wealth",
+    "role": "Sr. Relationship Manager",
+    "location": "Hydrabad/ Bangalore"
+  },
+  {
+    "id": 35,
+    "company": "Mfins Pvt. Ltd.",
+    "role": "Business Development - Mutual Funds & Insurance",
+    "location": "Pune & Dombivli"
+  },
+  {
+    "id": 36,
+    "company": "MidasX | Vijya Fintech",
+    "role": "Investment Analyst | Investment Analyst - Operations",
+    "location": "Andheri Mumbai"
+  },
+  {
+    "id": 37,
+    "company": "Motilal Oswal AMC",
+    "role": "Relationship Manager | Sr. Relationship Manager",
+    "location": "Ahmedabad/ Anand/Baroda"
+  },
+  {
+    "id": 38,
+    "company": "Motilal Oswal Financial Services Ltd.",
+    "role": "Wealth Manager- Equity Advisors | Sr. Advisor | Team Leader",
+    "location": "Mumbai"
+  },
+  {
+    "id": 39,
+    "company": "Nirmal Bang",
+    "role": "Relationship Manager | Sr. Relationship Manager | Team Leader",
+    "location": "Pune|Ahmednagar| Indore |Nagpur | Nasik| Sangli | Sambhaji Nagar | Kolhapur"
+  },
+  {
+    "id": 40,
+    "company": "Paisa Invest",
+    "role": "Financial Doctors",
+    "location": "Kolkata"
+  },
+  {
+    "id": 41,
+    "company": "PlusCash",
+    "role": "Front Office",
+    "location": "Bangalore"
+  },
+  {
+    "id": 42,
+    "company": "Proventos Wealth Pvt. Ltd.",
+    "role": "Wealth Associate",
+    "location": "Wanowrie, Pune"
+  },
+  {
+    "id": 43,
+    "company": "Provitt Consultants",
+    "role": "Team Head - Wealth",
+    "location": "Mumbai"
+  },
+  {
+    "id": 44,
+    "company": "Prudent Wealth",
+    "role": "Client Relationship & Direct Sales",
+    "location": "Kolkata | Siliguri"
+  },
+  {
+    "id": 45,
+    "company": "Religare Broking Ltd.",
+    "role": "Equity Dealer",
+    "location": "Jaipur"
+  },
+  {
+    "id": 46,
+    "company": "Saksham Wealth Pvt. Ltd.",
+    "role": "Marketing & Client relation Executive",
+    "location": "Gurugram"
+  },
+  {
+    "id": 47,
+    "company": "Saraswat Co-operative Bank",
+    "role": "Acquisition Relationship Manager",
+    "location": "Model Town - Delhi"
+  },
+  {
+    "id": 48,
+    "company": "Satco Wealth Pvt. Ltd.",
+    "role": "Wealth Manager / Senior Wealth Manager / AVP – Wealth Management",
+    "location": "Mumbai (Andheri East)"
+  },
+  {
+    "id": 49,
+    "company": "SBI Pension Funds Ltd.",
+    "role": "Risk Manager",
+    "location": "Mumbai"
+  },
+  {
+    "id": 50,
+    "company": "Simply Wealth Financial Services Pvt. Ltd.",
+    "role": "Back Office Executive",
+    "location": "Pune"
+  },
+  {
+    "id": 51,
+    "company": "Sinhasi Consultants Pvt. Ltd.",
+    "role": "Assistant Manager – Investment & Financial Plan Servicing",
+    "location": "Bangalore"
+  },
+  {
+    "id": 52,
+    "company": "Spellcaster Financial Services (Remote)",
+    "role": "Wealth Management Interns",
+    "location": "Remote"
+  },
+  {
+    "id": 53,
+    "company": "The Pro Wealth",
+    "role": "Relationship Manager (RM – Sales| Service )",
+    "location": "Chhatisgarh"
+  },
+  {
+    "id": 54,
+    "company": "The Sanmar Group",
+    "role": "Economic Policy Analyst",
+    "location": "Chennai | Delhi"
+  },
+  {
+    "id": 55,
+    "company": "Valency Networks Pvt. Ltd.",
+    "role": "HR Intern | BDE | Digital Marketing",
+    "location": "Pune"
+  },
+  {
+    "id": 56,
+    "company": "V-Financial Services",
+    "role": "Financial Planner| Jr. Financial Planner| Accounts and Taxation Executive",
+    "location": "Navi Mumbai"
+  },
+  {
+    "id": 57,
+    "company": "Vinca Wealth",
+    "role": "Financial Planner - Interns",
+    "location": "Bangalore"
+  },
+  {
+    "id": 58,
+    "company": "WealthDirect Portfolio Pvt. Ltd.",
+    "role": "Client Coordinator",
+    "location": "Noida Sec-19"
+  },
+  {
+    "id": 59,
+    "company": "WealthTrust Capital Services (Remote)",
+    "role": "Wealth Manager| Planner insurance",
+    "location": "Mumbai ( Remote)"
+  },
+  {
+    "id": 60,
+    "company": "Western Prime",
+    "role": "Wealth Manager",
+    "location": "Gurugram"
+  },
+  {
+    "id": 61,
+    "company": "Woodpecker Wealth",
+    "role": "Operations Executive.",
+    "location": "Goregao, Mumbai"
+  }
+]

@@ -59,8 +59,8 @@ const contactFaqs = [
     answer: "We respond to all inquiries within 24 hours. For urgent matters, please call our phone numbers directly.",
   },
   {
-    question: "What happens after I submit a contact form?",
-    answer: "After submission, we schedule a free 30-minute consultation to understand your needs, then develop a customized proposal with specific recommendations, and launch the partnership with dedicated support.",
+    question: "How does the enquiry form work?",
+    answer: "The form opens your email app with your enquiry details. Review and send the email to query@datagami.in. Our team will follow up to discuss your requirements and next steps. You can also email or call us directly.",
   },
 ]
 
@@ -84,7 +84,7 @@ export default function ContactPage() {
         />
 
         {/* ── Contact Form + Info ── */}
-        <section className="py-16">
+        <section id="enquiry" className="py-16 scroll-mt-24">
           <div className="grid gap-12 lg:grid-cols-2">
             {/* Left — Contact Form */}
             <FadeIn direction="left">
@@ -163,7 +163,7 @@ export default function ContactPage() {
                     type="submit"
                     className="inline-flex items-center gap-2 px-8 py-3 font-semibold bg-brand text-dark hover:bg-brand/90 transition-colors cursor-pointer"
                   >
-                    Send Message
+                    Open Email Draft
                     <ArrowRight className="size-5" />
                   </button>
                   <p className="text-xs text-muted-brand">

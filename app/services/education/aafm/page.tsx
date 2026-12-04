@@ -1,3 +1,4 @@
+import { AafmPlacements } from "@/components/sections/aafm-placements"
 import type { Metadata } from "next"
 import Link from "next/link"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
@@ -114,6 +115,8 @@ export default function AafmPage() {
       <Block title="Steps to launch">
         <InfoCards items={aafm.launchSteps.map((s, i) => ({ ...s, label: `Step ${i + 1}` }))} />
       </Block>
+
+      <AafmPlacements />
 
       <FAQSection faqs={aafm.faqs} />
 

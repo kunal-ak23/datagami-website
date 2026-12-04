@@ -73,6 +73,10 @@ export default async function BlogPostPage({ params }: PageProps) {
       }).format(post.publishedAt)
     : null
 
+  const updatedDate = new Intl.DateTimeFormat("en-IN", {
+    year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Kolkata",
+  }).format(post.updatedAt)
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": post.schemaType || "Article",
@@ -140,6 +144,11 @@ export default async function BlogPostPage({ params }: PageProps) {
               </>
             )}
           </div>
+          {publishedDate && updatedDate !== publishedDate && (
+            <p className="mt-3 text-xs text-muted-brand">
+              Updated <time dateTime={post.updatedAt.toISOString()}>{updatedDate}</time>
+            </p>
+          )}
         </header>
 
         {/* Featured Image */}

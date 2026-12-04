@@ -24,6 +24,7 @@ export interface LeadershipMember {
   title?: string
   bio?: string
   image?: string
+  linkedin?: string
 }
 
 export interface CompanyData {
@@ -101,24 +102,28 @@ export const company: CompanyData = {
   leadership: [
     {
       name: 'Dhaval Shah',
+      linkedin: 'https://www.linkedin.com/in/dhaval-shah-064482a/',
       title: 'Founder & Chief Executive Officer',
       bio: 'Forward-focused leader with 25+ years of experience driving business development strategy across domains and aligning teams to deliver on strategic goals, as alliance and practice head.',
-      image: '/images/team/dhaval-shah-portrait-v2.jpg',
+      image: '/images/team/dhaval-shah-linkedin.png',
     },
     {
       name: 'Dr Sanjay Daga',
+      linkedin: 'https://www.linkedin.com/in/sanjay-daga-4054a52/',
       title: 'Partner & Director Business Development',
       bio: 'Strategic partnerships expert with a proven track record in building robust industry relationships and expanding our reach within the education sector.',
       image: '/images/team/sanjay-daga-portrait-v2.jpg',
     },
     {
       name: 'Dr Anoop Swarup',
+      linkedin: 'https://www.linkedin.com/in/dranoopswarup/',
       title: 'Partner & Advisor',
       bio: 'Senior advisor with extensive experience in education consulting and strategic guidance, providing invaluable insights for our institutional clients.',
       image: '/images/team/anoop-swaroep-portrait.jpg',
     },
     {
       name: 'Aashruti Shah',
+      linkedin: 'https://www.linkedin.com/in/aashruti-shah/',
       title: 'Program Director',
       bio: 'Heads the delivery team at Datagami and oversees how our programs are planned and delivered with partner institutions.',
       image: '/images/team/aashruti-shah-portrait.jpg',
