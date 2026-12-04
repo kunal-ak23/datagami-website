@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { mumbaiOfficeFullAddress } from "@/lib/data/office"
 import { MapPin, Target, Eye } from "lucide-react"
 import { HeroFull } from "@/components/sections/hero-full"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
@@ -59,7 +60,7 @@ const aboutFaqs = [
   },
   {
     question: "Where are Datagami's offices located?",
-    answer: "Datagami's office is in Mumbai (205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra 400072), serving universities and businesses across India.",
+    answer: `Datagami's office is in Mumbai (${mumbaiOfficeFullAddress}), serving universities and businesses across India.`,
   },
   {
     question: "What is Datagami's mission?",

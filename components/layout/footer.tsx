@@ -1,5 +1,6 @@
 'use client'
 
+import { mumbaiOfficeFullAddress } from '@/lib/data/office'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
@@ -127,8 +128,7 @@ export function Footer() {
               </p>
               <p>
                 <span className="block text-white font-medium">Mumbai Office</span>
-                205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra
-                400072
+                {mumbaiOfficeFullAddress}
               </p>
             </div>
           </div>
