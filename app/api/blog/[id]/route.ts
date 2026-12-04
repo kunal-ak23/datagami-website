@@ -1,3 +1,5 @@
+import { revalidatePath } from 'next/cache'
+import { parseBlogEditorial } from '@/lib/blog-editorial'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/db'
 import { NextRequest, NextResponse } from 'next/server'
@@ -42,11 +44,10 @@ export async function PUT(
     return NextResponse.json({ error: 'Post not found' }, { status: 404 })
   }
 
-  // If status changes to PUBLISHED and publishedAt is null, set it
-  const publishedAt =
-    body.status === 'PUBLISHED' && !existing.publishedAt
-      ? new Date()
-      : existing.publishedAt
+  let editorial
+  try { editorial = parseBlogEditorial(body, existing.publishedAt) } catch (error) {
+    return NextResponse.json({ error: error instanceof Error ? error.message : 'Invalid editorial fields' }, { status: 400 })
+  }
 
   const post = await prisma.blogPost.update({
     where: { id },
@@ -58,7 +59,7 @@ export async function PUT(
       category: body.category || null,
       featuredImage: body.featuredImage || null,
       status: body.status,
-      publishedAt,
+      ...editorial,
       metaTitle: body.metaTitle || null,
       metaDescription: body.metaDescription || null,
       ogImage: body.ogImage || null,
@@ -67,6 +68,10 @@ export async function PUT(
     },
   })
 
+  revalidatePath('/blog')
+  revalidatePath(`/blog/${existing.slug}`)
+  revalidatePath(`/blog/${post.slug}`)
+  revalidatePath('/sitemap.xml')
   return NextResponse.json(post)
 }
 
@@ -88,5 +93,8 @@ export async function DELETE(
 
   await prisma.blogPost.delete({ where: { id } })
 
+  revalidatePath('/blog')
+  revalidatePath(`/blog/${existing.slug}`)
+  revalidatePath('/sitemap.xml')
   return NextResponse.json({ success: true })
 }

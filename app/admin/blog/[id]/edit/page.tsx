@@ -1,4 +1,5 @@
 export const dynamic = "force-dynamic"
+import { blogDateInput } from '@/lib/blog-editorial'
 import { prisma } from '@/lib/db'
 import { notFound } from 'next/navigation'
 import { EditBlogClient } from './edit-client'
@@ -19,6 +20,11 @@ export default async function EditBlogPostPage({
   }
 
   const initialData = {
+    authorName: post.authorName || '',
+    authorRole: post.authorRole || '',
+    publishedAt: blogDateInput(post.publishedAt),
+    featuredImageAlt: post.featuredImageAlt || '',
+    imageCaption: post.imageCaption || '',
     title: post.title,
     slug: post.slug,
     content: post.content,

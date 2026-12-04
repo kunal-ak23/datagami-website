@@ -38,6 +38,11 @@ export interface BlogPostData {
   ogImage: string
   keywords: string[]
   schemaType: string
+  authorName: string
+  authorRole: string
+  publishedAt: string
+  featuredImageAlt: string
+  imageCaption: string
 }
 
 interface BlogEditorProps {
@@ -56,9 +61,14 @@ function slugify(text: string): string {
 }
 
 const CATEGORIES = ['Technology', 'Education', 'Finance', 'Careers']
-const SCHEMA_TYPES = ['Article', 'HowTo', 'FAQ', 'NewsArticle']
+const SCHEMA_TYPES = ['Article', 'BlogPosting', 'NewsArticle']
 
 export function BlogEditor({ initialData, onSubmit, submitLabel }: BlogEditorProps) {
+  const [authorName, setAuthorName] = useState(initialData?.authorName || '')
+  const [authorRole, setAuthorRole] = useState(initialData?.authorRole || '')
+  const [publishedAt, setPublishedAt] = useState(initialData?.publishedAt || '')
+  const [featuredImageAlt, setFeaturedImageAlt] = useState(initialData?.featuredImageAlt || '')
+  const [imageCaption, setImageCaption] = useState(initialData?.imageCaption || '')
   const [title, setTitle] = useState(initialData?.title || '')
   const [slug, setSlug] = useState(initialData?.slug || '')
   const [excerpt, setExcerpt] = useState(initialData?.excerpt || '')
@@ -145,6 +155,11 @@ export function BlogEditor({ initialData, onSubmit, submitLabel }: BlogEditorPro
         ogImage,
         keywords,
         schemaType,
+        authorName,
+        authorRole,
+        publishedAt,
+        featuredImageAlt,
+        imageCaption,
       })
     } catch (error) {
       console.error('Submit error:', error)
@@ -332,6 +347,21 @@ export function BlogEditor({ initialData, onSubmit, submitLabel }: BlogEditorPro
           </div>
         </div>
 
+        {/* Editorial details */}
+        <div className="rounded-lg border border-gray-700 bg-gray-900 p-4 space-y-4">
+          <h3 className="text-sm font-semibold text-white">Author and publication</h3>
+          <label className="block text-xs text-gray-400">Author name
+            <input value={authorName} onChange={e => setAuthorName(e.target.value)} maxLength={120} placeholder="Defaults to account name" className="mt-1 w-full rounded border border-gray-700 bg-gray-800 px-3 py-2 text-sm text-white" />
+          </label>
+          <label className="block text-xs text-gray-400">Author role
+            <input value={authorRole} onChange={e => setAuthorRole(e.target.value)} maxLength={120} placeholder="e.g. CTO, Datagami" className="mt-1 w-full rounded border border-gray-700 bg-gray-800 px-3 py-2 text-sm text-white" />
+          </label>
+          <label className="block text-xs text-gray-400">Publication date (India)
+            <input type="date" value={publishedAt} onChange={e => setPublishedAt(e.target.value)} className="mt-1 w-full rounded border border-gray-700 bg-gray-800 px-3 py-2 text-sm text-white" />
+          </label>
+          <p className="text-xs text-gray-500">Leave blank to keep the existing date, or use today when first published. Future scheduling is not supported.</p>
+        </div>
+
         {/* Category */}
         <div className="rounded-lg border border-gray-700 bg-gray-900 p-4 space-y-2">
           <label className="text-sm font-semibold text-white block">Category</label>
@@ -356,6 +386,12 @@ export function BlogEditor({ initialData, onSubmit, submitLabel }: BlogEditorPro
             onUpload={setFeaturedImage}
             currentImage={featuredImage}
           />
+          <label className="block text-xs text-gray-400">Image description (alt text)
+            <input value={featuredImageAlt} onChange={e => setFeaturedImageAlt(e.target.value)} maxLength={255} className="mt-1 w-full rounded border border-gray-700 bg-gray-800 px-3 py-2 text-sm text-white" />
+          </label>
+          <label className="block text-xs text-gray-400">Image caption
+            <textarea value={imageCaption} onChange={e => setImageCaption(e.target.value)} maxLength={500} rows={2} className="mt-1 w-full rounded border border-gray-700 bg-gray-800 px-3 py-2 text-sm text-white" />
+          </label>
         </div>
 
         {/* Excerpt */}

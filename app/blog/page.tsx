@@ -88,6 +88,7 @@ function formatDate(date: Date) {
     year: "numeric",
     month: "long",
     day: "numeric",
+    timeZone: "Asia/Kolkata",
   }).format(date)
 }
 
@@ -148,7 +149,7 @@ export default async function BlogPage() {
                 <div className="md:w-1/2">
                   <img
                     src={featuredPost.featuredImage || "/images/blog/future-edtech.png"}
-                    alt={featuredPost.title}
+                    alt={featuredPost.featuredImageAlt || featuredPost.title}
                     width={640}
                     height={360}
                     className="w-full h-full object-cover aspect-video md:aspect-auto md:min-h-[280px]"
@@ -225,6 +226,7 @@ export default async function BlogPage() {
                       date={post.publishedAt ? formatDate(post.publishedAt) : ""}
                       slug={post.slug}
                       imageSrc={post.featuredImage || undefined}
+                      imageAlt={post.featuredImageAlt || undefined}
                     />
                   </StaggerItem>
                 ))
