@@ -1,17 +1,19 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Gallery validation checks local files inside the deployed server function.
-  outputFileTracingIncludes: {
-    '/gallery': ['./public/images/gallery/**/*'],
-  },
   serverExternalPackages: ["@prisma/client", "prisma"],
   images: {
+    remotePatterns: [{ protocol: "https", hostname: "datagamiwebmedia.blob.core.windows.net" }],
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 2678400,
   },
   async redirects() {
     return [
+      {
+        source: "/images/gallery/:path*",
+        destination: "https://datagamiwebmedia.blob.core.windows.net/gallery/:path*",
+        permanent: true,
+      },
       // Consolidate every route on the canonical www host. Keep the equivalent
       // Vercel domain setting on a permanent redirect as the edge-level source
       // of truth.
