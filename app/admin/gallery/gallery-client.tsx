@@ -2,12 +2,12 @@
 
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
+import { createVideoPoster, uploadMedia } from '@/lib/upload-media'
 import {
   Plus,
   Pencil,
   Trash2,
   X,
-  Upload,
   Loader2,
   ImageIcon,
   Video,
@@ -115,22 +115,14 @@ export function GalleryClient({ initialItems }: { initialItems: GalleryItem[] })
     }
   }
 
-  async function uploadFile(): Promise<string> {
-    if (!file) return form.mediaUrl
-
+  async function uploadFile(): Promise<{ mediaUrl: string; thumbnailUrl: string }> {
+    if (!file) return { mediaUrl: form.mediaUrl, thumbnailUrl: form.thumbnailUrl }
     setUploading(true)
     try {
-      const formData = new window.FormData()
-      formData.append('file', file)
-      formData.append('container', 'gallery')
-
-      const res = await fetch('/api/upload', { method: 'POST', body: formData })
-      if (!res.ok) {
-        const data = await res.json()
-        throw new Error(data.error || 'Upload failed')
-      }
-      const { url } = await res.json()
-      return url
+      const poster = file.type.startsWith('video/') ? await createVideoPoster(file) : null
+      const mediaUrl = await uploadMedia(file, 'gallery')
+      const thumbnailUrl = poster ? await uploadMedia(poster, 'gallery') : ''
+      return { mediaUrl, thumbnailUrl }
     } finally {
       setUploading(false)
     }
@@ -141,10 +133,7 @@ export function GalleryClient({ initialItems }: { initialItems: GalleryItem[] })
     setSubmitting(true)
 
     try {
-      let mediaUrl = form.mediaUrl
-      if (file) {
-        mediaUrl = await uploadFile()
-      }
+      const { mediaUrl, thumbnailUrl } = await uploadFile()
 
       if (!mediaUrl) {
         alert('Please upload a file')
@@ -152,7 +141,7 @@ export function GalleryClient({ initialItems }: { initialItems: GalleryItem[] })
         return
       }
 
-      const payload = { ...form, mediaUrl }
+      const payload = { ...form, mediaUrl, thumbnailUrl }
 
       if (editingId) {
         const res = await fetch(`/api/gallery/${editingId}`, {

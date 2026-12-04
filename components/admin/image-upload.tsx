@@ -2,6 +2,7 @@
 
 import { useState, useRef, useCallback } from 'react'
 import { Upload, X, Loader2 } from 'lucide-react'
+import { uploadMedia } from '@/lib/upload-media'
 
 interface ImageUploadProps {
   container: string
@@ -39,21 +40,7 @@ export function ImageUpload({ container, onUpload, currentImage }: ImageUploadPr
     if (!file) return
     setUploading(true)
     try {
-      const formData = new FormData()
-      formData.append('file', file)
-      formData.append('container', container)
-
-      const res = await fetch('/api/upload', {
-        method: 'POST',
-        body: formData,
-      })
-
-      if (!res.ok) {
-        const data = await res.json()
-        throw new Error(data.error || 'Upload failed')
-      }
-
-      const { url } = await res.json()
+      const url = await uploadMedia(file, container)
       onUpload(url)
       setFile(null)
     } catch (error) {
