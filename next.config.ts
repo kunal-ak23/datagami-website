@@ -41,12 +41,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/programs/finlearn",
-        destination: "/services/education/aafm",
-        permanent: true,
-      },
-      {
-        source: "/services/education/finlearn",
-        destination: "/services/education/aafm",
+        destination: "/services/education/finlearn",
         permanent: true,
       },
       {

@@ -379,3 +379,36 @@ Team, gallery, campus, student-story and client photos must be real, so the owne
 - Each group checked on phone and desktop, light and dark, with the keyboard and reduced motion
 - No sideways scrolling; no hidden content without animation
 - URLs, page titles and search data kept or improved; build passes
+
+---
+
+# Current Task: Bring FinLEARN back, alongside AAFM (awaiting approval)
+
+## Why
+The CEO wants FinLEARN back on the site. AAFM stays as it is.
+
+## What comes back (restored from before commit f7f50c9, same wording)
+- **FinLEARN page** at `/services/education/finlearn`, rebuilt in the approved square-corner theme
+  (`HeroShell`, ivory/charcoal/gold). Same sections and text as before: overview, what we offer,
+  programs offered, why choose FinLEARN, outcomes, instructors, certifications, success stories,
+  where our alumni work (bank logos), FAQs, contact buttons.
+- **Links:** menu, footer, Services page card, home page program card, sitemap.
+- **Restored files:** certificate images, instructor photos, bank logos, FinLEARN data in `lib/data/programs.ts`.
+- **Removed:** the redirects that currently send FinLEARN links to AAFM.
+- Long dashes in the old text are replaced, as on the rest of the site.
+
+## The overlap with AAFM (my default, can change)
+The old FinLEARN page had 3 degree programs that are now AAFM programs (FinTech & Investment Banking,
+Wealth Management & Investment Banking, Business & Finance Journalism). To avoid showing the same
+programs twice, the FinLEARN page lists them and links to the AAFM pages. The 3 old FinLEARN program
+pages are **not** brought back; their old links keep pointing to AAFM.
+
+## Images (new, made by the user from `output/imagegen/finlearn/prompts.md`)
+`public/images/site/finlearn-desktop.jpg`, `finlearn-mobile.jpg`, `public/images/cards/finlearn-card.jpg`. Until they arrive, the page uses the existing AAFM wealth photo.
+
+## Not in scope
+Changing FinLEARN's wording or numbers, changing AAFM pages, publishing to the live site.
+
+## Done means
+FinLEARN page and links work on the square-corner preview, the build passes, nothing about AAFM changed,
+and the user approves before anything goes live.

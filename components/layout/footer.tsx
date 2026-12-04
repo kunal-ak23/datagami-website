@@ -15,6 +15,7 @@ const quickLinks = [
 ]
 
 const programs = [
+  { label: 'FinLEARN', href: '/services/education/finlearn' },
   { label: 'AAFM Programs', href: '/services/education/aafm' },
   { label: 'TechLEARN', href: '/services/education/techlearn' },
   { label: 'IBM ICE', href: '/services/education/ibm-ice' },

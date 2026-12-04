@@ -29,6 +29,7 @@ export const mainNav: NavItem[] = [
     label: 'Education',
     href: '/services/education',
     children: [
+      { label: 'FinLEARN', href: '/services/education/finlearn', description: 'BFSI education platform' },
       { label: 'AAFM Programs', href: '/services/education/aafm', description: 'Finance degree programs' },
       { label: 'TechLEARN', href: '/services/education/techlearn', description: 'Technology training programs' },
       { label: 'IBM ICE', href: '/services/education/ibm-ice', description: 'IBM badge programs' },
@@ -76,6 +77,7 @@ export const footerQuickLinks: FooterLink[] = [
 ]
 
 export const footerPrograms: FooterLink[] = [
+  { label: 'FinLEARN', href: '/services/education/finlearn' },
   { label: 'AAFM Programs', href: '/services/education/aafm' },
   { label: 'TechLEARN', href: '/services/education/techlearn' },
   { label: 'IBM ICE', href: '/services/education/ibm-ice' },

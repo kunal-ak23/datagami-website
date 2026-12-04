@@ -67,6 +67,14 @@ const pillars = [
 
 const educationPrograms = [
   {
+    title: "FinLEARN",
+    href: "/services/education/finlearn",
+    icon: <GraduationCap className="size-6" />,
+    image: "/images/cards/finlearn-card.jpg",
+    description:
+      "Integrated BFSI & finance degree programs and short-term certifications, in association with AAFM, with a 95% placement rate.",
+  },
+  {
     title: "AAFM Programs",
     href: "/services/education/aafm",
     icon: <GraduationCap className="size-6" />,
@@ -184,7 +192,7 @@ const homeFaqs = [
   {
     question: "What does Datagami offer?",
     answer:
-      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (AAFM Programs, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions, for universities, institutions and businesses.",
+      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (FinLEARN, AAFM Programs, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions, for universities, institutions and businesses.",
   },
   {
     question: "How many universities does Datagami partner with?",
@@ -285,7 +293,7 @@ export default function Home() {
             description="Industry-aligned programs and skill-based courses universities plug into any curriculum, with certifications, hands-on projects and placement support."
             
           />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
             {educationPrograms.map((p) => (
               <div key={p.title}>
                 <ProgramCard

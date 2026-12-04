@@ -4,6 +4,17 @@ export interface Partner {
   website?: string
 }
 
+export const alumniCompanies: Partner[] = [
+  { name: 'Citi Bank', logo: '/images/logos/banks/citi-bank.png' },
+  { name: 'HDFC Bank', logo: '/images/logos/banks/hdfc-bank.png' },
+  { name: 'ICICI Bank', logo: '/images/logos/banks/icici-bank.png' },
+  { name: 'Kotak Bank', logo: '/images/logos/banks/kotak-bank.png' },
+  { name: 'Motilal Oswal', logo: '/images/logos/banks/motilal-oswal.png' },
+  { name: 'Muthoot Finance', logo: '/images/logos/banks/muthoot-finance.png' },
+  { name: 'Axis Bank', logo: '/images/logos/banks/axis-bank.png' },
+  { name: 'IDFC Bank', logo: '/images/logos/banks/idfc-bank.jpg' },
+]
+
 export const universityPartners: Partner[] = [
   { name: 'Sri Sri University', logo: '/images/logos/universities/sri-sri.png', website: 'https://srisriuniversity.edu.in/' },
   { name: 'Sri Sai University', logo: '/images/logos/universities/sri-sai.png', website: 'https://www.srisaiuniversity.org/' },

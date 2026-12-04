@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Services - Education Programs, Enterprise Products & Consulting',
-    description: "Explore Datagami's comprehensive solutions: AAFM finance programs, TechLEARN tech training, IBM ICE certifications, EduDron LMS, Total ERP, and professional services.",
+    description: "Explore Datagami's comprehensive solutions: FinLEARN BFSI programs, AAFM finance programs, TechLEARN tech training, IBM ICE certifications, EduDron LMS, Total ERP, and professional services.",
     images: ['/images/hero/hero-students-collaborating.png'],
   },
 }
@@ -66,6 +66,15 @@ export default function ServicesPage() {
             />
           </FadeIn>
           <StaggerChildren className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <StaggerItem>
+              <ProgramCard
+                title={programs.finlearn.name}
+                description={programs.finlearn.tagline + ": " + programs.finlearn.description}
+                href={programs.finlearn.href}
+                icon={<GraduationCap className="size-6" />}
+                backgroundImage="/images/cards/finlearn-card.jpg"
+              />
+            </StaggerItem>
             <StaggerItem>
               <ProgramCard
                 title={aafm.name}
