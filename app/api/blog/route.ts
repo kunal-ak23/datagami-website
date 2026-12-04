@@ -1,3 +1,5 @@
+import { revalidatePath } from 'next/cache'
+import { parseBlogEditorial } from '@/lib/blog-editorial'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/db'
 import { NextRequest, NextResponse } from 'next/server'
@@ -48,6 +50,11 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Title and content are required' }, { status: 400 })
   }
 
+  let editorial
+  try { editorial = parseBlogEditorial(body) } catch (error) {
+    return NextResponse.json({ error: error instanceof Error ? error.message : 'Invalid editorial fields' }, { status: 400 })
+  }
+
   const finalSlug = slug || slugify(title)
 
   // Check for duplicate slug
@@ -65,7 +72,7 @@ export async function POST(req: NextRequest) {
       category: category || null,
       featuredImage: featuredImage || null,
       status: status || 'DRAFT',
-      publishedAt: status === 'PUBLISHED' ? new Date() : null,
+      ...editorial,
       metaTitle: metaTitle || null,
       metaDescription: metaDescription || null,
       ogImage: ogImage || null,
@@ -75,5 +82,7 @@ export async function POST(req: NextRequest) {
     },
   })
 
+  revalidatePath('/blog')
+  revalidatePath('/sitemap.xml')
   return NextResponse.json(post, { status: 201 })
 }

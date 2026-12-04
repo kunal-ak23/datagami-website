@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import Image from "next/image"
 import { notFound } from "next/navigation"
 import { prisma } from "@/lib/db"
 import { TipTapRenderer } from "@/components/tiptap-renderer"
@@ -29,6 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: post.metaTitle || post.title,
     description,
+    authors: [{ name: post.authorName || post.author.name }],
     alternates: {
       canonical: url,
     },
@@ -39,7 +41,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url,
       publishedTime: post.publishedAt?.toISOString(),
       modifiedTime: post.updatedAt.toISOString(),
-      authors: [post.author.name],
+      authors: [post.authorName || post.author.name],
       images: [image],
     },
     twitter: {
@@ -67,6 +69,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         year: "numeric",
         month: "long",
         day: "numeric",
+        timeZone: "Asia/Kolkata",
       }).format(post.publishedAt)
     : null
 
@@ -84,7 +87,8 @@ export default async function BlogPostPage({ params }: PageProps) {
     },
     author: {
       "@type": "Person",
-      name: post.author.name,
+      name: post.authorName || post.author.name,
+      jobTitle: post.authorRole || undefined,
     },
     datePublished: post.publishedAt?.toISOString(),
     dateModified: post.updatedAt.toISOString(),
@@ -103,7 +107,7 @@ export default async function BlogPostPage({ params }: PageProps) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
       />
 
       <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -126,7 +130,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             {post.title}
           </h1>
           <div className="flex items-center gap-3 text-sm text-muted-brand">
-            <span>By {post.author.name}</span>
+            <span>By {post.authorName || post.author.name}{post.authorRole && <span className="block text-xs mt-1">{post.authorRole}</span>}</span>
             {publishedDate && (
               <>
                 <span aria-hidden="true">|</span>
@@ -140,11 +144,18 @@ export default async function BlogPostPage({ params }: PageProps) {
 
         {/* Featured Image */}
         {post.featuredImage && (
-          <img
-            src={post.featuredImage}
-            alt={post.title}
-            className="w-full rounded-xl mb-10 object-cover aspect-video"
-          />
+          <figure className="mb-10">
+            <Image
+              src={post.featuredImage}
+              alt={post.featuredImageAlt || post.title}
+              width={1600}
+              height={900}
+              sizes="(max-width: 896px) 100vw, 896px"
+              priority
+              className="w-full rounded-xl object-cover aspect-video"
+            />
+            {post.imageCaption && <figcaption className="mt-3 text-sm text-muted-brand">{post.imageCaption}</figcaption>}
+          </figure>
         )}
 
         {/* Content */}

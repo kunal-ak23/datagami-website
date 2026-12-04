@@ -12,6 +12,8 @@ interface Post {
   category: string | null
   createdAt: Date
   author: { name: string }
+  authorName: string | null
+  publishedAt: Date | null
 }
 
 export default async function BlogAdminPage() {
@@ -97,10 +99,10 @@ export default async function BlogAdminPage() {
                   {post.category || '-'}
                 </td>
                 <td className="px-6 py-4 text-sm text-gray-500">
-                  {post.author.name}
+                  {post.authorName || post.author.name}
                 </td>
                 <td className="px-6 py-4 text-sm text-gray-500">
-                  {new Date(post.createdAt).toLocaleDateString()}
+                  {new Date(post.publishedAt || post.createdAt).toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata' })}
                 </td>
                 <td className="px-6 py-4 text-right">
                   <div className="flex items-center justify-end gap-2">

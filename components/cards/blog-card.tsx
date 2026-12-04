@@ -7,6 +7,7 @@ interface BlogCardProps {
   excerpt: string
   date: string
   slug: string
+  imageAlt?: string
   imageSrc?: string
 }
 
@@ -17,6 +18,7 @@ export function BlogCard({
   date,
   slug,
   imageSrc,
+  imageAlt,
 }: BlogCardProps) {
   return (
     <Link
@@ -26,7 +28,7 @@ export function BlogCard({
       {imageSrc && (
         <Image
           src={imageSrc}
-          alt={title}
+          alt={imageAlt || title}
           width={640}
           height={360}
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
