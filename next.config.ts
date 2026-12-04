@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Gallery validation checks local files inside the deployed server function.
+  outputFileTracingIncludes: {
+    '/gallery': ['./public/images/gallery/**/*'],
+  },
   serverExternalPackages: ["@prisma/client", "prisma"],
   images: {
     formats: ["image/avif", "image/webp"],

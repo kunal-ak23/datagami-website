@@ -1,5 +1,6 @@
 import 'dotenv/config'
 import bcrypt from 'bcryptjs'
+import instagramGallery from '../lib/data/instagram-gallery.json'
 
 /**
  * Prisma 7 with custom output generates .ts files that only work with bundlers
@@ -256,12 +257,21 @@ async function main() {
   for (const item of galleryItems) {
     await client.query(
       `INSERT INTO gallery_items (id, title, description, category, media_type, media_url, alt_text, sort_order, created_at, updated_at)
-       SELECT gen_random_uuid(), $1, $2, $3, $4, $5, $6, $7, NOW(), NOW()
+       SELECT gen_random_uuid(), $1::text, $2::text, $3::text, $4::"MediaType", $5::text, $6::text, $7::integer, NOW(), NOW()
        WHERE NOT EXISTS (SELECT 1 FROM gallery_items WHERE title = $1 OR media_url = $5)`,
-      [item.title, item.description, item.category, item.media_type, item.media_url, item.alt_text, item.sort_order]
+      [item.title, item.description, item.category, item.media_type, item.media_url, item.alt_text, item.sort_order + instagramGallery.length]
     )
   }
   console.log(`Seeded ${galleryItems.length} gallery items`)
+  for (const [index, item] of instagramGallery.entries()) {
+    await client.query(
+      `INSERT INTO gallery_items (id, title, description, category, media_type, media_url, thumbnail_url, alt_text, sort_order, created_at, updated_at)
+       SELECT gen_random_uuid(), $1::text, $2::text, $3::text, $4::"MediaType", $5::text, $6::text, $1::text, $7::integer, NOW(), NOW()
+       WHERE NOT EXISTS (SELECT 1 FROM gallery_items WHERE title = $1 OR media_url = $5)`,
+      [item.title, item.description, item.category, item.mediaType, item.mediaUrl, item.thumbnailUrl, index + 1]
+    )
+  }
+  console.log(`Seeded ${instagramGallery.length} curated Instagram posts`)
 
   // ──────────────────────────────────────────────
   // 4. Testimonials

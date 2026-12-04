@@ -4,6 +4,7 @@ import { HeroMinimal } from "@/components/sections/hero-minimal"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { prisma } from "@/lib/db"
 import { isAvailableGalleryMedia } from "@/lib/gallery-media"
+import instagramGallery from "@/lib/data/instagram-gallery.json"
 import { GalleryLightbox, type GalleryMediaItem } from "@/components/gallery/gallery-lightbox"
 
 import { FadeIn } from "@/components/motion/fade-in"
@@ -45,6 +46,7 @@ export default async function GalleryPage({ searchParams }: PageProps) {
       ? await isAvailableGalleryMedia(item.thumbnailUrl)
       : false
     if (item.mediaType === "VIDEO" && !hasThumbnail) return null
+    const source = instagramGallery.find((entry) => entry.mediaUrl === item.mediaUrl)
     return {
       id: item.id,
       title: item.title,
@@ -54,6 +56,10 @@ export default async function GalleryPage({ searchParams }: PageProps) {
       thumbnail: hasThumbnail ? item.thumbnailUrl! : item.mediaUrl,
       alt: item.altText || item.title,
       aspect: "4/3",
+      description: item.description || undefined,
+      sourceUrl: source?.sourceUrl,
+      postedOn: source?.postedOn,
+      preserveImage: Boolean(source),
     } satisfies GalleryMediaItem
   }))
   const allItems = normalizedItems.filter((item) => item !== null)

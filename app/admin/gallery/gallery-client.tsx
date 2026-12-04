@@ -35,6 +35,7 @@ interface FormData {
   mediaUrl: string
   mediaType: 'IMAGE' | 'VIDEO'
   altText: string
+  thumbnailUrl: string
   sortOrder: number
 }
 
@@ -45,6 +46,7 @@ const emptyForm: FormData = {
   mediaUrl: '',
   mediaType: 'IMAGE',
   altText: '',
+  thumbnailUrl: '',
   sortOrder: 0,
 }
 
@@ -57,6 +59,7 @@ export function GalleryClient({ initialItems }: { initialItems: GalleryItem[] })
   const [uploading, setUploading] = useState(false)
   const [file, setFile] = useState<File | null>(null)
   const [preview, setPreview] = useState<string | null>(null)
+  const categories = Array.from(new Set([...CATEGORIES, ...initialItems.map((item) => item.category)]))
 
   function openCreate() {
     setEditingId(null)
@@ -75,10 +78,11 @@ export function GalleryClient({ initialItems }: { initialItems: GalleryItem[] })
       mediaUrl: item.mediaUrl,
       mediaType: item.mediaType,
       altText: item.altText || '',
+      thumbnailUrl: item.thumbnailUrl || '',
       sortOrder: item.sortOrder,
     })
     setFile(null)
-    setPreview(item.mediaUrl)
+    setPreview(item.mediaType === 'VIDEO' ? item.thumbnailUrl : item.mediaUrl)
     setShowForm(true)
   }
 
@@ -227,7 +231,8 @@ export function GalleryClient({ initialItems }: { initialItems: GalleryItem[] })
               <div className="relative aspect-video bg-gray-100">
                 {item.mediaType === 'VIDEO' ? (
                   <div className="flex items-center justify-center h-full">
-                    <Video className="h-10 w-10 text-gray-400" />
+                    {item.thumbnailUrl && <img src={item.thumbnailUrl} alt={item.altText || item.title} className="absolute inset-0 w-full h-full object-contain" />}
+                    <Video className="relative h-10 w-10 text-white bg-black/50 rounded-lg p-2" />
                   </div>
                 ) : (
                   <img
@@ -296,7 +301,7 @@ export function GalleryClient({ initialItems }: { initialItems: GalleryItem[] })
                       onClick={() => {
                         setPreview(null)
                         setFile(null)
-                        setForm((prev) => ({ ...prev, mediaUrl: '' }))
+                        setForm((prev) => ({ ...prev, mediaUrl: '', thumbnailUrl: '' }))
                       }}
                       className="absolute top-2 right-2 p-1 rounded-full bg-black/60 text-white"
                     >
@@ -341,7 +346,7 @@ export function GalleryClient({ initialItems }: { initialItems: GalleryItem[] })
                     onChange={(e) => setForm((p) => ({ ...p, category: e.target.value }))}
                     className="w-full px-4 py-2.5 border border-gray-300 rounded-lg text-dark focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent"
                   >
-                    {CATEGORIES.map((cat) => (
+                    {categories.map((cat) => (
                       <option key={cat} value={cat}>{cat}</option>
                     ))}
                   </select>

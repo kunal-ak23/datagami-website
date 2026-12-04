@@ -29,7 +29,7 @@ export async function PUT(
       mediaUrl: body.mediaUrl,
       mediaType: body.mediaType || 'IMAGE',
       altText: body.altText || null,
-      thumbnailUrl: body.thumbnailUrl || null,
+      thumbnailUrl: body.thumbnailUrl === undefined ? existing.thumbnailUrl : body.thumbnailUrl || null,
       sortOrder: body.sortOrder ?? existing.sortOrder,
     },
   })
