@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'TechLEARN - Integrated Tech Specialisations for Any IT Degree',
     description:
-      'Cloud & Cyber Security (AI-Integrated), AI & Financial Engineering, and AI & Data Science specialisations that embed into any IT degree — with stacked certifications and hands-on training.',
+      'Cloud & Cyber Security (AI-Integrated), AI & Financial Engineering, and AI & Data Science specialisations that embed into any IT degree, with stacked certifications and hands-on training.',
     images: ['/images/hero/hero-techlearn.png'],
   },
 }
@@ -37,9 +37,9 @@ const specialisations = [
     accent: "AI-Integrated",
     href: "/services/education/techlearn/cloud-cybersecurity",
     description:
-      "Three pillars — Cloud, Cyber Security and AI — woven across the program. From multi-cloud and DevSecOps to ethical hacking, SOC and AI-driven threat detection.",
+      "Three pillars (Cloud, Cyber Security and AI) woven across the program. From multi-cloud and DevSecOps to ethical hacking, SOC and AI-driven threat detection.",
     focus: ["AWS · Azure · GCP", "Network & cloud security", "Ethical hacking & SOC", "AI/ML & MLOps", "Kubernetes & DevSecOps"],
-    certs: "AWS · Azure · CKA · Security+ · CEH · SC-200 — 15+ stacked",
+    certs: "AWS · Azure · CKA · Security+ · CEH · SC-200 (15+ stacked)",
   },
   {
     icon: <TrendingUp className="size-7 text-brand" />,
@@ -47,7 +47,7 @@ const specialisations = [
     accent: "AI + FinTech",
     href: "/services/education/techlearn/ai-financial-engineering",
     description:
-      "An AI + Finance fusion engineered for Quant, FinTech and Risk careers — pairing machine learning through GenAI with markets, derivatives, risk and valuation.",
+      "An AI + Finance fusion engineered for Quant, FinTech and Risk careers, pairing machine learning through GenAI with markets, derivatives, risk and valuation.",
     focus: ["ML → DL → GenAI → MLOps", "Markets, derivatives & fixed income", "Risk, valuation & modelling", "Time-series & quant methods", "FinTech, DeFi & Web3"],
     certs: "FRM-aligned risk · quant & AI tooling",
   },
@@ -57,7 +57,7 @@ const specialisations = [
     accent: "GenAI + MLOps",
     href: "/services/education/techlearn/ai-data-science",
     description:
-      "A practitioner path from Python and SQL through AI, Generative AI and data science to production-grade MLOps — with business intelligence and security foundations.",
+      "A practitioner path from Python and SQL through AI, Generative AI and data science to production-grade MLOps, with business intelligence and security foundations.",
     focus: ["Python & SQL foundations", "AI & Generative AI", "Data science & BI (Power BI/Tableau)", "MLOps & AI production", "Cloud & ethical-hacking basics"],
     certs: "AWS SAA · AZ-104 · CEH · PL-300 · Tableau",
   },
@@ -77,16 +77,16 @@ const shortTerm = [
 ]
 
 const whyTechlearn = [
-  { icon: <GraduationCap className="size-7 text-brand" />, title: "Integrates with Any IT Degree", description: "Embed a specialisation into BSc, BCA, B.Tech, MCA or any IT-related degree — or take it standalone." },
+  { icon: <GraduationCap className="size-7 text-brand" />, title: "Integrates with Any IT Degree", description: "Embed a specialisation into BSc, BCA, B.Tech, MCA or any IT-related degree, or take it standalone." },
   { icon: <Award className="size-7 text-brand" />, title: "Stacked Industry Certifications", description: "Year-on-year certification roadmaps (AWS, Azure, Cisco, RedHat, CompTIA, EC-Council) alongside the program credential." },
-  { icon: <Workflow className="size-7 text-brand" />, title: "Hands-On Training", description: "Labs, cloud sandboxes, cyber ranges, MLOps pipelines and real datasets — learn by building." },
+  { icon: <Workflow className="size-7 text-brand" />, title: "Hands-On Training", description: "Labs, cloud sandboxes, cyber ranges, MLOps pipelines and real datasets. Learn by building." },
   { icon: <CheckCircle className="size-7 text-brand" />, title: "Outcome-Based & NEP 2020 Aligned", description: "OBE design with Bloom's-tagged course outcomes, mapped to in-demand, placement-ready job roles." },
 ]
 
 const courseSchema = generateCourseSchema({
   name: "TechLEARN by Datagami - Integrated Technology Specialisations",
   description:
-    "Industry-aligned technology specialisations — Cloud Computing & Cyber Security (AI-Integrated), AI & Financial Engineering, and AI & Data Science — that integrate into any IT degree, plus short-term courses.",
+    "Industry-aligned technology specialisations, Cloud Computing & Cyber Security (AI-Integrated), AI & Financial Engineering, and AI & Data Science, that integrate into any IT degree, plus short-term courses.",
   url: "/services/education/techlearn",
 })
 
@@ -113,12 +113,12 @@ export default function TechLEARNPage() {
       {/* Hero */}
       <HeroDark
         heading="TechLEARN"
-        subtitle="Industry-ready specialisations in cloud, cyber security, AI, data science and Financial engineering — integrate them into any degree."
+        subtitle="Industry-ready specialisations in cloud, cyber security, AI, data science and Financial engineering. Integrate them into any degree."
         accentColor="text-brand"
         badgeText="Technology Education"
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.png"
+        backgroundImage="/images/site/techlearn-desktop.jpg"
       />
 
       {/* Integrated Specialisations */}
@@ -127,7 +127,7 @@ export default function TechLEARNPage() {
           <FadeIn>
             <SectionHeader
               title="Integrated Specialisations"
-              description="Credit-aligned specialisations that embed into any IT degree — or run as standalone programs. Each layers job-ready skills, stacked certifications and a capstone."
+              description="Credit-aligned specialisations that embed into any IT degree, or run as standalone programs. Each layers job-ready skills, stacked certifications and a capstone."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-3 gap-6">
@@ -169,12 +169,12 @@ export default function TechLEARNPage() {
       </section>
 
       {/* Short-Term Courses */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
               title="Short-Term Courses"
-              description="Focused, certification-driven courses for fast upskilling — no full degree required."
+              description="Focused, certification-driven courses for fast upskilling. No full degree required."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
@@ -216,7 +216,7 @@ export default function TechLEARNPage() {
           <FadeIn>
             <SectionHeader
               title="Why TechLEARN"
-              description="Designed for employability — and built to slot into your existing academic structure."
+              description="Designed for employability, and built to slot into your existing academic structure."
             />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -244,7 +244,7 @@ export default function TechLEARNPage() {
       <FadeIn>
         <CTASection
           title="Bring TechLEARN to your institution"
-          description="Integrate a specialisation into your degree programs, or offer a short-term course — we'll tailor the curriculum, labs and certifications to your students."
+          description="Integrate a specialisation into your degree programs, or offer a short-term course. We'll tailor the curriculum, labs and certifications to your students."
           buttonText="Talk to Us"
           buttonHref="/contact"
           variant="dark"

@@ -25,7 +25,7 @@ interface Testimonial {
   createdAt: string
 }
 
-const PROGRAMS = ['FinLEARN', 'TechLEARN', 'IBM ICE', 'Clinomic', 'UPI Study']
+const PROGRAMS = ['FinLEARN', 'AAFM Programs', 'TechLEARN', 'IBM ICE', 'Clinomic', 'UPI Study']
 
 interface FormData {
   studentName: string

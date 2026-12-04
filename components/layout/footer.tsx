@@ -3,13 +3,12 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
-import { Linkedin } from 'lucide-react'
+import { Instagram, Linkedin } from 'lucide-react'
 
 const quickLinks = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
   { label: 'Services', href: '/services' },
-  { label: 'Case Studies', href: '/case-studies' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'Blog', href: '/blog' },
   { label: 'Contact', href: '/contact' },
@@ -17,6 +16,7 @@ const quickLinks = [
 
 const programs = [
   { label: 'FinLEARN', href: '/services/education/finlearn' },
+  { label: 'AAFM Programs', href: '/services/education/aafm' },
   { label: 'TechLEARN', href: '/services/education/techlearn' },
   { label: 'IBM ICE', href: '/services/education/ibm-ice' },
   { label: 'Clinomic', href: '/services/education/clinomic' },
@@ -24,6 +24,7 @@ const programs = [
 
 const socialLinks = [
   { icon: Linkedin, href: 'https://www.linkedin.com/company/datagami', label: 'Datagami on LinkedIn' },
+  { icon: Instagram, href: 'https://www.instagram.com/datagami_/', label: 'Datagami on Instagram' },
 ]
 
 export function Footer() {
@@ -38,12 +39,16 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Column 1: Brand */}
           <div>
-            <Image
-              src="/images/logo/datagami-logo.webp"
-              alt="Datagami"
-              width={50}
-              height={35}
-            />
+            <Link href="/" aria-label="Datagami home" className="inline-flex rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+              <Image
+                src="/images/logo/datagami-footer-font.png"
+                alt="Datagami"
+                width={1800}
+                height={400}
+                sizes="240px"
+                className="h-auto w-60 max-w-full"
+              />
+            </Link>
             <p className="mt-3 font-semibold text-white">Lead Digital Technology</p>
             <p className="mt-2 text-sm text-gray-300">
               Empowering Institutions, Universities &amp; Businesses Through Technology,
@@ -122,7 +127,7 @@ export function Footer() {
               </p>
               <p>
                 <span className="block text-white font-medium">Mumbai Office</span>
-                309, Crescent Business Square, Khairani Rd, Saki Naka, Mumbai, Maharashtra
+                205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra
                 400072
               </p>
             </div>
@@ -132,6 +137,7 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="mt-12 border-t border-gray-700 pt-8 text-center text-sm text-gray-300 sm:text-left">
           <p>&copy; 2026 Datagami Technology Services Private Limited. All rights reserved.</p>
+          <p className="mt-2">GST: 27AAHCD8847L1ZY</p>
         </div>
       </div>
     </footer>

@@ -75,6 +75,7 @@ export default function CloudComputingPage() {
 
       {/* Hero */}
       <HeroDark
+        backgroundImage="/images/site/cloud-computing-desktop.jpg"
         heading={track.name}
         subtitle={track.description}
         accentColor="text-brand"
@@ -131,7 +132,7 @@ export default function CloudComputingPage() {
       </section>
 
       {/* Skills Gained */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader

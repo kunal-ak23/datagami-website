@@ -30,8 +30,33 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/case-studies",
+        destination: "/about",
+        permanent: true,
+      },
+      {
+        source: "/case-studies/:slug",
+        destination: "/about",
+        permanent: true,
+      },
+      {
         source: "/programs/finlearn",
         destination: "/services/education/finlearn",
+        permanent: true,
+      },
+      {
+        source: "/services/education/finlearn/business-finance-journalism",
+        destination: "/services/education/aafm/masters-business-finance-journalism",
+        permanent: true,
+      },
+      {
+        source: "/services/education/finlearn/wealth-management-investment-banking",
+        destination: "/services/education/aafm/masters-wealth-management-investment-banking",
+        permanent: true,
+      },
+      {
+        source: "/services/education/finlearn/fintech-investment-banking",
+        destination: "/services/education/aafm/masters-wealth-management-investment-banking",
         permanent: true,
       },
       {

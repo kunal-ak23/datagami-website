@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'FinLEARN by Datagami - BFSI & Finance Programs | 95% Placement Rate',
     description:
-      'Industry-integrated finance programs in FinTech & Investment Banking, Wealth Management, and Business & Finance Journalism — embed into any UG or PG degree, plus short-term BFSI certifications. In association with AAFM.',
-    images: ['/images/hero/hero-finlearn.png'],
+      'Industry-integrated finance programs in FinTech & Investment Banking, Wealth Management, and Business & Finance Journalism. Embed into any UG or PG degree, plus short-term BFSI certifications. In association with AAFM.',
+    images: ['/images/site/finlearn-desktop.jpg'],
   },
 }
 
@@ -120,35 +120,29 @@ const certifications = [
     name: "Certificate Program in Banking, Financial Services & Insurance (CP BFSI)",
     issuer: "by BFSI Sector Skill Council of India (in association with Datagami Technology Services Pvt. Ltd.)",
     description: "A foundational certification validating competency in the banking, financial services, and insurance domains. The program covers essential industry concepts, operations, regulatory frameworks, and applied financial skills.",
-    image: "/images/certificates/cp-bfsi-ssc.png",
+    image: "/images/certificates/cp-bfsi-ssc.jpg",
   },
   {
-    name: "Certificate of Completion – CP BFSI",
+    name: "Certificate of Completion: CP BFSI",
     issuer: "by Datagami Technology Services Pvt. Ltd.",
     description: "A completion credential awarded for fulfilling all academic and practical requirements of the CP BFSI program. It demonstrates mastery of core BFSI principles, financial operations, and industry-ready professional competencies.",
-    image: "/images/certificates/cp-bfsi-datagami.png",
+    image: "/images/certificates/cp-bfsi-datagami.jpg",
   },
   {
     name: "Certificate for Profile Building Workshop",
     issuer: "by Datagami Technology Services Pvt. Ltd.",
     description: "Recognition for successfully completing a professional workshop focused on LinkedIn optimization, personal branding, and resume enhancement. Designed to improve employability and professional visibility.",
-    image: "/images/certificates/profile-building.png",
+    image: "/images/certificates/profile-building.jpg",
   },
   {
     name: "Certificate in Investment Banking Operations Program (IBOP)",
     issuer: "by Datagami Technology Services Pvt. Ltd.",
     description: "A specialized certification validating advanced skills in investment banking operations, trade lifecycle management, reconciliations, and global financial processes.",
-    image: "/images/certificates/ibop.png",
+    image: "/images/certificates/ibop.jpg",
   },
 ]
 
 const instructors = [
-  {
-    name: "Dr. Prof. Joseph Ponmany",
-    title: "Dean of Financial Courses",
-    specialization: "With over 31 years of Global & PAN India corporate experience, Prof. Joe is a master in Capital Markets, Investment Banking, Equity Research & PhD Scholar.",
-    image: "/images/instructors/dr-joseph-ponmany.png",
-  },
   {
     name: "Prof. Smita Agarwal",
     title: "Int. Corporate Trainer",
@@ -168,16 +162,16 @@ const integratedPrograms = [
     icon: <Cpu className="size-7 text-brand" />,
     name: "FinTech & Investment Banking",
     accent: "FinTech + IB",
-    href: "/services/education/finlearn/fintech-investment-banking",
+    href: "/services/education/aafm/masters-wealth-management-investment-banking",
     description:
-      "An industry-integrated program fusing finance, technology and analytics — across investment banking, FinTech, capital markets, wealth and digital finance.",
+      "An industry-integrated program fusing finance, technology and analytics, across investment banking, FinTech, capital markets, wealth and digital finance.",
     focus: ["60 credits · 900+ learning hours", "FinTech & digital finance", "Investment banking & capital markets", "Financial analytics & Python"],
   },
   {
     icon: <Coins className="size-7 text-brand" />,
     name: "Wealth Management & Investment Banking",
     accent: "Wealth + IB",
-    href: "/services/education/finlearn/wealth-management-investment-banking",
+    href: "/services/education/aafm/masters-wealth-management-investment-banking",
     description:
       "A globally benchmarked, outcome-first program for advisory, portfolio management, capital markets and investment-banking roles.",
     focus: ["630+ learning hours", "Wealth advisory & private banking", "Portfolio & alternative investments", "Risk, governance & compliance"],
@@ -186,7 +180,7 @@ const integratedPrograms = [
     icon: <Newspaper className="size-7 text-brand" />,
     name: "Business & Finance Journalism",
     accent: "Media + Finance",
-    href: "/services/education/finlearn/business-finance-journalism",
+    href: "/services/education/aafm/masters-business-finance-journalism",
     description:
       "A practice-led, newsroom-applied program building finance-literate, data-driven, digital-first business journalists. In association with AAFM India & Amar Ujala.",
     focus: ["42 credits · 630 learning hours", "Finance-literate reporting", "Data & visual storytelling", "Multimedia & digital journalism"],
@@ -230,10 +224,10 @@ export default function FinLEARNPage() {
         stats={heroStats}
         ctaText="Contact Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-finlearn.png"
+        backgroundImage="/images/site/finlearn-desktop.jpg"
       />
 
-      {/* 1 — Program Overview: what FinLEARN is */}
+      {/* 1. Program Overview: what FinLEARN is */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
@@ -252,7 +246,7 @@ export default function FinLEARNPage() {
                   FinLEARN by Datagami is a comprehensive Banking, Financial Services & Insurance (BFSI) program designed to help universities close the gap between academic instruction and real-world financial industry expectations. Developed in collaboration with leading financial institutions, the curriculum is continuously updated to reflect evolving market needs, regulatory changes, and emerging sector trends.
                 </p>
                 <p>
-                  Through hands-on apprenticeships, real-world projects, and expert mentorship from industry veterans, we prepare students for successful careers in the dynamic world of finance and banking. Our graduates don&apos;t just find jobs — they launch careers with confidence and competence.
+                  Through hands-on apprenticeships, real-world projects, and expert mentorship from industry veterans, we prepare students for successful careers in the dynamic world of finance and banking. Our graduates don&apos;t just find jobs. They launch careers with confidence and competence.
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-4 mt-8">
@@ -278,13 +272,13 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 2 — Program Categories: what's on offer at a glance (lead-in to the detailed programs) */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      {/* 2. Program Categories: what's on offer at a glance (lead-in to the detailed programs) */}
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
               title="What We Offer"
-              description="Two ways to learn with FinLEARN — full degree-integrated programs, or focused short-term certifications."
+              description="Two ways to learn with FinLEARN: full degree-integrated programs, or focused short-term certifications."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-3 gap-8">
@@ -296,7 +290,7 @@ export default function FinLEARNPage() {
                 <span className="text-xs font-semibold uppercase tracking-wider text-brand">Degree-Integrated</span>
                 <h3 className="text-xl font-bold text-dark mt-2 mb-3">Integrated Degree Programs</h3>
                 <p className="text-sm text-muted-brand">
-                  Industry-integrated programs in FinTech & Investment Banking, Wealth Management, and Business & Finance Journalism that embed into any undergraduate or postgraduate degree. Built with hands-on labs, internships and capstones — in association with AAFM.
+                  Industry-integrated programs in FinTech & Investment Banking, Wealth Management, and Business & Finance Journalism that embed into any undergraduate or postgraduate degree. Built with hands-on labs, internships and capstones, in association with AAFM.
                 </p>
               </div>
             </StaggerItem>
@@ -308,7 +302,7 @@ export default function FinLEARNPage() {
                 <span className="text-xs font-semibold uppercase tracking-wider text-brand">UG or PG</span>
                 <h3 className="text-xl font-bold text-dark mt-2 mb-3">Flexible Integration</h3>
                 <p className="text-sm text-muted-brand">
-                  Each integrated program can sit inside an undergraduate or postgraduate degree — such as BBA, B.Com, BMS, MBA or M.Com — or run standalone. Universities choose the level and we tailor the curriculum, labs and certifications to fit.
+                  Each integrated program can sit inside an undergraduate or postgraduate degree (such as BBA, B.Com, BMS, MBA or M.Com) or run standalone. Universities choose the level and we tailor the curriculum, labs and certifications to fit.
                 </p>
               </div>
             </StaggerItem>
@@ -320,7 +314,7 @@ export default function FinLEARNPage() {
                 <span className="text-xs font-semibold uppercase tracking-wider text-brand">Skill-Focused Certifications</span>
                 <h3 className="text-xl font-bold text-dark mt-2 mb-3">Short-Term Certification Programs</h3>
                 <p className="text-sm text-muted-brand">
-                  Targeted certification courses that upskill learners in banking operations, financial markets, risk management, and compliance — perfect for bridging skill gaps and enhancing professional readiness quickly.
+                  Targeted certification courses that upskill learners in banking operations, financial markets, risk management, and compliance. Perfect for bridging skill gaps and enhancing professional readiness quickly.
                 </p>
               </div>
             </StaggerItem>
@@ -328,7 +322,7 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 3 — Programs Offered (the core): detailed integrated programs + short-term courses */}
+      {/* 3. Programs Offered (the core): detailed integrated programs + short-term courses */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
@@ -342,7 +336,7 @@ export default function FinLEARNPage() {
           <div className="mb-16">
             <FadeIn>
               <h3 className="text-2xl font-bold text-dark mb-2">Integrated Degree Programs</h3>
-              <p className="text-muted-brand mb-8">Industry-integrated finance programs — each can be embedded into an undergraduate or postgraduate degree, or run standalone. Explore a program for its full curriculum, structure and career outcomes.</p>
+              <p className="text-muted-brand mb-8">Industry-integrated finance programs. Each can be embedded into an undergraduate or postgraduate degree, or run standalone. Explore a program for its full curriculum, structure and career outcomes.</p>
             </FadeIn>
             <StaggerChildren className="grid md:grid-cols-3 gap-6">
               {integratedPrograms.map((p) => (
@@ -377,11 +371,11 @@ export default function FinLEARNPage() {
               ))}
             </StaggerChildren>
 
-            {/* AAFM association — light credit */}
+            {/* AAFM association: light credit */}
             <FadeIn>
               <div className="mt-8 glass-card dark:liquid-glass rounded-2xl p-5 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left max-w-3xl">
                 <div className="bg-white rounded-xl p-2.5 shrink-0">
-                  <img src="/images/finlearn/aafm.jpg" alt="American Academy of Financial Management (AAFM)" className="h-10 w-auto object-contain" />
+                  <img src="/images/aafm/aafm-logo.jpg" alt="American Academy of Financial Management (AAFM)" className="h-10 w-auto object-contain" />
                 </div>
                 <p className="text-sm text-muted-brand">
                   Integrated degree programs are offered <span className="font-medium text-dark">in association with AAFM</span> (American Academy of Financial Management), bringing globally benchmarked standards in financial education.
@@ -425,7 +419,7 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 4 — Mid CTA: convert interest right after the programs */}
+      {/* 4. Mid CTA: convert interest right after the programs */}
       <FadeIn>
         <CTASection
           title="Ready to Start Your Finance Journey?"
@@ -436,7 +430,7 @@ export default function FinLEARNPage() {
         />
       </FadeIn>
 
-      {/* 5 — Why Choose FinLEARN: the value proposition */}
+      {/* 5. Why Choose FinLEARN: the value proposition */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
@@ -458,8 +452,8 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 6 — Program Outcomes: what students gain */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      {/* 6. Program Outcomes: what students gain */}
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -484,7 +478,7 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 7 — Expert Instructors: credibility */}
+      {/* 7. Expert Instructors: credibility */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
@@ -493,7 +487,7 @@ export default function FinLEARNPage() {
               description="Learn from industry professionals with years of experience in banking and financial services."
             />
           </FadeIn>
-          <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <StaggerChildren className="grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
             {instructors.map((instructor) => (
               <StaggerItem key={instructor.name}>
                 <div className="glass-card dark:liquid-glass rounded-xl p-6 text-center hover:shadow-lg transition-shadow h-full">
@@ -512,8 +506,8 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 8 — Industry-Recognized Certifications: credibility */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      {/* 8. Industry-Recognized Certifications: credibility */}
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -542,7 +536,7 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 9 — Success Stories: proof */}
+      {/* 9. Success Stories: proof */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
@@ -555,7 +549,7 @@ export default function FinLEARNPage() {
             {successStories.map((story) => (
               <StaggerItem key={story.name}>
                 <div className="glass-card dark:liquid-glass rounded-xl p-6 hover:shadow-brand-md transition-all h-full">
-                  <div className="w-16 h-16 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center mx-auto mb-4">
+                  <div className="w-16 h-16 rounded-full bg-alt flex items-center justify-center mx-auto mb-4">
                     <span className="text-lg font-semibold text-muted-brand">
                       {story.name.split(' ').map((n) => n[0]).join('').slice(0, 2)}
                     </span>
@@ -570,7 +564,7 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 10 — Where Our Alumni Work: proof */}
+      {/* 10. Where Our Alumni Work: proof */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
@@ -604,17 +598,17 @@ export default function FinLEARNPage() {
         </div>
       </section>
 
-      {/* 11 — Stats Bar: proof band closing out the page body */}
+      {/* 11. Stats Bar: proof band closing out the page body */}
       <FadeIn>
         <StatsBar stats={bottomStats} variant="dark" />
       </FadeIn>
 
-      {/* 12 — FAQs */}
+      {/* 12. FAQs */}
       <FadeIn>
         <FAQSection faqs={finlearn.faqs} />
       </FadeIn>
 
-      {/* 13 — Final CTA */}
+      {/* 13. Final CTA */}
       <FadeIn>
         <CTASection
           title="Ready to Launch Your Finance Career?"

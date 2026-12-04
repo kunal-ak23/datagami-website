@@ -7,13 +7,11 @@ export const images = {
 
   // Hero / banner images
   heroStudentsCollaborating: '/images/hero/hero-students-collaborating.png',
-  heroFinlearnClassroom: '/images/hero/hero-finlearn-classroom.png',
   heroIbmIceLab: '/images/hero/hero-ibm-ice-lab.png',
   heroTeamInnovation: '/images/hero/hero-team-innovation.png',
   heroEdtechDashboard: '/images/hero/hero-edtech-dashboard.png',
 
   // Program-specific images
-  finlearnStudents: '/images/programs/finlearn-students.png',
   techlearnStudents: '/images/programs/techlearn-students.png',
   clinomicLab: '/images/programs/clinomic-lab.png',
 
@@ -42,12 +40,10 @@ export const imageAltText: Record<keyof typeof images, string> = {
   ibmIceLogo: 'IBM ICE - Innovation Center for Education Logo',
 
   heroStudentsCollaborating: 'University students collaborating with technology',
-  heroFinlearnClassroom: 'Professional financial education classroom with students learning BFSI concepts in warm, modern setting',
   heroIbmIceLab: 'Students learning IBM technologies in modern computer lab with cloud computing and AI tools',
   heroTeamInnovation: 'Datagami team collaborating on educational innovation',
   heroEdtechDashboard: 'Education technology dashboard and analytics',
 
-  finlearnStudents: 'FinLEARN students in modern financial training environment with industry-standard tools',
   techlearnStudents: 'Students learning advanced technology skills',
   clinomicLab: 'Clinical Research Laboratory - Modern facilities for hands-on training',
 

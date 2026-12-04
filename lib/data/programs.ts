@@ -29,6 +29,7 @@ export interface TrackCategory {
   cardImage?: string
 }
 
+
 // ---------------------------------------------------------------------------
 // FinLEARN
 // ---------------------------------------------------------------------------
@@ -53,7 +54,7 @@ export const finlearn: FinLEARNProgram = {
   name: 'FinLEARN',
   tagline: 'BFSI & Finance Program Excellence',
   description:
-    'FinLEARN by Datagami is a comprehensive Banking, Financial Services & Insurance (BFSI) program designed to help universities close the gap between academic instruction and real-world financial industry expectations. Developed in collaboration with leading financial institutions, the curriculum is continuously updated to reflect evolving market needs, regulatory changes, and emerging sector trends.\n\nThrough hands-on apprenticeships, real-world projects, and expert mentorship from industry veterans, we prepare students for successful careers in the dynamic world of finance and banking. Our graduates don\'t just find jobs — they launch careers with confidence and competence.',
+    'FinLEARN by Datagami is a comprehensive Banking, Financial Services & Insurance (BFSI) program designed to help universities close the gap between academic instruction and real-world financial industry expectations. Developed in collaboration with leading financial institutions, the curriculum is continuously updated to reflect evolving market needs, regulatory changes, and emerging sector trends.\n\nThrough hands-on apprenticeships, real-world projects, and expert mentorship from industry veterans, we prepare students for successful careers in the dynamic world of finance and banking. Our graduates don\'t just find jobs. They launch careers with confidence and competence.',
   href: '/services/education/finlearn',
   cardImage: '/images/cards/finlearn-card.png',
   tracks: [
@@ -132,7 +133,7 @@ export const finlearn: FinLEARNProgram = {
       name: 'Chartered Wealth Management Advance - Level I',
       level: 'Certificate',
       duration: '3 Months',
-      description: 'Concepts of wealth management, investment vehicles, risk–return, insurance, legalities, and intergenerational planning.',
+      description: 'Concepts of wealth management, investment vehicles, risk-return, insurance, legalities, and intergenerational planning.',
       skills: ['Wealth Concepts', 'Legal Framework', 'Risk Return'],
     },
     {
@@ -166,11 +167,11 @@ export const finlearn: FinLEARNProgram = {
   faqs: [
     {
       question: 'Who is eligible for FinLEARN programs?',
-      answer: 'FinLEARN offers integrated degree programs that universities can embed into undergraduate or postgraduate finance and business courses (such as BBA, B.Com, BMS, MBA or M.Com), plus short-term certifications for students and working professionals. The integrated programs — FinTech & Investment Banking, Wealth Management & Investment Banking, and Business & Finance Journalism — are delivered in association with AAFM; short-term certifications are open to learners looking to upskill quickly.',
+      answer: 'FinLEARN offers integrated degree programs that universities can embed into undergraduate or postgraduate finance and business courses (such as BBA, B.Com, BMS, MBA or M.Com), plus short-term certifications for students and working professionals. The integrated programs (FinTech & Investment Banking, Wealth Management & Investment Banking, and Business & Finance Journalism) are delivered in association with AAFM; short-term certifications are open to learners looking to upskill quickly.',
     },
     {
       question: 'What certifications do FinLEARN graduates receive?',
-      answer: 'Graduates receive the FinLEARN certificate along with program-specific credentials — CP BFSI (certified by BFSI Sector Skill Council), IBOP (with CISI certification recognized by 70+ regulators worldwide), NISM certifications, and joint certificates from AIMA and Datagami.',
+      answer: 'Graduates receive the FinLEARN certificate along with program-specific credentials: CP BFSI (certified by BFSI Sector Skill Council), IBOP (with CISI certification recognized by 70+ regulators worldwide), NISM certifications, and joint certificates from AIMA and Datagami.',
     },
     {
       question: 'What is the placement support like?',
@@ -225,7 +226,7 @@ export const techlearn: TechLEARNProgram = {
     {
       question: 'Do I need prior programming experience to join TechLEARN?',
       answer:
-        'Not necessarily. Each specialisation starts with foundational modules — Linux, programming and networking basics — that bring all students up to speed before the advanced cloud, security, AI and data topics.',
+        'Not necessarily. Each specialisation starts with foundational modules (Linux, programming and networking basics) that bring all students up to speed before the advanced cloud, security, AI and data topics.',
     },
     {
       question: 'Are TechLEARN certifications industry-recognized?',
@@ -240,12 +241,12 @@ export const techlearn: TechLEARNProgram = {
     {
       question: 'Can these specialisations be integrated into any degree?',
       answer:
-        'Yes. Each TechLEARN specialisation is designed to be embedded into any IT-related degree — BSc, BCA, B.Tech, MCA or similar — as an integrated, credit-aligned track, or taken as a standalone program.',
+        'Yes. Each TechLEARN specialisation is designed to be embedded into any IT-related degree (BSc, BCA, B.Tech, MCA or similar) as an integrated, credit-aligned track, or taken as a standalone program.',
     },
     {
       question: 'What is the mode of delivery for TechLEARN programs?',
       answer:
-        'TechLEARN uses a blended learning model — instructor-led sessions, hands-on labs, and self-paced online modules — ensuring flexibility without compromising quality.',
+        'TechLEARN uses a blended learning model (instructor-led sessions, hands-on labs, and self-paced online modules), ensuring flexibility without compromising quality.',
     },
   ],
 }
@@ -399,7 +400,7 @@ export const clinomic: ClinomicProgram = {
     {
       question: 'Is the 6-month duration full-time or part-time?',
       answer:
-        'The standard program is full-time. However, select batches offer weekend or evening schedules for working professionals — please contact the admissions team for current availability.',
+        'The standard program is full-time. However, select batches offer weekend or evening schedules for working professionals. Please contact the admissions team for current availability.',
     },
     {
       question: 'What is the placement record for Clinomic graduates?',

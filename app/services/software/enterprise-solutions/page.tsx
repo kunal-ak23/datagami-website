@@ -60,7 +60,7 @@ const pillars = [
   {
     icon: <Code2 className="size-7 text-brand" />,
     title: "Custom Enterprise Software",
-    description: "Business-aligned architecture — HRMS, contract & asset lifecycle, and admission intelligence systems engineered around your workflows.",
+    description: "Business-aligned architecture: HRMS, contract & asset lifecycle, and admission intelligence systems engineered around your workflows.",
   },
   {
     icon: <GraduationCap className="size-7 text-brand" />,
@@ -70,12 +70,12 @@ const pillars = [
   {
     icon: <Server className="size-7 text-brand" />,
     title: "Enterprise Infrastructure",
-    description: "NOC and SOC services for mission-critical, regulated environments — including BFSI clients like SBIMF and BDO.",
+    description: "NOC and SOC services for mission-critical, regulated environments, including BFSI clients like SBIMF and BDO.",
   },
   {
     icon: <Brain className="size-7 text-brand" />,
     title: "AI & Advanced Analytics",
-    description: "Predictive dashboards, generative-AI integration, intelligent reporting, and automated decisions — embedded, not bolted on.",
+    description: "Predictive dashboards, generative-AI integration, intelligent reporting, and automated decisions: embedded, not bolted on.",
   },
 ]
 
@@ -160,9 +160,9 @@ const principles = [
 ]
 
 const engagementModels = [
-  { icon: <Target className="size-6 text-brand" />, title: "Fixed-Scope Project Delivery", description: "Defined deliverables, timelines and outcomes — ideal for bounded transformation projects." },
+  { icon: <Target className="size-6 text-brand" />, title: "Fixed-Scope Project Delivery", description: "Defined deliverables, timelines and outcomes, ideal for bounded transformation projects." },
   { icon: <Users className="size-6 text-brand" />, title: "Dedicated Engineering Teams", description: "Embedded squads operating as an extension of your in-house technology function." },
-  { icon: <CreditCard className="size-6 text-brand" />, title: "SaaS Licensing", description: "Subscription access to Datagami's product platforms — EduDron, Total ERP, and others." },
+  { icon: <CreditCard className="size-6 text-brand" />, title: "SaaS Licensing", description: "Subscription access to Datagami's product platforms: EduDron, Total ERP, and others." },
   { icon: <Headset className="size-6 text-brand" />, title: "Managed Services Retainer", description: "Ongoing operational management of infrastructure, platforms and continuous improvement." },
   { icon: <RefreshCw className="size-6 text-brand" />, title: "Build–Operate–Transfer (BOT)", description: "We build, operate, and progressively transfer to your team for capability-building engagements." },
 ]
@@ -195,11 +195,11 @@ const industries = [
 ]
 
 const differentiators = [
-  { icon: <Code2 className="size-7 text-brand" />, title: "Business-Specific Engineering", description: "Systems engineered around client workflows — never standardized templates." },
+  { icon: <Code2 className="size-7 text-brand" />, title: "Business-Specific Engineering", description: "Systems engineered around client workflows, never standardized templates." },
   { icon: <Users className="size-7 text-brand" />, title: "Multi-Thousand-User Scale", description: "Proven institutional scale on EduDron and Total ERP platforms." },
   { icon: <Globe className="size-7 text-brand" />, title: "Multi-Country Expansion", description: "Active deployments across India, UAE and South Africa." },
   { icon: <ShieldCheck className="size-7 text-brand" />, title: "Infrastructure & Security", description: "NOC and SOC capabilities for regulated BFSI environments." },
-  { icon: <Brain className="size-7 text-brand" />, title: "Architecture-Level AI", description: "Intelligence embedded into the system — not bolted on later." },
+  { icon: <Brain className="size-7 text-brand" />, title: "Architecture-Level AI", description: "Intelligence embedded into the system, not bolted on later." },
   { icon: <Handshake className="size-7 text-brand" />, title: "Long-Term Partnership", description: "Structured engagement frameworks designed for sustained co-build." },
 ]
 
@@ -248,13 +248,13 @@ export default function EnterpriseSolutionsPage() {
       {/* Hero */}
       <HeroDark
         heading="Enterprise Software & Digital Solutions"
-        subtitle="Custom software engineering, AI-enabled platforms, and enterprise infrastructure for institutions that demand control. We architect systems — we don't deploy templates."
+        subtitle="Custom software engineering, AI-enabled platforms, and enterprise infrastructure for institutions that demand control. We architect systems. We don't deploy templates."
         accentColor="text-brand"
         badgeText="Datagami LLP · Capabilities"
         stats={heroStats}
         ctaText="Book a Consultation"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-team-innovation.png"
+        backgroundImage="/images/site/enterprise-solutions-desktop.jpg"
       />
 
       {/* Philosophy */}
@@ -263,7 +263,7 @@ export default function EnterpriseSolutionsPage() {
           <FadeIn>
             <SectionHeader
               title="Solution architects, not product resellers"
-              description="We do not deploy generic platforms — we architect business-aligned systems tailored to your workflows, compliance requirements, and long-term growth."
+              description="We do not deploy generic platforms. We architect business-aligned systems tailored to your workflows, compliance requirements, and long-term growth."
             />
           </FadeIn>
           <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
@@ -311,7 +311,7 @@ export default function EnterpriseSolutionsPage() {
               <StaggerItem key={c.href}>
                 <a
                   href={c.href}
-                  className="group flex items-center gap-3 glass-card dark:liquid-glass rounded-xl p-4 hover:-translate-y-1 hover:shadow-brand-md transition-all duration-300 cursor-pointer h-full"
+                  className="group flex items-center gap-3 glass-card dark:liquid-glass rounded-xl p-4 hover:shadow-brand-md transition-all duration-300 cursor-pointer h-full"
                 >
                   <div className="w-10 h-10 rounded-lg bg-brand/10 flex items-center justify-center shrink-0">
                     {c.icon}
@@ -327,12 +327,12 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Four Capability Pillars */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
               title="Four capability pillars"
-              description="Across the technology lifecycle — integrated under a single architecture and governance framework."
+              description="Across the technology lifecycle, integrated under a single architecture and governance framework."
             />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -357,7 +357,7 @@ export default function EnterpriseSolutionsPage() {
           <FadeIn>
             <SectionHeader
               title="Custom enterprise software in production"
-              description="Business-aligned engineering. No templates, no shortcuts — three systems built around real operational reality."
+              description="Business-aligned engineering. No templates, no shortcuts. Three systems built around real operational reality."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-3 gap-6">
@@ -396,12 +396,12 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Enterprise Infrastructure */}
-      <section id="infrastructure" className="py-16 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="infrastructure" className="py-16 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
               title="Enterprise infrastructure & managed services"
-              description="The secure, resilient backbone behind mission-critical operations — trusted by regulated BFSI institutions."
+              description="The secure, resilient backbone behind mission-critical operations, trusted by regulated BFSI institutions."
             />
           </FadeIn>
           <div className="grid md:grid-cols-2 gap-6 mb-10">
@@ -412,7 +412,7 @@ export default function EnterpriseSolutionsPage() {
                     <Activity className="size-6 text-brand" />
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold text-dark">NOC — Network Operations Center</h3>
+                    <h3 className="text-lg font-bold text-dark">NOC: Network Operations Center</h3>
                     <p className="text-xs text-brand font-medium">24/7 infrastructure monitoring</p>
                   </div>
                 </div>
@@ -433,7 +433,7 @@ export default function EnterpriseSolutionsPage() {
                     <ShieldCheck className="size-6 text-brand" />
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold text-dark">SOC — Security Operations Center</h3>
+                    <h3 className="text-lg font-bold text-dark">SOC: Security Operations Center</h3>
                     <p className="text-xs text-brand font-medium">Continuous threat monitoring</p>
                   </div>
                 </div>
@@ -467,7 +467,7 @@ export default function EnterpriseSolutionsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
-              title="AI & advanced analytics — embedded, not bolted on"
+              title="AI & advanced analytics: embedded, not bolted on"
               description="We embed AI directly into enterprise platforms, transforming data into actionable insight at the architecture level."
             />
           </FadeIn>
@@ -488,7 +488,7 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Architecture & Design Principles */}
-      <section id="architecture" className="py-16 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="architecture" className="py-16 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -556,12 +556,12 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Delivery Lifecycle */}
-      <section id="delivery" className="py-16 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="delivery" className="py-16 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
               title="A seven-stage delivery lifecycle"
-              description="Predictable timelines, controlled risk, and transparent governance — from discovery through post-go-live."
+              description="Predictable timelines, controlled risk, and transparent governance, from discovery through post-go-live."
             />
           </FadeIn>
           <StaggerChildren className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
@@ -592,7 +592,7 @@ export default function EnterpriseSolutionsPage() {
                 <div>
                   <h2 className="text-2xl font-bold text-dark mb-3">Audit-ready, NDA-compliant, governance-aligned</h2>
                   <p className="text-muted-brand mb-6">
-                    Every engagement operates under enterprise-grade governance, with security and compliance treated as architectural concerns — not afterthoughts.
+                    Every engagement operates under enterprise-grade governance, with security and compliance treated as architectural concerns, not afterthoughts.
                   </p>
                   <div className="grid sm:grid-cols-2 gap-3">
                     {governance.map((g) => (
@@ -610,7 +610,7 @@ export default function EnterpriseSolutionsPage() {
       </section>
 
       {/* Industries Served */}
-      <section id="industries" className="py-16 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="industries" className="py-16 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -653,7 +653,7 @@ export default function EnterpriseSolutionsPage() {
           <FadeIn>
             <SectionHeader
               title="Why institutions choose Datagami"
-              description="Sustainable digital foundations — not temporary system deployments."
+              description="Sustainable digital foundations, not temporary system deployments."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

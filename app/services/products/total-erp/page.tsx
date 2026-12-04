@@ -21,14 +21,14 @@ import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-childr
 export const metadata: Metadata = {
   title: "University ERP Software for Higher Education | Total ERP",
   description:
-    "Comprehensive ERP for higher education — admissions, academics, examinations, finance, HRMS, payroll, budgeting, and library management in one secure platform.",
+    "Comprehensive ERP for higher education: admissions, academics, examinations, finance, HRMS, payroll, budgeting, and library management in one secure platform.",
   alternates: {
     canonical: "https://www.datagami.in/services/products/total-erp",
   },
   openGraph: {
     title: "Total ERP - Complete University Management System",
     description:
-      "Comprehensive ERP for higher education — admissions, academics, examinations, finance, HRMS, payroll, budgeting, and library management in one secure platform.",
+      "Comprehensive ERP for higher education: admissions, academics, examinations, finance, HRMS, payroll, budgeting, and library management in one secure platform.",
     images: ["/images/hero/hero-students-collaborating.png"],
   },
 }
@@ -107,7 +107,7 @@ const softwareSchema = {
 const totalErpFaqs = [
   {
     question: "What is Total ERP?",
-    answer: "Total ERP is a comprehensive university management system that streamlines every academic and administrative process — from admissions, academics, and examinations to finance, HRMS, payroll, budgeting, and library management — in one secure, scalable platform.",
+    answer: "Total ERP is a comprehensive university management system that streamlines every academic and administrative process (from admissions, academics, and examinations to finance, HRMS, payroll, budgeting, and library management) in one secure, scalable platform.",
   },
   {
     question: "What departments does Total ERP cover?",
@@ -143,7 +143,7 @@ export default function TotalErpPage() {
       <HeroFull
         heading={totalErp.name}
         subtitle={totalErp.tagline}
-        backgroundImage="/images/hero/hero-total-erp.png"
+        backgroundImage="/images/site/total-erp-desktop.jpg"
       />
 
       {/* Product Overview */}
@@ -158,7 +158,7 @@ export default function TotalErpPage() {
       </section>
 
       {/* Key Features */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader

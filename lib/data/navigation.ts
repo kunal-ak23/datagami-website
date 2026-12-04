@@ -30,6 +30,7 @@ export const mainNav: NavItem[] = [
     href: '/services/education',
     children: [
       { label: 'FinLEARN', href: '/services/education/finlearn', description: 'BFSI education platform' },
+      { label: 'AAFM Programs', href: '/services/education/aafm', description: 'Finance degree programs' },
       { label: 'TechLEARN', href: '/services/education/techlearn', description: 'Technology training programs' },
       { label: 'IBM ICE', href: '/services/education/ibm-ice', description: 'IBM badge programs' },
       { label: 'Clinomic', href: '/services/education/clinomic', description: 'Clinical research education' },
@@ -59,7 +60,6 @@ export const mainNav: NavItem[] = [
       { label: 'Enterprise Software & Digital Solutions', href: '/services/software/enterprise-solutions', description: 'Custom software, infrastructure & AI' },
     ],
   },
-  { label: 'Case Studies', href: '/case-studies' },
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
 ]
@@ -71,7 +71,6 @@ export const mainNav: NavItem[] = [
 export const footerQuickLinks: FooterLink[] = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
-  { label: 'Case Studies', href: '/case-studies' },
   { label: 'Contact', href: '/contact' },
   { label: 'Privacy Policy', href: '/privacy-policy' },
   { label: 'Terms of Service', href: '/terms-of-service' },
@@ -79,6 +78,7 @@ export const footerQuickLinks: FooterLink[] = [
 
 export const footerPrograms: FooterLink[] = [
   { label: 'FinLEARN', href: '/services/education/finlearn' },
+  { label: 'AAFM Programs', href: '/services/education/aafm' },
   { label: 'TechLEARN', href: '/services/education/techlearn' },
   { label: 'IBM ICE', href: '/services/education/ibm-ice' },
   { label: 'Clinomic', href: '/services/education/clinomic' },

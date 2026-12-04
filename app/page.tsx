@@ -1,11 +1,11 @@
 import type { Metadata } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import {
   GraduationCap, Code, Award, BookOpen, Monitor, Users, Server,
   ArrowRight, CheckCircle, Layers, Target, Scale, Clock, BarChart3,
 } from "lucide-react"
 
+import { HeroShell } from "@/components/sections/hero-shell"
 import { SectionHeader } from "@/components/sections/section-header"
 import { FeatureGrid } from "@/components/sections/feature-grid"
 import { CTASection } from "@/components/sections/cta-section"
@@ -36,7 +36,6 @@ const heroStats = [
   { target: company.stats.partnerUniversities, label: "Universities" },
   { target: company.stats.studentsImpacted, label: "Students Impacted" },
   { target: company.stats.programsDelivered, label: "Programs Delivered" },
-  { target: "95%", label: "Placement Rate" },
 ]
 
 const pillars = [
@@ -49,7 +48,7 @@ const pillars = [
   {
     icon: <Monitor className="size-7" />,
     title: "Learning Platform",
-    description: "EduDron — an AI-powered LMS that runs the entire learner journey from one platform.",
+    description: "EduDron, an AI-powered LMS that runs the entire learner journey from one platform.",
     href: "#platform",
   },
   {
@@ -71,9 +70,17 @@ const educationPrograms = [
     title: "FinLEARN",
     href: "/services/education/finlearn",
     icon: <GraduationCap className="size-6" />,
-    image: "/images/cards/finlearn-card.png",
+    image: "/images/cards/finlearn-card.jpg",
     description:
-      "Integrated BFSI & finance degree programs and short-term certifications — in association with AAFM, with a 95% placement rate.",
+      "Integrated BFSI & finance degree programs and short-term certifications, in association with AAFM, with a 95% placement rate.",
+  },
+  {
+    title: "AAFM Programs",
+    href: "/services/education/aafm",
+    icon: <GraduationCap className="size-6" />,
+    image: "/images/aafm/card-aafm.jpg",
+    description:
+      "Four finance degree programs with AAFM India, plus a Centre for Financial Excellence on your campus.",
   },
   {
     title: "TechLEARN",
@@ -81,7 +88,7 @@ const educationPrograms = [
     icon: <Code className="size-6" />,
     image: "/images/cards/techlearn-card.png",
     description:
-      "Industry-ready specialisations in cloud, cyber security, AI, data science and financial engineering — integrate them into any IT degree.",
+      "Industry-ready specialisations in cloud, cyber security, AI, data science and financial engineering. Integrate them into any IT degree.",
   },
   {
     title: "IBM ICE",
@@ -97,7 +104,7 @@ const educationPrograms = [
     icon: <BookOpen className="size-6" />,
     image: "/images/short-term-courses/program-in-action.png",
     description:
-      "UGC & NEP 2020-aligned, credit-linked skill courses for UG & PG students — career-ready credentials across 10+ in-demand domains.",
+      "UGC & NEP 2020-aligned, credit-linked skill courses for UG & PG students: career-ready credentials across 10+ in-demand domains.",
   },
 ]
 
@@ -105,9 +112,9 @@ const featureRows = [
   {
     id: "platform",
     eyebrow: "Learning Platform",
-    title: "EduDron — the entire learner journey on one AI-powered platform",
+    title: "EduDron: the entire learner journey on one AI-powered platform",
     description:
-      "EduDron replaces 3–5 disconnected tools with a single intelligent LMS — AI-built courses, proctored exams, verified certificates, business simulations, career mapping and a built-in jobs portal.",
+      "EduDron replaces 3–5 disconnected tools with a single intelligent LMS: AI-built courses, proctored exams, verified certificates, business simulations, career mapping and a built-in jobs portal.",
     points: [
       "AI-assisted course authoring",
       "Proctored exams (instructor or AI-evaluated)",
@@ -123,15 +130,15 @@ const featureRows = [
     ],
     href: "/services/products/edudron-lms",
     cta: "Explore EduDron",
-    image: "/images/hero/hero-edudron-lms.png",
+    image: "/images/site/edudron-lms-mobile.jpg",
     imageAlt: "EduDron AI-powered learning platform",
   },
   {
     id: "talent",
     eyebrow: "Talent & Hiring",
-    title: "Recruitment & Staffing — delivered as a service",
+    title: "Recruitment & Staffing: delivered as a service",
     description:
-      "We connect organisations with high-caliber professionals across technology, life sciences, engineering, finance and more — handling everything from sourcing and screening to onboarding, so you hire faster and smarter.",
+      "We connect organisations with high-caliber professionals across technology, life sciences, engineering, finance and more, handling everything from sourcing and screening to onboarding, so you hire faster and smarter.",
     points: [
       "Recruitment as a Service (RaaS)",
       "Permanent, contract & contract-to-hire",
@@ -145,7 +152,7 @@ const featureRows = [
     ],
     href: "/services/hiring/talent-acquisition",
     cta: "Explore Recruitment & Staffing",
-    image: "/images/hero/hero-talent-acquisition.png",
+    image: "/images/site/talent-acquisition-mobile.jpg",
     imageAlt: "Recruitment and staffing professionals",
   },
   {
@@ -153,7 +160,7 @@ const featureRows = [
     eyebrow: "Enterprise Software",
     title: "Custom enterprise software, AI platforms & managed infrastructure",
     description:
-      "Custom software engineering, AI-enabled platforms, and NOC/SOC enterprise infrastructure for institutions that demand control. We architect systems — we don't deploy templates.",
+      "Custom software engineering, AI-enabled platforms, and NOC/SOC enterprise infrastructure for institutions that demand control. We architect systems. We don't deploy templates.",
     points: [
       "Custom enterprise software in production",
       "Enterprise infrastructure & managed services",
@@ -167,7 +174,7 @@ const featureRows = [
     ],
     href: "/services/software/enterprise-solutions",
     cta: "Explore Enterprise Solutions",
-    image: "/images/hero/hero-team-innovation.png",
+    image: "/images/site/enterprise-solutions-mobile.jpg",
     imageAlt: "Enterprise software and infrastructure team",
   },
 ]
@@ -185,12 +192,12 @@ const homeFaqs = [
   {
     question: "What does Datagami offer?",
     answer:
-      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (FinLEARN, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions — for universities, institutions and businesses.",
+      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (FinLEARN, AAFM Programs, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions, for universities, institutions and businesses.",
   },
   {
     question: "How many universities does Datagami partner with?",
     answer:
-      "Datagami partners with 50+ universities and institutions, impacting over 10,000 students through 200+ programs delivered across BFSI, technology, AI, data science, cyber security and more.",
+      "Datagami partners with 30+ universities and institutions, impacting over 10,000 students through 200+ programs delivered across BFSI, technology, AI, data science, cyber security and more.",
   },
   {
     question: "Who is Datagami for?",
@@ -204,62 +211,39 @@ const homeFaqs = [
   },
 ]
 
+const homeButton =
+  "inline-flex items-center gap-2 bg-brand text-[#20211F] px-4 xl:px-6 py-3 text-sm xl:text-base font-semibold hover:bg-brand-dark transition-colors"
+
 export default function Home() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="relative bg-[#1A1A1A] overflow-hidden bg-pattern flex items-center min-h-[calc(100svh-4rem)]">
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <div className="max-w-3xl">
-            <div className="mb-5 inline-block bg-white rounded-xl p-2 shadow-lg">
-              <Image
-                src="/images/logo/datagami-logo.webp"
-                alt="Datagami"
-                width={128}
-                height={80}
-                priority
-                className="h-8 w-auto block"
-              />
-            </div>
-            <span className="block text-brand text-xs sm:text-sm font-semibold uppercase tracking-wider mb-3">
-              Education · Platform · Talent · Software
-            </span>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white mb-4">
-              Bridging academia and industry — with programs, platforms and people
-            </h1>
-            <p className="text-base md:text-lg leading-relaxed text-white/70 mb-6 max-w-2xl">
-              Datagami helps universities and businesses close the gap between learning and the real world — through degree-integrated programs, an AI-powered learning platform, recruitment &amp; staffing, and custom enterprise software.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <Link
-                href="#pillars"
-                className="inline-flex items-center gap-2 bg-brand text-[#1A1A1A] px-7 py-2.5 rounded-full font-semibold hover:bg-brand/90 transition-colors"
-              >
-                Explore Solutions
-                <ArrowRight className="size-5" />
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 border border-white/30 text-white px-7 py-2.5 rounded-full font-semibold hover:bg-white/10 transition-colors"
-              >
-                Partner with Us
-              </Link>
-            </div>
-          </div>
-
-          {/* Hero stats */}
-          <div className="mt-8 pt-6 border-t border-white/10">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              {heroStats.map((stat) => (
-                <div key={stat.label}>
-                  <span className="text-2xl md:text-3xl font-bold text-brand">{stat.target}</span>
-                  <p className="text-xs sm:text-sm text-white/60 mt-1">{stat.label}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+      <HeroShell
+        image="/images/site/home-desktop.jpg"
+        stats={heroStats.map((s) => ({ value: s.target, label: s.label }))}
+      >
+        <span className="block text-brand text-xs sm:text-sm font-semibold uppercase tracking-wider mb-3">
+          Education · Platform · Talent · Software
+        </span>
+        <h1 className="text-3xl xl:text-[2.6rem] leading-tight text-dark mb-4">
+          Bridging academia and industry with programs, platforms and people
+        </h1>
+        <p className="text-base xl:text-lg leading-relaxed text-body mb-7">
+          Datagami helps universities and businesses close the gap between learning and the real world, through degree-integrated programs, an AI-powered learning platform, recruitment &amp; staffing, and custom enterprise software.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <Link href="#pillars" className={homeButton}>
+            Explore Solutions
+            <ArrowRight className="size-5" />
+          </Link>
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-2 border border-dark text-dark px-4 xl:px-6 py-3 text-sm xl:text-base font-semibold hover:bg-background transition-colors"
+          >
+            Partner with Us
+          </Link>
         </div>
-      </section>
+      </HeroShell>
 
       {/* 2. Trusted-by ticker */}
       <section className="py-12 border-b border-border-custom">
@@ -276,15 +260,15 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             title="Four ways we partner with you"
-            description="One company across the full arc — from designing programs to placing graduates and building the systems that run it all."
-            gradient
+            description="One company across the full arc, from designing programs to placing graduates and building the systems that run it all."
+            
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {pillars.map((p) => (
               <div key={p.title}>
                 <Link
                   href={p.href}
-                  className="group flex flex-col h-full glass-card dark:liquid-glass rounded-2xl p-7 border border-transparent hover:border-brand/30 hover:-translate-y-1 hover:shadow-brand-md transition-all"
+                  className="group flex flex-col h-full glass-card dark:liquid-glass rounded-2xl p-7 border border-transparent hover:border-brand/30 hover:shadow-brand-md transition-all"
                 >
                   <div className="w-14 h-14 rounded-xl bg-brand/10 flex items-center justify-center mb-4 text-brand">
                     {p.icon}
@@ -302,14 +286,14 @@ export default function Home() {
       </section>
 
       {/* 4. Education programs */}
-      <section id="education" className="py-16 md:py-20 bg-gray-50 dark:bg-gray-900 scroll-mt-24">
+      <section id="education" className="py-16 md:py-20 bg-alt scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             title="Education programs that embed into your degrees"
-            description="Industry-aligned programs and skill-based courses universities plug into any curriculum — with certifications, hands-on projects and placement support."
-            gradient
+            description="Industry-aligned programs and skill-based courses universities plug into any curriculum, with certifications, hands-on projects and placement support."
+            
           />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
             {educationPrograms.map((p) => (
               <div key={p.title}>
                 <ProgramCard
@@ -334,13 +318,11 @@ export default function Home() {
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Image */}
                 <div className={imageFirst ? "lg:order-1" : "lg:order-2"}>
-                  <Image
+                  <img
                     src={row.image}
                     alt={row.imageAlt}
-                    width={768}
-                    height={480}
-                    sizes="(min-width: 1024px) 50vw, 100vw"
-                    className="rounded-2xl shadow-lg w-full object-cover aspect-[16/10] max-h-[380px]"
+                    loading="lazy"
+                    className="w-full object-cover object-bottom aspect-[16/10]"
                   />
                 </div>
 
@@ -373,7 +355,7 @@ export default function Home() {
 
                     <Link
                       href={row.href}
-                      className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#1A1A1A]/90 transition-colors"
+                      className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-8 py-3 font-semibold hover:bg-[#1A1A1A]/90 transition-colors"
                     >
                       {row.cta}
                       <ArrowRight className="size-5" />
@@ -389,7 +371,7 @@ export default function Home() {
       {/* 6. Mid CTA */}
       <CTASection
         title="Ready to transform your institution or business?"
-        description="Tell us your goals — we'll tailor the programs, platform, talent or software to fit."
+        description="Tell us your goals. We'll tailor the programs, platform, talent or software to fit."
         buttonText="Partner with Datagami"
         buttonHref="/contact"
         variant="primary"
@@ -415,7 +397,7 @@ export default function Home() {
           <SectionHeader
             title="Industries we serve"
             description="Powering future-ready skills and digital transformation across sectors."
-            gradient
+            
           />
           <IndustriesGrid />
         </div>

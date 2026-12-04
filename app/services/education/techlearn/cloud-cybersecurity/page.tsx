@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Cloud Computing & Cyber Security (AI-Integrated) | TechLEARN by Datagami",
     description:
-      "Cloud + Cyber Security + AI woven across the program — multi-cloud, DevSecOps, ethical hacking, SOC and AI-driven security, with 15+ stacked certifications.",
+      "Cloud + Cyber Security + AI woven across the program: multi-cloud, DevSecOps, ethical hacking, SOC and AI-driven security, with 15+ stacked certifications.",
     images: ["/images/hero/hero-techlearn.png"],
   },
 }
@@ -38,7 +38,7 @@ const pillars = [
   {
     icon: <Cloud className="size-7 text-brand" />,
     title: "Cloud Computing",
-    description: "Multi-cloud across AWS, Azure and GCP — IaC, containers, Kubernetes, observability and well-architected design.",
+    description: "Multi-cloud across AWS, Azure and GCP: IaC, containers, Kubernetes, observability and well-architected design.",
   },
   {
     icon: <ShieldCheck className="size-7 text-brand" />,
@@ -53,15 +53,15 @@ const pillars = [
 ]
 
 const journey = [
-  { num: "01", title: "Foundations", description: "Computing fundamentals, Linux, networking and programming — the base every later module builds on." },
+  { num: "01", title: "Foundations", description: "Computing fundamentals, Linux, networking and programming: the base every later module builds on." },
   { num: "02", title: "Core Cloud", description: "AWS, Azure & GCP, Infrastructure-as-Code, Docker, Kubernetes and cloud monitoring." },
   { num: "03", title: "Core Security", description: "Network & application security, ethical hacking, SOC/SIEM, incident response and GRC basics." },
-  { num: "04", title: "AI Integration", description: "ML/DL, MLOps pipelines, AI-driven threat detection and GenAI security — AI woven into cloud & security, not siloed." },
+  { num: "04", title: "AI Integration", description: "ML/DL, MLOps pipelines, AI-driven threat detection and GenAI security: AI woven into cloud & security, not siloed." },
   { num: "05", title: "Specialisation & Capstone", description: "Cloud security, DevSecOps and an elective track, plus an internship and a portfolio-grade capstone." },
 ]
 
 const certPathway = [
-  { year: "Year 1", items: "Foundations — coding, Linux & networking basics" },
+  { year: "Year 1", items: "Foundations: coding, Linux & networking basics" },
   { year: "Year 2", items: "AWS Cloud Practitioner · Azure AZ-900 · CompTIA Security+ · Network+" },
   { year: "Year 3", items: "AWS Solutions Architect · AZ-104 · CKA · Terraform Associate · CEH · Azure AI" },
   { year: "Year 4", items: "AWS Security Specialty / CCSP · SC-200 · OSCP (optional) · AWS ML / GenAI · ISO 27001 / CISA" },
@@ -79,7 +79,7 @@ const careers = [
 ]
 
 const courseSchema = generateCourseSchema({
-  name: "Cloud Computing & Cyber Security (AI-Integrated) — TechLEARN by Datagami",
+  name: "Cloud Computing & Cyber Security (AI-Integrated) | TechLEARN by Datagami",
   description:
     "An AI-integrated specialisation across Cloud Computing, Cyber Security and AI, embeddable into any IT degree, with stacked industry certifications and a capstone.",
   url: "/services/education/techlearn/cloud-cybersecurity",
@@ -104,13 +104,13 @@ export default function CloudCyberSecurityPage() {
 
       <HeroDark
         heading="Cloud Computing & Cyber Security"
-        subtitle="An AI-integrated specialisation built on three pillars — Cloud, Cyber Security and AI — woven together across the program. Engineered around outcome-based education and a learn-by-building model."
+        subtitle="An AI-integrated specialisation built on three pillars (Cloud, Cyber Security and AI) woven together across the program. Engineered around outcome-based education and a learn-by-building model."
         accentColor="text-brand"
         badgeText="Integrated Specialisation · AI-Integrated"
         stats={heroStats}
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.png"
+        backgroundImage="/images/site/cloud-cybersecurity-desktop.jpg"
       />
 
       {/* Integrate into any degree band */}
@@ -122,7 +122,7 @@ export default function CloudCyberSecurityPage() {
                 <GraduationCap className="size-7 text-brand" />
               </div>
               <p className="text-muted-brand">
-                <span className="font-semibold text-dark">Integrates into any IT degree.</span> Embed this specialisation as a credit-aligned track within a <span className="font-medium text-dark">BSc, BCA, B.Tech, MCA</span> or any IT-related program — or run it standalone.
+                <span className="font-semibold text-dark">Integrates into any IT degree.</span> Embed this specialisation as a credit-aligned track within a <span className="font-medium text-dark">BSc, BCA, B.Tech, MCA</span> or any IT-related program, or run it standalone.
               </p>
             </div>
           </FadeIn>
@@ -133,7 +133,7 @@ export default function CloudCyberSecurityPage() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="Three pillars, one integrated program" description="AI is not a separate silo — it is embedded into both cloud operations and security." />
+            <SectionHeader title="Three pillars, one integrated program" description="AI is not a separate silo. It is embedded into both cloud operations and security." />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-3 gap-6">
             {pillars.map((p) => (
@@ -150,10 +150,10 @@ export default function CloudCyberSecurityPage() {
       </section>
 
       {/* Curriculum journey */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="The learning journey" description="Each stage layers in-demand, job-aligned skills — foundations through capstone." />
+            <SectionHeader title="The learning journey" description="Each stage layers in-demand, job-aligned skills: foundations through capstone." />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {journey.map((j) => (
@@ -173,7 +173,7 @@ export default function CloudCyberSecurityPage() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="Stacked certification pathway" description="Industry certifications mapped year-on-year — graduates leave with a degree and a verifiable credential portfolio." />
+            <SectionHeader title="Stacked certification pathway" description="Industry certifications mapped year-on-year. Graduates leave with a degree and a verifiable credential portfolio." />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {certPathway.map((c) => (
@@ -192,10 +192,10 @@ export default function CloudCyberSecurityPage() {
       </section>
 
       {/* Career outcomes */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="Fresher career outcomes" description="Entry-level roles a graduate can target straight out of the program — from L0/L1 support to cloud, security and DevOps engineering. Stacked certifications open the higher-value roles faster." />
+            <SectionHeader title="Fresher career outcomes" description="Entry-level roles a graduate can target straight out of the program, from L0/L1 support to cloud, security and DevOps engineering. Stacked certifications open the higher-value roles faster." />
           </FadeIn>
           <StaggerChildren className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             {careers.map((c) => (

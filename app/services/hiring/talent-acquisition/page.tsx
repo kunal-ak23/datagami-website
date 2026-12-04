@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Recruitment & Staffing Services (RaaS) | Datagami",
     description:
-      "Recruitment & Staffing as a service — high-caliber professionals across IT, life sciences, engineering, finance and more, from sourcing to onboarding.",
+      "Recruitment & Staffing as a service: high-caliber professionals across IT, life sciences, engineering, finance and more, from sourcing to onboarding.",
     images: ["/images/hero/hero-talent-acquisition.png"],
   },
 }
@@ -41,7 +41,7 @@ const capabilities = [
   {
     icon: <UserCheck className="size-7 text-brand" />,
     title: "Permanent Hiring",
-    description: "Full-time hires who fit your team for the long term — across technology and business functions.",
+    description: "Full-time hires who fit your team for the long term, across technology and business functions.",
   },
   {
     icon: <CalendarClock className="size-7 text-brand" />,
@@ -132,7 +132,7 @@ const whyPartner = [
   {
     icon: <Heart className="size-7 text-brand" />,
     title: "Cultural-Fit Focus",
-    description: "Candidates assessed for long-term success — fit both technically and culturally.",
+    description: "Candidates assessed for long-term success: fit both technically and culturally.",
   },
   {
     icon: <Award className="size-7 text-brand" />,
@@ -147,7 +147,7 @@ const serviceSchema = {
   "name": "Recruitment & Staffing Services",
   "serviceType": "Recruitment as a Service (RaaS)",
   "description":
-    "Recruitment & staffing as a service — permanent, contract, project-based and executive hiring across technology, life sciences, engineering, finance and more, from sourcing to onboarding.",
+    "Recruitment & staffing as a service: permanent, contract, project-based and executive hiring across technology, life sciences, engineering, finance and more, from sourcing to onboarding.",
   "provider": { "@type": "Organization", "name": "Datagami Technology Services", "url": "https://www.datagami.in" },
   "areaServed": "IN",
 }
@@ -175,13 +175,13 @@ export default function RecruitmentStaffingPage() {
       {/* Hero */}
       <HeroDark
         heading="Recruitment & Staffing"
-        subtitle="Finding the right talent is critical to business success. Datagami delivers specialised recruitment and staffing solutions — Recruitment as a Service — that connect organisations with high-caliber professionals and help you hire faster, smarter and with greater confidence."
+        subtitle="Finding the right talent is critical to business success. Datagami delivers specialised recruitment and staffing solutions (Recruitment as a Service) that connect organisations with high-caliber professionals and help you hire faster, smarter and with greater confidence."
         accentColor="text-brand"
         badgeText="Recruitment as a Service"
         stats={heroStats}
         ctaText="Let's Connect"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-talent-acquisition.png"
+        backgroundImage="/images/site/talent-acquisition-desktop.jpg"
         align="center"
       />
 
@@ -200,7 +200,7 @@ export default function RecruitmentStaffingPage() {
                 Datagami is a digital technology and consulting firm that helps organisations build strong, future-ready teams through specialised recruitment and staffing solutions. We partner with startups, growth-stage companies and established enterprises to identify and attract high-caliber professionals who align with both the technical requirements and the cultural values of the organisation.
               </p>
               <p>
-                Led by a recruitment industry professional with over 15 years of experience, Datagami brings extensive expertise in talent acquisition across Information Technology, Life Sciences, Engineering, Professional Services, Government, Accounting &amp; Finance, Telecommunications and Sales. Our RaaS model is designed to simplify and accelerate hiring — we work closely with clients to understand their objectives, workforce requirements and culture, then source, assess and deliver the right talent efficiently.
+                Led by a recruitment industry professional with over 15 years of experience, Datagami brings extensive expertise in talent acquisition across Information Technology, Life Sciences, Engineering, Professional Services, Government, Accounting &amp; Finance, Telecommunications and Sales. Our RaaS model is designed to simplify and accelerate hiring. We work closely with clients to understand their objectives, workforce requirements and culture, then source, assess and deliver the right talent efficiently.
               </p>
             </div>
           </FadeIn>
@@ -208,7 +208,7 @@ export default function RecruitmentStaffingPage() {
       </section>
 
       {/* Staffing Capabilities */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -257,7 +257,7 @@ export default function RecruitmentStaffingPage() {
       </section>
 
       {/* Domains We Specialise In */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -328,7 +328,7 @@ export default function RecruitmentStaffingPage() {
       </section>
 
       {/* Our Process */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader

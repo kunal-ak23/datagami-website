@@ -13,7 +13,7 @@ export const organizationSchema = {
   address: [
     {
       '@type': 'PostalAddress',
-      streetAddress: '309, Crescent Business Square, Khairani Rd, Saki Naka',
+      streetAddress: '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East',
       addressLocality: 'Mumbai',
       addressRegion: 'Maharashtra',
       postalCode: '400072',
@@ -45,10 +45,11 @@ export const organizationSchema = {
     'Recruitment & Staffing',
     'Enterprise Software Development',
   ],
-  // Add more verified profiles here (Twitter/X, Instagram, YouTube, Facebook)
+  // Add more verified profiles here (Twitter/X, YouTube, Facebook)
   // to strengthen Google's Knowledge Panel.
   sameAs: [
     'https://www.linkedin.com/company/datagami',
+    'https://www.instagram.com/datagami_/',
   ],
 }
 
@@ -63,7 +64,7 @@ export const localBusinessSchemas = [
     email: 'query@datagami.in',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '309, Crescent Business Square, Khairani Rd, Saki Naka',
+      streetAddress: '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East',
       addressLocality: 'Mumbai',
       addressRegion: 'Maharashtra',
       postalCode: '400072',

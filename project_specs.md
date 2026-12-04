@@ -229,3 +229,186 @@ the folder → existing hero image (`hero-team-innovation.png`) + icon cards (no
 Page renders at `/services/software/enterprise-solutions` with all sections; linked from the
 Services dropdown (desktop + mobile), footer, and `/services`; light & dark mode consistent;
 dev compiles clean; HTTP 200.
+
+---
+
+# Done — Replace FinLEARN with AAFM programs (PR 16)
+
+## Goal
+FinLEARN is discontinued. Replace it with the AAFM India partnership and its four degree programs.
+Readers: universities first, then students. All pages are public. Tech stack stays the same.
+Hosting, login and database do not change. No new outside services.
+
+## New pages
+| Page | URL |
+|---|---|
+| AAFM overview + ACFE centre | `/services/education/aafm` |
+| B.Tech in AI with Financial Engineering | `/services/education/aafm/btech-ai-financial-engineering` |
+| BBA Global Banking & Investment Management | `/services/education/aafm/bba-global-banking-investment-management` |
+| Masters in Business & Finance Journalism | `/services/education/aafm/masters-business-finance-journalism` |
+| Masters in Wealth Management & Investment Banking with Fintech | `/services/education/aafm/masters-wealth-management-investment-banking` |
+
+### Overview page sections
+Hero · About AAFM (deck figures, attributed to AAFM) · Four programs · What ACFE is and why to set one up ·
+Certifications and workshops · How a semester runs · Assessment · What a campus needs · Launch steps ·
+Hiring network · FAQ · Contact
+
+### Program page sections
+Hero and key facts · Overview · Semester journey · Course list by delivery partner · Practical work ·
+Internships and capstone (where the source has them) · Certifications (where the source has them) ·
+Careers · Contact
+
+| Program | Length | Credits | Delivered by | Certifications |
+|---|---|---|---|---|
+| B.Tech | 4 years, 8 semesters | 160 (20 internship) | University, AAFM India, Datagami–IBM | 4 required NISM exams, 1 recommended |
+| BBA | 3 years, 6 semesters | 120 (12 internship) | University, AAFM India/Datagami | CWM, CIOB, 6 NISM exams |
+| Journalism | 2 years, 4 semesters | 80 (12 internship) | AAFM India, Amar Ujala, University | 6 NISM exams |
+| Wealth | 2 semesters, 18 courses | 60 (900 hours) | AAFM India with a partner university | None listed in source |
+
+## Remove
+- The FinLEARN page and its three program pages
+- The 14 FinLEARN short courses, its certificates, instructors, student stories and FAQs
+- FinLEARN claims: 95% placement, 500+ graduates, 50+ placement partners, ₹3.5L average package
+- The 95% placement figure on the home page
+- Old recruiter and alumni-employer logo lists, used only on FinLEARN pages
+- FinLEARN image files that nothing else uses (`dr-joseph-ponmany.png` stays: the About page uses it)
+- FinLEARN from menus, footer, home, services, sitemap, admin program list, gallery caption and seed data
+
+## Redirects (permanent)
+| Old | New |
+|---|---|
+| `/services/education/finlearn` and `/programs/finlearn` | AAFM overview |
+| `.../finlearn/business-finance-journalism` | Journalism Masters |
+| `.../finlearn/wealth-management-investment-banking` | Wealth Masters |
+| `.../finlearn/fintech-investment-banking` | Wealth Masters (closest match) |
+
+## Keep
+- About-page timeline and past case study: FinLEARN is part of company history
+- TechLEARN's "AI & Financial Engineering" page: a separate specialisation
+- Live database records: not touched; any FinLEARN testimonials there need a separate decision
+- Clinomic's own 95% placement figure
+
+## Content rules
+- Use only facts in the six source files. Add no salary or placement-rate claims.
+- Do not publish the deck's fees, revenue sharing or setup-cost slide, or draft notes and change logs.
+- Do not name Medicaps University on the Wealth page unless confirmed.
+- Hiring network: company names as plain text, no logos. Say "61 companies in AAFM's placement list",
+  17 pan-India, 10 regional, 34 local. Correct spelling errors in the source.
+
+## Data
+Program content lives in `lib/data/aafm.ts`. One shared page layout draws all four program pages.
+
+## Images
+Nine new images in `public/images/aafm/`, shown with `<img>`: five heroes, three cards and one ACFE
+centre image. Compress before use. The existing AAFM logo moves into this folder.
+
+## Done means
+- Five pages work in light and dark mode, on phone and desktop
+- Old URLs redirect; a search finds FinLEARN only in history, redirects and archived docs
+- Build passes and the pages are checked in a browser
+
+---
+
+# Current Task — Website revamp: "The Academic Partner" (THEME APPROVED)
+
+## Goal
+Give Datagami a personality people remember, without changing what it sells.
+Readers: university leaders first, then businesses and students.
+Tech stack, hosting, login, URLs and database do not change, except for contact messages (below).
+
+## Owner decisions
+- Theme approved. Existing words, facts, links and section order stay unchanged on every page.
+- The moving logo carousel stays.
+- The Voice, Pages content changes, Degree Explorer and contact-message database are NOT in scope.
+
+## What is wrong now
+- Nearly every page has the same dark banner, centred heading and grid of similar cards.
+- Banner photos are so faint on the main pages that they look like black boxes.
+- Copy is generic ("Transforming Higher Education Through Innovation").
+- Content fades in late, so pages can look blank at first.
+- The gallery's first items show the Datagami logo instead of photos.
+- EduDron, Short-Term Courses and Enterprise pages are about 19,000–21,000 pixels long on a phone.
+- The contact page is 14 pixels too wide on a phone.
+- The contact form opens the visitor's email app; it does not send a message itself.
+- 50 images are over 800 KB (80 MB in total).
+
+## The idea
+Datagami should feel like a trusted academic partner: serious, clear and confident. The owner rejected
+origami and craft imagery as not serious enough for education. Personality comes from real academic
+substance: curricula, semesters, labs, partners and named people.
+
+## Look
+- White and soft ivory, charcoal, restrained gold. Keep the current fonts and dark mode.
+- Straight edges, fine rules, generous space, clear photographs. No paper props, jokes or tilted notes.
+- One signature feature: a Degree Explorer that shows what students learn, semester by semester.
+- Motion is small and useful. Content is visible without animation.
+
+## Voice
+Confident, plain and specific. Home: "Degrees designed for the working world."
+No invented facts, numbers, quotes or founder stories.
+
+## Pages
+| Group | Change |
+|---|---|
+| Home | Degree Explorer, clear paths by visitor type, real proof, shorter page |
+| Services | Clear guide by visitor need instead of a card wall |
+| About | Real team, plain story, clear timeline |
+| Program pages (TechLEARN + 4, IBM ICE, Clinomic, Short-Term, AAFM + 4) | Shared prospectus layout; semester path; collapsed course lists |
+| Products (EduDron, Total ERP) | Big product screens, problem → result, jump menu, shorter phone page |
+| Hiring (3 pages) and Enterprise | Real process, fewer cards, clear first step |
+| Case studies (list + 3) | Challenge → approach → result layout |
+| Gallery, Blog and articles | Real photos first, better reading layout |
+| Contact | Working form, fixed phone width, what happens next |
+| Privacy, Terms | Not included: need text from the owner or their lawyer |
+
+## Contact messages
+Save to a new database table and show in admin. Includes spam protection. Needs a database change,
+which will be shown for approval before it runs on the live database.
+
+## Images
+25 scenes, each with a desktop and a phone version (50 files). Plain `<img>` / `<picture>` only, compressed.
+Team, gallery, campus, student-story and client photos must be real, so the owner supplies them.
+
+## Order (one pull request each)
+1. Style, menu, footer, home page
+2. Services and all program pages
+3. Products, hiring and enterprise
+4. About, contact, gallery, blog and case studies
+
+## Done means
+- Each group checked on phone and desktop, light and dark, with the keyboard and reduced motion
+- No sideways scrolling; no hidden content without animation
+- URLs, page titles and search data kept or improved; build passes
+
+---
+
+# Current Task: Bring FinLEARN back, alongside AAFM (awaiting approval)
+
+## Why
+The CEO wants FinLEARN back on the site. AAFM stays as it is.
+
+## What comes back (restored from before commit f7f50c9, same wording)
+- **FinLEARN page** at `/services/education/finlearn`, rebuilt in the approved square-corner theme
+  (`HeroShell`, ivory/charcoal/gold). Same sections and text as before: overview, what we offer,
+  programs offered, why choose FinLEARN, outcomes, instructors, certifications, success stories,
+  where our alumni work (bank logos), FAQs, contact buttons.
+- **Links:** menu, footer, Services page card, home page program card, sitemap.
+- **Restored files:** certificate images, instructor photos, bank logos, FinLEARN data in `lib/data/programs.ts`.
+- **Removed:** the redirects that currently send FinLEARN links to AAFM.
+- Long dashes in the old text are replaced, as on the rest of the site.
+
+## The overlap with AAFM (my default, can change)
+The old FinLEARN page had 3 degree programs that are now AAFM programs (FinTech & Investment Banking,
+Wealth Management & Investment Banking, Business & Finance Journalism). To avoid showing the same
+programs twice, the FinLEARN page lists them and links to the AAFM pages. The 3 old FinLEARN program
+pages are **not** brought back; their old links keep pointing to AAFM.
+
+## Images (new, made by the user from `output/imagegen/finlearn/prompts.md`)
+`public/images/site/finlearn-desktop.jpg`, `finlearn-mobile.jpg`, `public/images/cards/finlearn-card.jpg`. Until they arrive, the page uses the existing AAFM wealth photo.
+
+## Not in scope
+Changing FinLEARN's wording or numbers, changing AAFM pages, publishing to the live site.
+
+## Done means
+FinLEARN page and links work on the square-corner preview, the build passes, nothing about AAFM changed,
+and the user approves before anything goes live.

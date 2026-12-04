@@ -17,6 +17,7 @@ import { ProgramCard } from "@/components/cards/program-card"
 import { ProductCard } from "@/components/cards/product-card"
 import { ServiceCard } from "@/components/cards/service-card"
 import { programs } from "@/lib/data/programs"
+import { aafm } from "@/lib/data/aafm"
 import { products } from "@/lib/data/products"
 import { services } from "@/lib/data/services"
 
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Services - Education Programs, Enterprise Products & Consulting',
-    description: "Explore Datagami's comprehensive solutions: FinLEARN BFSI programs, TechLEARN tech training, IBM ICE certifications, EduDron LMS, Total ERP, and professional services.",
+    description: "Explore Datagami's comprehensive solutions: FinLEARN BFSI programs, AAFM finance programs, TechLEARN tech training, IBM ICE certifications, EduDron LMS, Total ERP, and professional services.",
     images: ['/images/hero/hero-students-collaborating.png'],
   },
 }
@@ -43,7 +44,7 @@ export default function ServicesPage() {
       <HeroFull
         heading="Our Solutions"
         subtitle="Explore our comprehensive range of education programs, enterprise products, and professional services"
-        backgroundImage="/images/hero/hero-services.png"
+        backgroundImage="/images/site/services-desktop.jpg"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -68,16 +69,25 @@ export default function ServicesPage() {
             <StaggerItem>
               <ProgramCard
                 title={programs.finlearn.name}
-                description={programs.finlearn.tagline + " — " + programs.finlearn.description}
+                description={programs.finlearn.tagline + ": " + programs.finlearn.description}
                 href={programs.finlearn.href}
                 icon={<GraduationCap className="size-6" />}
-                backgroundImage="/images/cards/finlearn-card.png"
+                backgroundImage="/images/cards/finlearn-card.jpg"
+              />
+            </StaggerItem>
+            <StaggerItem>
+              <ProgramCard
+                title={aafm.name}
+                description={aafm.tagline + ": " + aafm.description}
+                href={aafm.href}
+                icon={<GraduationCap className="size-6" />}
+                backgroundImage={aafm.cardImage}
               />
             </StaggerItem>
             <StaggerItem>
               <ProgramCard
                 title={programs.techlearn.name}
-                description={programs.techlearn.tagline + " — Integrated specialisations in Cloud & Cyber Security, AI & Financial Engineering, and AI & Data Science, plus short-term courses."}
+                description={programs.techlearn.tagline + ": Integrated specialisations in Cloud & Cyber Security, AI & Financial Engineering, and AI & Data Science, plus short-term courses."}
                 href={programs.techlearn.href}
                 icon={<Monitor className="size-6" />}
                 backgroundImage="/images/cards/techlearn-card.png"
@@ -86,7 +96,7 @@ export default function ServicesPage() {
             <StaggerItem>
               <ProgramCard
                 title={programs.ibmIce.fullName}
-                description={programs.ibmIce.tagline + " — Industry-recognized IBM badge certifications across technology, industry skills, and deep technical domains."}
+                description={programs.ibmIce.tagline + ": Industry-recognized IBM badge certifications across technology, industry skills, and deep technical domains."}
                 href={programs.ibmIce.href}
                 icon={<Award className="size-6" />}
                 backgroundImage="/images/cards/ibm-ice-card.png"
@@ -95,7 +105,7 @@ export default function ServicesPage() {
             <StaggerItem>
               <ProgramCard
                 title={programs.clinomic.name}
-                description={programs.clinomic.tagline + " — " + programs.clinomic.duration + " program covering clinical research methodology, GCP, data management, and regulatory affairs."}
+                description={programs.clinomic.tagline + ": " + programs.clinomic.duration + " program covering clinical research methodology, GCP, data management, and regulatory affairs."}
                 href={programs.clinomic.href}
                 duration={programs.clinomic.duration}
                 icon={<FlaskConical className="size-6" />}
@@ -105,7 +115,7 @@ export default function ServicesPage() {
             <StaggerItem>
               <ProgramCard
                 title="Skill-Based Short-Term Courses"
-                description="UGC & NEP 2020-aligned, credit-linked skill-based courses for UG & PG students — 10+ domains, 45-hour structured learning, and verifiable credentials."
+                description="UGC & NEP 2020-aligned, credit-linked skill-based courses for UG & PG students: 10+ domains, 45-hour structured learning, and verifiable credentials."
                 href="/services/education/short-term-courses"
                 icon={<Award className="size-6" />}
               />
@@ -187,7 +197,7 @@ export default function ServicesPage() {
             <StaggerItem>
               <ServiceCard
                 title="Enterprise Software & Digital Solutions"
-                description="Custom enterprise software, NOC/SOC infrastructure, multi-tenant SaaS, and architecture-level AI — engineered around your workflows, not templates."
+                description="Custom enterprise software, NOC/SOC infrastructure, multi-tenant SaaS, and architecture-level AI, engineered around your workflows, not templates."
                 href="/services/software/enterprise-solutions"
                 icon={<Server className="size-6" />}
               />

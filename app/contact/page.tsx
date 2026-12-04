@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import Image from "next/image"
 import {
   Mail,
   Phone,
@@ -46,7 +45,7 @@ const processSteps = [
   {
     icon: Rocket,
     title: "Partnership Launch",
-    description: "We kick off execution together — from onboarding to delivery — ensuring a seamless experience.",
+    description: "We kick off execution together, from onboarding to delivery, ensuring a seamless experience.",
   },
 ]
 
@@ -69,24 +68,11 @@ export default function ContactPage() {
   return (
     <>
       {/* Hero */}
-      <div className="relative overflow-hidden">
-        <Image
-          src="/images/hero/hero-contact.png"
-          alt=""
-          aria-hidden="true"
-          fill
-          priority
-          quality={65}
-          sizes="100vw"
-          className="absolute inset-0 w-full h-full object-cover opacity-10"
-        />
-        <div className="relative z-10">
-          <HeroMinimal
-            heading="Get in Touch"
-            subtitle="We'd love to hear from you. Reach out for partnerships, inquiries, or support."
-          />
-        </div>
-      </div>
+      <HeroMinimal
+        image="/images/site/contact-desktop.jpg"
+        heading="Get in Touch"
+        subtitle="We'd love to hear from you. Reach out for partnerships, inquiries, or support."
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumbs */}
@@ -175,7 +161,7 @@ export default function ContactPage() {
                   </div>
                   <button
                     type="submit"
-                    className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-semibold bg-brand text-dark hover:bg-brand/90 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 px-8 py-3 font-semibold bg-brand text-dark hover:bg-brand/90 transition-colors cursor-pointer"
                   >
                     Send Message
                     <ArrowRight className="size-5" />
@@ -254,7 +240,14 @@ export default function ContactPage() {
                         <MapPin className="size-5 text-brand shrink-0" />
                         <h4 className="font-semibold text-dark">{office.city}</h4>
                       </div>
-                      <p className="text-sm text-body leading-relaxed pl-8">{office.address}</p>
+                      <a
+                        href="https://maps.app.goo.gl/jQhLgkHmpEAGwkpU6"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block text-sm text-body leading-relaxed pl-8 hover:text-brand hover:underline"
+                      >
+                        {office.address}
+                      </a>
                     </div>
                   ))}
                 </div>

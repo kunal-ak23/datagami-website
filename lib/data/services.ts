@@ -19,7 +19,7 @@ export const talentAcquisition: Service = {
   name: 'Recruitment & Staffing',
   href: '/services/hiring/talent-acquisition',
   description:
-    'Recruitment & Staffing delivered as a service (RaaS). We connect organisations with high-caliber professionals across technology, life sciences, engineering, finance and more — handling everything from sourcing and screening to onboarding, so you hire faster, smarter and with greater confidence.',
+    'Recruitment & Staffing delivered as a service (RaaS). We connect organisations with high-caliber professionals across technology, life sciences, engineering, finance and more, handling everything from sourcing and screening to onboarding, so you hire faster, smarter and with greater confidence.',
   processSteps: [
     { step: 1, title: 'Requirement Analysis', description: 'We work closely with your team to understand business objectives, role requirements, workforce needs and organisational culture.' },
     { step: 2, title: 'Talent Sourcing', description: 'Targeted sourcing from our network of qualified professionals across niche and high-demand technology and business roles.' },

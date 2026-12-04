@@ -60,7 +60,7 @@ export function IndustriesGrid() {
         return (
           <div
             key={industry.name}
-            className="glass-card dark:liquid-glass rounded-xl p-4 sm:p-5 hover:-translate-y-1 hover:shadow-brand-md transition-all duration-300"
+            className="glass-card dark:liquid-glass rounded-xl p-4 sm:p-5 hover:shadow-brand-md transition-all duration-300"
           >
             <div className="flex items-center justify-center bg-brand/10 text-brand rounded-lg w-10 h-10 mb-3">
               <Icon className="size-5" />

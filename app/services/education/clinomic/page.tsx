@@ -132,7 +132,7 @@ export default function ClinomicPage() {
         accentColor="text-brand"
         badgeText="6-Month Program"
         stats={stats}
-        backgroundImage="/images/hero/hero-clinomic.png"
+        backgroundImage="/images/site/clinomic-desktop.jpg"
       />
 
       {/* About */}
@@ -153,7 +153,7 @@ export default function ClinomicPage() {
       </section>
 
       {/* Core Areas */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -218,7 +218,7 @@ export default function ClinomicPage() {
       </FadeIn>
 
       {/* Contact Info */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader

@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "EduDron LMS - Multi-Tenant Learning, Assessment & Placement Platform",
     description:
-      "One white-label platform for the entire learner journey — AI authoring, proctored exams, reports & analytics, verified credentials, simulations, career mapping, and an integrated jobs portal.",
+      "One white-label platform for the entire learner journey: AI authoring, proctored exams, reports & analytics, verified credentials, simulations, career mapping, and an integrated jobs portal.",
     images: ["/images/edudron-lms/dashboard.png"],
   },
 }
@@ -48,7 +48,7 @@ const differentiators = [
     icon: <Gamepad2 className="size-6 text-brand" />,
     title: "Integrated Business Simulations",
     lead: "Experiential learning that content-centric LMS platforms simply cannot deliver.",
-    body: "Students play through multi-year business scenarios — making strategic decisions, facing consequences, interacting with AI-generated advisors, and competing on a live leaderboard.",
+    body: "Students play through multi-year business scenarios, making strategic decisions, facing consequences, interacting with AI-generated advisors, and competing on a live leaderboard.",
     points: [
       ["Multi-year scenarios", "Strategic, financial, and operational decisions unfold over time."],
       ["AI advisors", "Configurable advisor personalities and difficulty per cohort."],
@@ -63,7 +63,7 @@ const differentiators = [
     id: "ai-authoring",
     icon: <Wand2 className="size-6 text-brand" />,
     title: "AI-Assisted Authoring",
-    lead: "From prompt to publishable course in hours — with humans in the loop.",
+    lead: "From prompt to publishable course in hours, with humans in the loop.",
     body: "Course outlines, lecture drafts, exam questions, and concept images can all be generated from a prompt and then refined by your faculty, reducing course-build time from weeks to hours.",
     points: [
       ["Outline-to-lecture", "Prompt to a full tree of modules and lectures in minutes."],
@@ -79,7 +79,7 @@ const differentiators = [
     icon: <Compass className="size-6 text-brand" />,
     title: "Psychometric Career Mapping",
     lead: "Turn your LMS from a content platform into a career-outcomes engine.",
-    body: "An adaptive RIASEC assessment profiles each student against six recognised career dimensions and recommends streams, courses, and — eventually — employers.",
+    body: "An adaptive RIASEC assessment profiles each student against six recognised career dimensions and recommends streams, courses, and, eventually, employers.",
     points: [
       ["RIASEC profile", "Adaptive assessment with no right-or-wrong framing."],
       ["Course recommendations", "The profile feeds learning pathways and catalogue suggestions."],
@@ -94,11 +94,11 @@ const differentiators = [
     icon: <Briefcase className="size-6 text-brand" />,
     title: "Integrated Jobs Portal",
     lead: "Placement becomes a product, not a project.",
-    body: "A dedicated portal connects verified employers to your students. The single sign-on that powers learning also powers placement — no third-party ATS required.",
+    body: "A dedicated portal connects verified employers to your students. The single sign-on that powers learning also powers placement. No third-party ATS required.",
     points: [
       ["Targeted postings", "Employers scope to one institution, a subset, or all partners."],
       ["Applicant pipeline", "Applied → Shortlisted → Offered with bulk operations and notes."],
-      ["Verified profiles", "Transcripts, certificates and assessment scores — all validated."],
+      ["Verified profiles", "Transcripts, certificates and assessment scores, all validated."],
     ],
     images: [
       { src: "/images/edudron-lms/integrated-job-portal.png", alt: "EduDron integrated jobs portal listing roles for students" },
@@ -109,11 +109,11 @@ const differentiators = [
     id: "credentials",
     icon: <BadgeCheck className="size-6 text-brand" />,
     title: "Verified Digital Credentials",
-    lead: "Branded certificates students earn — that employers confirm in seconds.",
-    body: "Design institution-branded certificates with seal and signatures, issue them in one click on programme completion, and let anyone verify authenticity via QR or public URL — no login required.",
+    lead: "Branded certificates students earn that employers confirm in seconds.",
+    body: "Design institution-branded certificates with seal and signatures, issue them in one click on programme completion, and let anyone verify authenticity via QR or public URL. No login required.",
     points: [
       ["Branded designer", "Drag-and-drop layout with institutional seal and signatures."],
-      ["QR + public URL", "Scan to verify from any device — cryptographic signature checked."],
+      ["QR + public URL", "Scan to verify from any device. Cryptographic signature checked."],
       ["Revocation visible", "Revoked credentials surface on the same public verification page."],
     ],
     images: [
@@ -126,11 +126,11 @@ const differentiators = [
     icon: <Layers className="size-6 text-brand" />,
     title: "White-Label Multi-Tenancy",
     lead: "Every tenant gets its own brand. One platform, infinite identities.",
-    body: "Every university, college, or corporate academy gets a fully branded experience over a single platform — and one Flutter app reveals the correct institution's brand after login.",
+    body: "Every university, college, or corporate academy gets a fully branded experience over a single platform, and one Flutter app reveals the correct institution's brand after login.",
     points: [
       ["Brand fabric", "Colours, logo, fonts and custom domain per tenant."],
       ["Strict data boundary", "One tenant's data can never appear in another's dashboards."],
-      ["Single mobile app", "One app, branded post-login — no per-institution app to ship."],
+      ["Single mobile app", "One app, branded post-login. No per-institution app to ship."],
     ],
     images: [
       { src: "/images/edudron-lms/white-label-tenant-1.png", alt: "EduDron tenant branded as Medicaps University" },
@@ -170,13 +170,13 @@ const branchingPoints = [
 ]
 
 const proctoringPoints = [
-  ["Four proctoring modes", "Scales from soft to strict per exam — identity check, tab-switch detection, and webcam invigilation."],
+  ["Four proctoring modes", "Scales from soft to strict per exam: identity check, tab-switch detection, and webcam invigilation."],
   ["Live proctor console", "Webcam tiles, a flag stream, and a per-student incident timeline for invigilators."],
   ["Diverse question types", "MCQ, true/false, matching, short answer, and rubric-graded essays."],
 ]
 
 const evaluationPoints = [
-  { icon: <UserCheck className="size-6 text-brand" />, title: "Instructor-led", description: "Grade with rubrics and inline comments, then publish to students — the instructor always retains final authority." },
+  { icon: <UserCheck className="size-6 text-brand" />, title: "Instructor-led", description: "Grade with rubrics and inline comments, then publish to students. The instructor always retains final authority." },
   { icon: <Bot className="size-6 text-brand" />, title: "AI-reviewed", description: "Rubric-aligned AI essay feedback drafts suggestions in seconds; the instructor reviews and confirms." },
   { icon: <CheckCircle className="size-6 text-brand" />, title: "Instant results", description: "Per-question review with model answers and rubric-level essay feedback for learners." },
 ]
@@ -192,16 +192,16 @@ const analytics = [
 
 const roles = [
   { icon: <Server className="size-6 text-brand" />, name: "System Administrator", who: "EduDron platform operator", description: "Onboards and supports institutions, controls premium-module flags, and governs the platform across tenants." },
-  { icon: <Building2 className="size-6 text-brand" />, name: "Tenant Administrator", who: "Registrar · Dean · L&D Head", description: "Runs the institution's entire academic operation — people, content, exams, certificates and analytics — from one console." },
+  { icon: <Building2 className="size-6 text-brand" />, name: "Tenant Administrator", who: "Registrar · Dean · L&D Head", description: "Runs the institution's entire academic operation (people, content, exams, certificates and analytics) from one console." },
   { icon: <PenSquare className="size-6 text-brand" />, name: "Content Manager", who: "Curriculum lead · SME", description: "Authors and publishes courses and assessments, accelerated by AI co-pilots with full human review." },
-  { icon: <GraduationCap className="size-6 text-brand" />, name: "Instructor / Faculty", who: "Professor · Trainer", description: "Teaches and grades within assigned classes only — engagement monitoring, grading and proctoring, nothing extraneous." },
-  { icon: <LifeBuoy className="size-6 text-brand" />, name: "Support Staff", who: "Academic operations team", description: "Helps learners with read-only visibility and an issue-triage queue — without the ability to edit grades or content." },
-  { icon: <User className="size-6 text-brand" />, name: "Student / Learner", who: "University · Corporate learner", description: "Learns, is assessed, earns verifiable credentials, and finds work — on web and a branded offline-capable mobile app." },
+  { icon: <GraduationCap className="size-6 text-brand" />, name: "Instructor / Faculty", who: "Professor · Trainer", description: "Teaches and grades within assigned classes only: engagement monitoring, grading and proctoring, nothing extraneous." },
+  { icon: <LifeBuoy className="size-6 text-brand" />, name: "Support Staff", who: "Academic operations team", description: "Helps learners with read-only visibility and an issue-triage queue, without the ability to edit grades or content." },
+  { icon: <User className="size-6 text-brand" />, name: "Student / Learner", who: "University · Corporate learner", description: "Learns, is assessed, earns verifiable credentials, and finds work, on web and a branded offline-capable mobile app." },
   { icon: <Briefcase className="size-6 text-brand" />, name: "Employer", who: "Recruiter · Hiring manager", description: "Posts targeted opportunities and shortlists candidates from verified student profiles via the jobs portal." },
 ]
 
 const mobilePoints = [
-  { icon: <Smartphone className="size-6 text-brand" />, title: "Native mobile app", description: "One Flutter app, white-labelled per institution after login — no per-institution app to ship." },
+  { icon: <Smartphone className="size-6 text-brand" />, title: "Native mobile app", description: "One Flutter app, white-labelled per institution after login. No per-institution app to ship." },
   { icon: <WifiOff className="size-6 text-brand" />, title: "Offline study", description: "Download lectures, transcripts and materials; progress syncs automatically on reconnect." },
   { icon: <Briefcase className="size-6 text-brand" />, title: "Jobs in your pocket", description: "One-click apply to the jobs portal using the verified student profile." },
 ]
@@ -215,11 +215,11 @@ const scaleStats = [
 
 const security = [
   { icon: <ShieldCheck className="size-7 text-brand" />, title: "Strict tenant boundary", description: "Every record is tagged with an institution id; the platform refuses to return data without it." },
-  { icon: <KeyRound className="size-7 text-brand" />, title: "Role-based access", description: "Six scoped roles — administrators cannot see data outside their own institution." },
+  { icon: <KeyRound className="size-7 text-brand" />, title: "Role-based access", description: "Six scoped roles. Administrators cannot see data outside their own institution." },
   { icon: <Lock className="size-7 text-brand" />, title: "Modern authentication", description: "Short-lived tokens, silent refresh, and MFA for administrators." },
   { icon: <ScrollText className="size-7 text-brand" />, title: "Full audit trail", description: "Every sensitive action logged with actor, time and originating request." },
   { icon: <Database className="size-7 text-brand" />, title: "Encrypted & backed up", description: "HTTPS everywhere, secrets in Key Vault, media encrypted at rest, point-in-time recovery." },
-  { icon: <Server className="size-7 text-brand" />, title: "Resilient by design", description: "Independent services and stateless servers — one failure doesn't take down exams." },
+  { icon: <Server className="size-7 text-brand" />, title: "Resilient by design", description: "Independent services and stateless servers. One failure doesn't take down exams." },
 ]
 
 const premiumModules = [
@@ -236,7 +236,7 @@ const premiumModules = [
 const edudronFaqs = [
   {
     question: "What is EduDron LMS?",
-    answer: "EduDron is a multi-tenant, white-label learning platform that covers the entire learner journey from one product — AI-assisted course authoring, proctored exams with instructor or AI evaluation, reports & analytics, verified digital credentials, business simulations, psychometric career mapping, and an integrated jobs portal. It replaces three to five legacy tools with a single branded experience.",
+    answer: "EduDron is a multi-tenant, white-label learning platform that covers the entire learner journey from one product: AI-assisted course authoring, proctored exams with instructor or AI evaluation, reports & analytics, verified digital credentials, business simulations, psychometric career mapping, and an integrated jobs portal. It replaces three to five legacy tools with a single branded experience.",
   },
   {
     question: "Has EduDron replaced Sineapp LMS?",
@@ -244,7 +244,7 @@ const edudronFaqs = [
   },
   {
     question: "What kind of exams and evaluation does it support?",
-    answer: "EduDron runs proctored exams with four proctoring modes (soft to strict), including identity verification, tab-switch detection, and live webcam invigilation. Evaluation can be instructor-led with rubrics and inline comments, or AI-reviewed with rubric-aligned essay feedback — and the instructor always retains final authority.",
+    answer: "EduDron runs proctored exams with four proctoring modes (soft to strict), including identity verification, tab-switch detection, and live webcam invigilation. Evaluation can be instructor-led with rubrics and inline comments, or AI-reviewed with rubric-aligned essay feedback, and the instructor always retains final authority.",
   },
   {
     question: "What reports and analytics are available?",
@@ -326,13 +326,13 @@ export default function EduDronLmsPage() {
       {/* Hero */}
       <HeroDark
         heading="EduDron"
-        subtitle="EduDron is an AI-powered LMS that runs your entire learner journey from one intelligent platform — AI-built courses, proctored exams, verified certificates, business simulations, career mapping, and a built-in jobs portal."
+        subtitle="EduDron is an AI-powered LMS that runs your entire learner journey from one intelligent platform: AI-built courses, proctored exams, verified certificates, business simulations, career mapping, and a built-in jobs portal."
         accentColor="text-brand"
         badgeText="AI-Powered LMS"
         stats={heroStats}
         ctaText="Request a Demo"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-edudron-lms.png"
+        backgroundImage="/images/site/edudron-lms-desktop.jpg"
         align="center"
         logoSrc="/images/edudron-lms/logo.png"
         logoAlt="EduDron logo"
@@ -344,7 +344,7 @@ export default function EduDronLmsPage() {
           <FadeIn>
             <SectionHeader
               title="One platform, the entire learner journey"
-              description="EduDron collapses the LMS stack. The same product that hosts your lectures also runs your proctored exams, issues tamper-proof certificates, delivers business simulations, profiles students for careers, and connects them to employers — all from a single branded experience."
+              description="EduDron collapses the LMS stack. The same product that hosts your lectures also runs your proctored exams, issues tamper-proof certificates, delivers business simulations, profiles students for careers, and connects them to employers, all from a single branded experience."
             />
           </FadeIn>
           <FadeIn delay={0.15}>
@@ -359,7 +359,7 @@ export default function EduDronLmsPage() {
       </section>
 
       {/* Capabilities at a glance (clickable index) */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
@@ -372,7 +372,7 @@ export default function EduDronLmsPage() {
               <StaggerItem key={c.href}>
                 <a
                   href={c.href}
-                  className="group flex items-center gap-3 glass-card dark:liquid-glass rounded-xl p-4 hover:-translate-y-1 hover:shadow-brand-md transition-all duration-300 cursor-pointer h-full"
+                  className="group flex items-center gap-3 glass-card dark:liquid-glass rounded-xl p-4 hover:shadow-brand-md transition-all duration-300 cursor-pointer h-full"
                 >
                   <div className="w-10 h-10 rounded-lg bg-brand/10 flex items-center justify-center shrink-0">
                     {c.icon}
@@ -393,7 +393,7 @@ export default function EduDronLmsPage() {
           <FadeIn>
             <SectionHeader
               title="What makes EduDron different"
-              description="Six capabilities that set us apart from a traditional LMS — all live in production today."
+              description="Six capabilities that set us apart from a traditional LMS, all live in production today."
             />
           </FadeIn>
           <div className="space-y-20">
@@ -416,7 +416,7 @@ export default function EduDronLmsPage() {
                           <CheckCircle className="size-5 text-brand shrink-0 mt-0.5" />
                           <div>
                             <span className="font-semibold text-dark">{t}</span>
-                            <span className="text-muted-brand"> — {desc}</span>
+                            <span className="text-muted-brand">: {desc}</span>
                           </div>
                         </div>
                       ))}
@@ -452,7 +452,7 @@ export default function EduDronLmsPage() {
           <FadeIn>
             <SectionHeader
               title="Built for how institutions are organised"
-              description="Model your real academic structure — branching from institutes down to individual batches."
+              description="Model your real academic structure, branching from institutes down to individual batches."
             />
           </FadeIn>
           <FadeIn>
@@ -491,7 +491,7 @@ export default function EduDronLmsPage() {
           <FadeIn>
             <SectionHeader
               title="Proctored exams, evaluated your way"
-              description="Assessment that scales from low-stakes checks to high-stakes finals — graded by an instructor or reviewed by AI."
+              description="Assessment that scales from low-stakes checks to high-stakes finals, graded by an instructor or reviewed by AI."
             />
           </FadeIn>
           <div className="grid lg:grid-cols-2 gap-10 items-center mb-12">
@@ -508,7 +508,7 @@ export default function EduDronLmsPage() {
                     <Camera className="size-5 text-brand shrink-0 mt-0.5" />
                     <div>
                       <span className="font-semibold text-dark">{t}</span>
-                      <span className="text-muted-brand"> — {desc}</span>
+                      <span className="text-muted-brand">: {desc}</span>
                     </div>
                   </div>
                 ))}
@@ -543,7 +543,7 @@ export default function EduDronLmsPage() {
           <FadeIn>
             <SectionHeader
               title="Reports & analytics that drive decisions"
-              description="Every cohort, course and exam is measured — with dashboards, exports, and a tamper-evident audit trail."
+              description="Every cohort, course and exam is measured, with dashboards, exports, and a tamper-evident audit trail."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -568,7 +568,7 @@ export default function EduDronLmsPage() {
           <FadeIn>
             <SectionHeader
               title="Who uses EduDron"
-              description="Seven login types, each with a tailored experience — no one is ever shown a screen they don't need."
+              description="Seven login types, each with a tailored experience. No one is ever shown a screen they don't need."
             />
           </FadeIn>
           <StaggerChildren className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -606,7 +606,7 @@ export default function EduDronLmsPage() {
               <div className="lg:pl-4">
                 <SectionHeader
                   title="Mobile, offline, and a path to a job"
-                  description="One native app, white-labelled per institution — learning that travels with the student."
+                  description="One native app, white-labelled per institution: learning that travels with the student."
                   align="left"
                 />
                 <div className="space-y-5">
@@ -625,7 +625,7 @@ export default function EduDronLmsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader
-              title="Built to run at institution scale — securely"
+              title="Built to run at institution scale, securely"
               description="Cloud-native, elastically scaled, and isolated tenant-by-tenant with a modern security fabric."
             />
           </FadeIn>
@@ -658,7 +658,7 @@ export default function EduDronLmsPage() {
           <FadeIn>
             <SectionHeader
               title="Premium modules"
-              description="Core learning and assessment are always available; these opt-in modules are enabled per institution — bundled or sold separately."
+              description="Core learning and assessment are always available; these opt-in modules are enabled per institution, bundled or sold separately."
             />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">

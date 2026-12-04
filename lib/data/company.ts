@@ -19,8 +19,8 @@ export interface CoreValue {
 
 export interface LeadershipMember {
   name: string
-  title: string
-  bio: string
+  title?: string
+  bio?: string
   image?: string
 }
 
@@ -55,16 +55,16 @@ export const company: CompanyData = {
     {
       city: 'Mumbai',
       address:
-        '309, Crescent Business Square, Khairani Rd, Saki Naka, Mumbai, Maharashtra 400072',
+        '205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra 400072',
     },
   ],
   stats: {
-    partnerUniversities: '50+',
+    partnerUniversities: '30+',
     studentsImpacted: '10K+',
     programsDelivered: '200+',
   },
   about:
-    'Datagami is a trusted education and enterprise solutions partner. We empower universities, institutions, businesses, and corporates to bridge the gap between academia and industry. We provide comprehensive education technology and consulting services including LMS and ERP implementation, industry-aligned training programs, recruitment and placement assistance, and strategic consulting for measurable success.\n\nWith expertise across multiple sectors — BFSI, information technology, healthcare, agriculture, management, cybersecurity, cloud computing, manufacturing, and data analytics — we help organizations deliver future-ready, skill-based education that meets global standards and drives workforce transformation.',
+    'Datagami is a trusted education and enterprise solutions partner. We empower universities, institutions, businesses, and corporates to bridge the gap between academia and industry. We provide comprehensive education technology and consulting services including LMS and ERP implementation, industry-aligned training programs, recruitment and placement assistance, and strategic consulting for measurable success.\n\nWith expertise across multiple sectors (BFSI, information technology, healthcare, agriculture, management, cybersecurity, cloud computing, manufacturing, and data analytics), we help organizations deliver future-ready, skill-based education that meets global standards and drives workforce transformation.',
   mission:
     'To transform education by creating meaningful connections between learning and real-world application, leveraging cutting-edge technology solutions that bridge the skills gap effectively, and ensuring every student graduates with the skills and confidence to thrive in tomorrow\'s economy.',
   vision:
@@ -92,7 +92,7 @@ export const company: CompanyData = {
     },
     {
       title: 'Inclusivity',
-      description: 'We champion equal access to quality education, ensuring that every learner — regardless of background — has opportunities to succeed and grow.',
+      description: 'We champion equal access to quality education, ensuring that every learner, regardless of background, has opportunities to succeed and grow.',
     },
   ],
   story:
@@ -102,25 +102,25 @@ export const company: CompanyData = {
       name: 'Dhaval Shah',
       title: 'Founder & Chief Executive Officer',
       bio: 'Forward-focused leader with 25+ years of experience driving business development strategy across domains and aligning teams to deliver on strategic goals, as alliance and practice head.',
-      image: '/images/team/dhaval-shah.png',
+      image: '/images/team/dhaval-shah-portrait.jpg',
     },
     {
       name: 'Dr Sanjay Daga',
       title: 'Partner & Director Business Development',
       bio: 'Strategic partnerships expert with a proven track record in building robust industry relationships and expanding our reach within the education sector.',
-      image: '/images/team/sanjay-daga.jpeg',
+      image: '/images/team/sanjay-daga-portrait.jpg',
     },
     {
-      name: 'Dr Anoop Swaroep',
+      name: 'Dr Anoop Swarup',
       title: 'Partner & Advisor',
       bio: 'Senior advisor with extensive experience in education consulting and strategic guidance, providing invaluable insights for our institutional clients.',
-      image: '/images/team/anoop-swaroep.jpeg',
+      image: '/images/team/anoop-swaroep-portrait.jpg',
     },
     {
-      name: 'Prof. Dr. Joseph David Ponmany',
-      title: 'Dean \u2013 Financial Programs & Business Head',
-      bio: 'Academic leader with deep expertise in financial education and program development, ensuring our offerings meet the highest standards for universities.',
-      image: '/images/instructors/dr-joseph-ponmany.png',
+      name: 'Aashruti Shah',
+      title: 'Program Director',
+      bio: 'Heads the delivery team at Datagami and oversees how our programs are planned and delivered with partner institutions.',
+      image: '/images/team/aashruti-shah-portrait.jpg',
     },
   ],
   whyChooseUs: [

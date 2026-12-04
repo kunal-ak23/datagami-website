@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
 const stats = [
   { value: "100+", label: "Projects Delivered" },
-  { value: "50+", label: "Institutional Clients" },
+  { value: "30+", label: "Institutional Clients" },
   { value: "95%", label: "Client Satisfaction" },
 ]
 
@@ -71,7 +71,7 @@ export default function ConsultingPage() {
       <HeroFull
         heading={strategicConsulting.name}
         subtitle={strategicConsulting.description}
-        backgroundImage="/images/hero/hero-consulting.png"
+        backgroundImage="/images/site/consulting-desktop.jpg"
       />
 
       {/* What We Do */}
@@ -104,7 +104,7 @@ export default function ConsultingPage() {
       </section>
 
       {/* Our Process */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <SectionHeader

@@ -13,13 +13,13 @@ import { allPartners } from "@/lib/data/partners"
 
 export const metadata: Metadata = {
   title: 'About Our Education Technology Company',
-  description: 'Datagami Technology Services — pioneering B2B education technology company based in Mumbai. 50+ partner universities, 10K+ students impacted.',
+  description: 'Datagami Technology Services: pioneering B2B education technology company based in Mumbai. 30+ partner universities, 10K+ students impacted.',
   alternates: {
     canonical: 'https://www.datagami.in/about',
   },
   openGraph: {
     title: 'About Datagami - EdTech Company Transforming Higher Education Since 2019',
-    description: 'Datagami Technology Services — pioneering B2B education technology company based in Mumbai. 50+ partner universities, 10K+ students impacted.',
+    description: 'Datagami Technology Services: pioneering B2B education technology company based in Mumbai. 30+ partner universities, 10K+ students impacted.',
     images: ['/images/hero/hero-about.png'],
   },
 }
@@ -59,7 +59,7 @@ const aboutFaqs = [
   },
   {
     question: "Where are Datagami's offices located?",
-    answer: "Datagami's office is in Mumbai (309, Crescent Business Square, Saki Naka), serving universities and businesses across India.",
+    answer: "Datagami's office is in Mumbai (205, 2nd Floor, near Saki Naka, Bandi Bazaar Signal, Andheri East, Mumbai, Maharashtra 400072), serving universities and businesses across India.",
   },
   {
     question: "What is Datagami's mission?",
@@ -74,7 +74,7 @@ export default function AboutPage() {
       <HeroFull
         heading="Transforming Higher Education Through Innovation"
         subtitle="Datagami Technology Services Private Limited is a pioneering B2B education technology and consulting company dedicated to helping universities, institutions, and businesses navigate complex policy implementations, strengthen industry partnerships, and enhance student career readiness."
-        backgroundImage="/images/hero/hero-about.png"
+        backgroundImage="/images/site/about-desktop.jpg"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -193,21 +193,23 @@ export default function AboutPage() {
           <StaggerChildren className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {team.map((member) => (
               <StaggerItem key={member.name}>
-                <div className="glass-card dark:liquid-glass rounded-2xl p-6 text-center h-full flex flex-col items-center hover:-translate-y-1 hover:shadow-brand-md transition-all">
+                <div className="glass-card dark:liquid-glass rounded-2xl p-6 text-center h-full flex flex-col items-center hover:shadow-brand-md transition-all">
                   <img
                     src={member.image}
                     alt={member.name}
-                    width={96}
-                    height={96}
+                    width={640}
+                    height={640}
                     loading="lazy"
-                    className="mb-4 size-24 rounded-full object-cover ring-2 ring-brand/20 ring-offset-2 ring-offset-transparent"
+                    className="mb-5 w-full max-w-64 aspect-square object-cover"
                   />
                   <h3 className="text-base font-bold text-dark">{member.name}</h3>
-                  <p className="text-sm font-medium text-brand mt-1 mb-3 min-h-[2.5rem] flex items-center justify-center">
-                    {member.title}
-                  </p>
+                  {member.title && (
+                    <p className="text-sm font-medium text-brand mt-1 mb-3 min-h-[2.5rem] flex items-center justify-center">
+                      {member.title}
+                    </p>
+                  )}
                   {'subtitle' in member && member.subtitle && (
-                    <p className="text-xs text-muted-brand leading-relaxed line-clamp-4">{member.subtitle}</p>
+                    <p className="text-xs text-muted-brand leading-relaxed">{member.subtitle}</p>
                   )}
                 </div>
               </StaggerItem>

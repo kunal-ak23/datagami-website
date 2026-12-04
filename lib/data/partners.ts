@@ -26,38 +26,13 @@ export const universityPartners: Partner[] = [
   { name: 'Marwadi University', logo: '/images/logos/universities/marwadi.png', website: 'https://www.marwadiuniversity.ac.in/' },
   { name: 'MGM University', logo: '/images/logos/universities/mgm.png', website: 'https://www.mgmu.ac.in/' },
   { name: 'Pillai University', logo: '/images/logos/universities/pillai.png' },
-  { name: 'Bharatiya Vidyapeeth University', logo: '/images/logos/universities/bharati-vidyapeeth.png', website: 'https://www.bvuniversity.edu.in/' },
+  { name: 'Bharati Vidyapeeth', logo: '/images/logos/universities/bharati-vidyapeeth.webp', website: 'https://www.bvuniversity.edu.in/' },
   { name: 'Sankalchand Patel University', logo: '/images/logos/universities/sankalchand-patel.png' },
   { name: 'Kaveri University', logo: '/images/logos/universities/kaveri.svg' },
   { name: 'Amity University, Chandigarh', logo: '/images/logos/universities/amity-chandigarh.jpeg' },
   { name: 'University of Wollongong', logo: '/images/logos/universities/wollongong.png', website: 'https://www.uow.edu.au/india/' },
   { name: 'Guru Nanak University', logo: '/images/logos/universities/guru-nanak.png', website: 'https://gnuindia.org/' },
   { name: 'Medicaps University', logo: '/images/logos/universities/medicaps.png', website: 'https://www.medicaps.ac.in/' },
-]
-
-// AAFM hiring-partner network — shared across all FinLEARN integrated programs.
-export const placementPartners: Partner[] = [
-  { name: 'Aditya Birla', logo: '/images/recruiters/aditya-birla.jpeg' },
-  { name: 'Motilal Oswal', logo: '/images/recruiters/motilal-oswal.jpeg' },
-  { name: 'Angel Broking', logo: '/images/recruiters/angel-broking.jpeg' },
-  { name: 'Edelweiss', logo: '/images/recruiters/edelweiss.jpeg' },
-  { name: 'Indiabulls', logo: '/images/recruiters/indiabulls.jpeg' },
-  { name: 'Karvy', logo: '/images/recruiters/karvy.jpeg' },
-  { name: 'Anand Rathi', logo: '/images/recruiters/anand-rathi.jpeg' },
-  { name: 'Bonanza', logo: '/images/recruiters/bonanza.jpeg' },
-  { name: 'ASK', logo: '/images/recruiters/ask.jpeg' },
-  { name: 'Ambit', logo: '/images/recruiters/ambit.jpeg' },
-  { name: 'Bharti AXA', logo: '/images/recruiters/bharti-axa.jpeg' },
-  { name: 'Principal PNB', logo: '/images/recruiters/principal-pnb.jpeg' },
-  { name: 'deVere Group', logo: '/images/recruiters/devere-group.jpeg' },
-  { name: 'NJ Group', logo: '/images/recruiters/nj-group.jpeg' },
-  { name: 'iFAST', logo: '/images/recruiters/ifast.jpeg' },
-  { name: 'IFAN', logo: '/images/recruiters/ifan.jpeg' },
-  { name: 'L&T', logo: '/images/recruiters/lt.jpeg' },
-  { name: 'Alpha Capital', logo: '/images/recruiters/alpha-capital.jpeg' },
-  { name: 'Asit C Mehta', logo: '/images/recruiters/asit-c-mehta.jpeg' },
-  { name: 'Latin Manharlal', logo: '/images/recruiters/latin-manharlal.jpeg' },
-  { name: 'Brokers Forum', logo: '/images/recruiters/brokers-forum.jpeg' },
 ]
 
 export const collaborators: Partner[] = [

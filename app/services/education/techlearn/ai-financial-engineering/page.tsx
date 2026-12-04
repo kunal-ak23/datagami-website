@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AI & Financial Engineering | TechLEARN by Datagami",
     description:
-      "AI + Finance fusion for Quant, FinTech and Risk careers — ML through GenAI paired with markets, derivatives, risk and valuation.",
+      "AI + Finance fusion for Quant, FinTech and Risk careers: ML through GenAI paired with markets, derivatives, risk and valuation.",
     images: ["/images/hero/hero-techlearn.png"],
   },
 }
@@ -50,13 +50,13 @@ const tracks = [
   {
     icon: <Workflow className="size-7 text-brand" />,
     title: "Fusion Courses",
-    description: "Where the two tracks meet — applying AI to real financial data and decisions.",
+    description: "Where the two tracks meet, applying AI to real financial data and decisions.",
     items: ["Time-series analysis for markets", "Big data analytics for finance", "AI in financial services", "Credit-risk modelling & scorecards", "Graph AI & network finance"],
   },
 ]
 
 const journey = [
-  { num: "01", title: "Foundations", description: "What is AI / what is finance — Python, AI landscape, financial markets and investment basics." },
+  { num: "01", title: "Foundations", description: "What is AI / what is finance: Python, AI landscape, financial markets and investment basics." },
   { num: "02", title: "Maths & Data Bedrock", description: "Statistics & probability, SQL, accounting and the economic/financial system." },
   { num: "03", title: "Core ML + Instruments", description: "Deep learning, feature engineering, securities markets, equity and debt instruments." },
   { num: "04", title: "First Fusion + Derivatives", description: "Analytics on financial data, time-series forecasting, futures, options and fixed income." },
@@ -89,7 +89,7 @@ const careerPath = [
 ]
 
 const courseSchema = generateCourseSchema({
-  name: "AI & Financial Engineering — TechLEARN by Datagami",
+  name: "AI & Financial Engineering | TechLEARN by Datagami",
   description:
     "An AI + Finance fusion specialisation for Quant, FinTech and Risk careers, embeddable into any IT degree, with a clear fresher-to-leadership career path.",
   url: "/services/education/techlearn/ai-financial-engineering",
@@ -114,13 +114,13 @@ export default function AIFinancialEngineeringPage() {
 
       <HeroDark
         heading="AI & Financial Engineering"
-        subtitle="An AI + Finance fusion — two AI and two finance courses each stage — sequenced so every course builds on the last and culminates in interview-ready skills for Quant, AI/ML and FinTech roles."
+        subtitle="An AI + Finance fusion (two AI and two finance courses each stage) sequenced so every course builds on the last and culminates in interview-ready skills for Quant, AI/ML and FinTech roles."
         accentColor="text-brand"
         badgeText="Integrated Specialisation · AI + FinTech"
         stats={heroStats}
         ctaText="Talk to Us"
         ctaHref="/contact"
-        backgroundImage="/images/hero/hero-techlearn.png"
+        backgroundImage="/images/site/ai-financial-engineering-desktop.jpg"
       />
 
       {/* Integrate band */}
@@ -132,7 +132,7 @@ export default function AIFinancialEngineeringPage() {
                 <GraduationCap className="size-7 text-brand" />
               </div>
               <p className="text-muted-brand">
-                <span className="font-semibold text-dark">Integrates into any IT degree.</span> Embed this specialisation as a credit-aligned track within a <span className="font-medium text-dark">BSc, BCA, B.Tech, MCA</span> or any IT-related program — or run it standalone.
+                <span className="font-semibold text-dark">Integrates into any IT degree.</span> Embed this specialisation as a credit-aligned track within a <span className="font-medium text-dark">BSc, BCA, B.Tech, MCA</span> or any IT-related program, or run it standalone.
               </p>
             </div>
           </FadeIn>
@@ -168,10 +168,10 @@ export default function AIFinancialEngineeringPage() {
       </section>
 
       {/* Journey */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="The learning journey" description="Each stage builds on prior knowledge — from foundations to a deployable capstone." />
+            <SectionHeader title="The learning journey" description="Each stage builds on prior knowledge, from foundations to a deployable capstone." />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {journey.map((j) => (
@@ -188,10 +188,10 @@ export default function AIFinancialEngineeringPage() {
       </section>
 
       {/* Where freshers start */}
-      <section className="py-16 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 bg-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="Where freshers start" description="Entry-level roles a graduate can target straight out of the program — across analytics, quant, risk, AI and FinTech, at banks, NBFCs, funds and product companies." />
+            <SectionHeader title="Where freshers start" description="Entry-level roles a graduate can target straight out of the program, across analytics, quant, risk, AI and FinTech, at banks, NBFCs, funds and product companies." />
           </FadeIn>
           <StaggerChildren className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             {careers.map((c) => (
@@ -210,7 +210,7 @@ export default function AIFinancialEngineeringPage() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <SectionHeader title="Your career path" description="Where this specialisation can take you over the years — from your first analyst role to senior quant, AI and leadership positions." />
+            <SectionHeader title="Your career path" description="Where this specialisation can take you over the years, from your first analyst role to senior quant, AI and leadership positions." />
           </FadeIn>
           <StaggerChildren className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {careerPath.map((s, i) => (
@@ -234,7 +234,7 @@ export default function AIFinancialEngineeringPage() {
           </StaggerChildren>
           <FadeIn>
             <p className="text-center text-xs text-muted-brand mt-8 max-w-3xl mx-auto">
-              Indicative progression in India — pace varies with performance, certifications (CFA, FRM) and employer. Roles span banks, NBFCs, funds, FinTechs and product companies.
+              Indicative progression in India. Pace varies with performance, certifications (CFA, FRM) and employer. Roles span banks, NBFCs, funds, FinTechs and product companies.
             </p>
           </FadeIn>
         </div>
