@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
-import { AafmHero, Block, CheckList, InfoCards, aafmCard } from "@/components/sections/aafm-blocks"
+import { AafmHero, ProgramPartnerLogos, Block, CheckList, InfoCards, aafmCard } from "@/components/sections/aafm-blocks"
 import { CTASection } from "@/components/sections/cta-section"
 import { FAQSection } from "@/components/sections/faq-section"
 import { generateItemListSchema } from "@/lib/schemas/item-list"
@@ -69,6 +69,7 @@ export default function AafmPage() {
               <div className="p-6">
                 <p className="text-sm font-semibold text-brand">{p.level} · {p.duration}</p>
                 <h3 className="text-xl font-semibold text-dark mt-1 mb-2">{p.name}</h3>
+                <ProgramPartnerLogos partners={p.partners} />
                 <p className="text-sm text-muted-brand mb-4">{p.summary}</p>
                 <span className="text-sm font-medium text-brand">See the program &rarr;</span>
               </div>

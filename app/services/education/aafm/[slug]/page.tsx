@@ -79,6 +79,7 @@ export default async function AafmProgramPage({ params }: Props) {
         subtitle={program.summary}
         image={program.heroImage}
         stats={program.stats}
+        partners={program.partners}
       />
 
       <Block title="Program overview" description={program.overview}>
@@ -114,7 +115,7 @@ export default async function AafmProgramPage({ params }: Props) {
       </Block>
 
       {program.experience && (
-        <Block title="Internships and major projects">
+        <Block title="Internship and major projects">
           <InfoCards
             items={program.experience}
             columns={program.experience.length === 3 ? "md:grid-cols-3" : undefined}
