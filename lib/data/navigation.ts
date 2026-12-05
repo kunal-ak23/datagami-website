@@ -40,7 +40,7 @@ export const mainNav: NavItem[] = [
     label: 'Products',
     href: '/services/products',
     children: [
-      { label: 'EduDron LMS', href: '/services/products/edudron-lms', description: 'Learning management system' },
+      { label: 'EduDron LMS', href: '/services/products/edudron', description: 'Learning management system' },
       { label: 'Total ERP', href: '/services/products/total-erp', description: 'Enterprise resource planning' },
     ],
   },
@@ -82,6 +82,6 @@ export const footerPrograms: FooterLink[] = [
   { label: 'TechLEARN', href: '/services/education/techlearn' },
   { label: 'IBM ICE', href: '/services/education/ibm-ice' },
   { label: 'Clinomic', href: '/services/education/clinomic' },
-  { label: 'EduDron LMS', href: '/services/products/edudron-lms' },
+  { label: 'EduDron LMS', href: '/services/products/edudron' },
   { label: 'Total ERP', href: '/services/products/total-erp' },
 ]

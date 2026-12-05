@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/services/products/edudron-lms",
+        destination: "/services/products/edudron",
+        permanent: true,
+      },
+      {
         source: "/images/gallery/:path*",
         destination: "https://datagamiwebmedia.blob.core.windows.net/gallery/:path*",
         permanent: true,
@@ -72,22 +77,22 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/services/software/sineap-lms",
-        destination: "/services/products/edudron-lms",
+        destination: "/services/products/edudron",
         permanent: true,
       },
       {
         source: "/services/software/sineapp-lms",
-        destination: "/services/products/edudron-lms",
+        destination: "/services/products/edudron",
         permanent: true,
       },
       {
         source: "/services/products/sineap-lms",
-        destination: "/services/products/edudron-lms",
+        destination: "/services/products/edudron",
         permanent: true,
       },
       {
         source: "/services/products/sineapp-lms",
-        destination: "/services/products/edudron-lms",
+        destination: "/services/products/edudron",
         permanent: true,
       },
       {

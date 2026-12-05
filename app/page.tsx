@@ -128,7 +128,7 @@ const featureRows = [
       { v: "7", l: "tailored login types" },
       { v: "10×", l: "faster course build" },
     ],
-    href: "/services/products/edudron-lms",
+    href: "/services/products/edudron",
     cta: "Explore EduDron",
     image: "/images/site/edudron-lms-mobile.jpg",
     imageAlt: "EduDron AI-powered learning platform",
