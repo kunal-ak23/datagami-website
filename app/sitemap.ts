@@ -27,7 +27,7 @@ const staticPaths = [
   '/services/hiring/consulting',
   '/services/hiring/student-placement',
   '/services/hiring/talent-acquisition',
-  '/services/products/edudron-lms',
+  '/services/products/edudron',
   '/services/products/total-erp',
   '/services/software/enterprise-solutions',
 ] as const

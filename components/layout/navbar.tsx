@@ -39,7 +39,7 @@ const servicesDropdown = [
   {
     category: "Products",
     items: [
-      { label: "EduDron LMS", href: "/services/products/edudron-lms" },
+      { label: "EduDron LMS", href: "/services/products/edudron" },
       { label: "Total ERP", href: "/services/products/total-erp" },
     ],
   },

@@ -24,9 +24,10 @@ export const metadata: Metadata = {
   description:
     "A secure, white-label university LMS with AI course authoring, proctored exams, analytics, digital credentials, career mapping and an integrated jobs portal.",
   alternates: {
-    canonical: "https://www.datagami.in/services/products/edudron-lms",
+    canonical: "https://www.datagami.in/services/products/edudron",
   },
   openGraph: {
+    url: "https://www.datagami.in/services/products/edudron",
     title: "EduDron LMS - Multi-Tenant Learning, Assessment & Placement Platform",
     description:
       "One white-label platform for the entire learner journey: AI authoring, proctored exams, reports & analytics, verified credentials, simulations, career mapping, and an integrated jobs portal.",
@@ -330,8 +331,8 @@ export default function EduDronLmsPage() {
         accentColor="text-brand"
         badgeText="AI-Powered LMS"
         stats={heroStats}
-        ctaText="Request a Demo"
-        ctaHref="/contact"
+        ctaText="Visit edudron.com"
+        ctaHref="https://edudron.com"
         backgroundImage="/images/site/edudron-lms-desktop.jpg"
         align="center"
         logoSrc="/images/edudron-lms/logo.png"
