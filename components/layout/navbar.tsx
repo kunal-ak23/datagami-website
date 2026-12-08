@@ -83,7 +83,7 @@ export function Navbar() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link href="/" aria-label="Datagami home — Lead Digital Technology" className="cursor-pointer shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
-          <HeaderBrand priority />
+          <HeaderBrand />
         </Link>
 
         {/* Desktop nav links */}
