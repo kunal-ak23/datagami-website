@@ -419,3 +419,47 @@ and the user approves before anything goes live.
 - B.Tech, BBA and Wealth Management Masters partner logos: AAFM India, IBM, Datagami.
 - Business & Finance Journalism partner logos: AAFM India, Datagami, Amar Ujala.
 - Do not restore the older internship counts from the source PDFs. Revised internship duration, semester and credits have not been confirmed.
+
+---
+
+# Current Task: Cisco Networking Academy page (approved 8 December 2026)
+
+## Goal
+Add a new program page for Datagami's Cisco Networking Academy partnership, using the approved
+website copy and design preview. Readers: university VCs, chancellors and trustees first, then students.
+All public. Tech stack, hosting, login and database do not change. No new outside services.
+
+## Location and links
+- **New file:** `app/services/education/cisco-networking-academy/page.tsx` → `/services/education/cisco-networking-academy`
+- **Links added:** Services menu (Programs, after IBM ICE) in `components/layout/navbar.tsx`; footer and nav data in
+  `components/layout/footer.tsx` and `lib/data/navigation.ts`; `app/sitemap.ts`. A home page and `/services` card only if approved.
+
+## Look
+Same layout and parts as the IBM ICE page (`HeroDark`, `Breadcrumbs`, `SectionHeader`, `FAQSection`, `CTASection`,
+`FadeIn`, `StaggerChildren`), current theme, light and dark mode, phone and desktop.
+
+## Page sections (from the copy doc)
+1. Hero: "Cisco Networking Academy" + tagline + Partner With Us; stats 28M+ learners worldwide · 7 tracks · 33 certification-aligned courses · 30+ partner universities
+2. Degrees alone don't make graduates job-ready (3 cards)
+3. What sets it apart (3 cards)
+4. Specialisation tracks (7 tracks with key courses and roles)
+5. Integrated into your degree programmes: degree chips, one Cisco course per semester (B.Tech Sem 1–8, 3-year degree Sem 1–6), example pathway
+6. What the programme includes: D2S delivery by certified Datagami experts, ITC/ASC set-up, labs, guest lectures, projects, bootcamps, hackathons, self-paced company prep, EduDron reporting
+7. Globally recognised Cisco credentials + outcomes for students and for the university
+8. FAQs (6)
+9. CTA: Bring Cisco Networking Academy to your institution → Contact
+
+## Images
+Cisco Networking Academy Partner badge and 3 photos from the pitch deck, compressed, in `public/images/cisco-networking-academy/`.
+
+## Content rules
+No fees, prices or "free". No partner university names. University faculty are not certified by Datagami.
+Do not mention 54% or 69 of 128.5 credits.
+
+## Open questions for the owner
+- Stats: site says 30+ universities / 10K+ students; the university proposal says 29+ / 3,000+.
+- The example 8-semester pathway is illustrative; replace with a real mapping or remove.
+
+## Done means
+Page works at the new URL in light and dark mode on phone and desktop, linked from the menu, footer and sitemap;
+build passes; pushed on branch `cisco-networking-academy-page` as a pull request, not merged to `main` or published live.

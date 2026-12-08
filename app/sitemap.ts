@@ -15,6 +15,7 @@ const staticPaths = [
   '/services/education/aafm/bba-global-banking-investment-management',
   '/services/education/aafm/masters-business-finance-journalism',
   '/services/education/aafm/masters-wealth-management-investment-banking',
+  '/services/education/cisco-networking-academy',
   '/services/education/clinomic',
   '/services/education/finlearn',
   '/services/education/ibm-ice',

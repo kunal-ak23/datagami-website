@@ -20,6 +20,7 @@ const programs = [
   { label: 'AAFM Programs', href: '/services/education/aafm' },
   { label: 'TechLEARN', href: '/services/education/techlearn' },
   { label: 'IBM ICE', href: '/services/education/ibm-ice' },
+  { label: 'Cisco Networking Academy', href: '/services/education/cisco-networking-academy' },
   { label: 'Clinomic', href: '/services/education/clinomic' },
 ]
 
