@@ -12,13 +12,18 @@ export function ThemeToggle() {
     const isDark = stored === 'dark' || (!stored && prefersDark)
     setDark(isDark)
     document.documentElement.classList.toggle('dark', isDark)
+
+    const syncTheme = () => setDark(document.documentElement.classList.contains('dark'))
+    window.addEventListener('datagami-theme-change', syncTheme)
+    return () => window.removeEventListener('datagami-theme-change', syncTheme)
   }, [])
 
   function toggle() {
-    const newDark = !dark
+    const newDark = !document.documentElement.classList.contains('dark')
     setDark(newDark)
     document.documentElement.classList.toggle('dark', newDark)
     localStorage.setItem('theme', newDark ? 'dark' : 'light')
+    window.dispatchEvent(new Event('datagami-theme-change'))
   }
 
   return (
