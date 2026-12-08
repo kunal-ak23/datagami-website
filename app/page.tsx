@@ -67,12 +67,12 @@ const pillars = [
 
 const educationPrograms = [
   {
-    title: "FinLEARN",
-    href: "/services/education/finlearn",
-    icon: <GraduationCap className="size-6" />,
-    image: "/images/cards/finlearn-card.jpg",
+    title: "TechLEARN",
+    href: "/services/education/techlearn",
+    icon: <Code className="size-6" />,
+    image: "/images/cards/techlearn-card.png",
     description:
-      "Integrated BFSI & finance degree programs and short-term certifications, in association with AAFM, with a 95% placement rate.",
+      "Industry-ready specialisations in cloud, cyber security, AI, data science and financial engineering. Integrate them into any IT degree.",
   },
   {
     title: "AAFM Programs",
@@ -81,14 +81,6 @@ const educationPrograms = [
     image: "/images/aafm/card-aafm.jpg",
     description:
       "Four finance degree programs with AAFM India, plus a Centre for Financial Excellence on your campus.",
-  },
-  {
-    title: "TechLEARN",
-    href: "/services/education/techlearn",
-    icon: <Code className="size-6" />,
-    image: "/images/cards/techlearn-card.png",
-    description:
-      "Industry-ready specialisations in cloud, cyber security, AI, data science and financial engineering. Integrate them into any IT degree.",
   },
   {
     title: "IBM ICE",
@@ -105,6 +97,14 @@ const educationPrograms = [
     image: "/images/short-term-courses/program-in-action.png",
     description:
       "UGC & NEP 2020-aligned, credit-linked skill courses for UG & PG students: career-ready credentials across 10+ in-demand domains.",
+  },
+  {
+    title: "FinLEARN",
+    href: "/services/education/finlearn",
+    icon: <GraduationCap className="size-6" />,
+    image: "/images/cards/finlearn-card.jpg",
+    description:
+      "Integrated BFSI & finance degree programs and short-term certifications, in association with AAFM, with a 95% placement rate.",
   },
 ]
 
