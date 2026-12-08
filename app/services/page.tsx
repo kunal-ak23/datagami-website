@@ -68,11 +68,11 @@ export default function ServicesPage() {
           <StaggerChildren className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <StaggerItem>
               <ProgramCard
-                title={programs.finlearn.name}
-                description={programs.finlearn.tagline + ": " + programs.finlearn.description}
-                href={programs.finlearn.href}
-                icon={<GraduationCap className="size-6" />}
-                backgroundImage="/images/cards/finlearn-card.jpg"
+                title={programs.techlearn.name}
+                description={programs.techlearn.tagline + ": Integrated specialisations in Cloud & Cyber Security, AI & Financial Engineering, and AI & Data Science, plus short-term courses."}
+                href={programs.techlearn.href}
+                icon={<Monitor className="size-6" />}
+                backgroundImage="/images/cards/techlearn-card.png"
               />
             </StaggerItem>
             <StaggerItem>
@@ -82,15 +82,6 @@ export default function ServicesPage() {
                 href={aafm.href}
                 icon={<GraduationCap className="size-6" />}
                 backgroundImage={aafm.cardImage}
-              />
-            </StaggerItem>
-            <StaggerItem>
-              <ProgramCard
-                title={programs.techlearn.name}
-                description={programs.techlearn.tagline + ": Integrated specialisations in Cloud & Cyber Security, AI & Financial Engineering, and AI & Data Science, plus short-term courses."}
-                href={programs.techlearn.href}
-                icon={<Monitor className="size-6" />}
-                backgroundImage="/images/cards/techlearn-card.png"
               />
             </StaggerItem>
             <StaggerItem>
@@ -118,6 +109,15 @@ export default function ServicesPage() {
                 description="UGC & NEP 2020-aligned, credit-linked skill-based courses for UG & PG students: 10+ domains, 45-hour structured learning, and verifiable credentials."
                 href="/services/education/short-term-courses"
                 icon={<Award className="size-6" />}
+              />
+            </StaggerItem>
+            <StaggerItem>
+              <ProgramCard
+                title={programs.finlearn.name}
+                description={programs.finlearn.tagline + ": " + programs.finlearn.description}
+                href={programs.finlearn.href}
+                icon={<GraduationCap className="size-6" />}
+                backgroundImage="/images/cards/finlearn-card.jpg"
               />
             </StaggerItem>
           </StaggerChildren>

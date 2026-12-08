@@ -28,12 +28,12 @@ const servicesDropdown = [
   {
     category: "Programs",
     items: [
-      { label: "FinLEARN", href: "/services/education/finlearn" },
-      { label: "AAFM Programs", href: "/services/education/aafm" },
       { label: "TechLEARN", href: "/services/education/techlearn" },
+      { label: "AAFM Programs", href: "/services/education/aafm" },
       { label: "IBM ICE", href: "/services/education/ibm-ice" },
       { label: "Clinomic", href: "/services/education/clinomic" },
       { label: "Skill-Based Short-Term Courses", href: "/services/education/short-term-courses" },
+      { label: "FinLEARN", href: "/services/education/finlearn" },
     ],
   },
   {

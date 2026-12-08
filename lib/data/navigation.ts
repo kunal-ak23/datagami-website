@@ -29,11 +29,11 @@ export const mainNav: NavItem[] = [
     label: 'Education',
     href: '/services/education',
     children: [
-      { label: 'FinLEARN', href: '/services/education/finlearn', description: 'BFSI education platform' },
-      { label: 'AAFM Programs', href: '/services/education/aafm', description: 'Finance degree programs' },
       { label: 'TechLEARN', href: '/services/education/techlearn', description: 'Technology training programs' },
+      { label: 'AAFM Programs', href: '/services/education/aafm', description: 'Finance degree programs' },
       { label: 'IBM ICE', href: '/services/education/ibm-ice', description: 'IBM badge programs' },
       { label: 'Clinomic', href: '/services/education/clinomic', description: 'Clinical research education' },
+      { label: 'FinLEARN', href: '/services/education/finlearn', description: 'BFSI education platform' },
     ],
   },
   {
@@ -77,11 +77,11 @@ export const footerQuickLinks: FooterLink[] = [
 ]
 
 export const footerPrograms: FooterLink[] = [
-  { label: 'FinLEARN', href: '/services/education/finlearn' },
-  { label: 'AAFM Programs', href: '/services/education/aafm' },
   { label: 'TechLEARN', href: '/services/education/techlearn' },
+  { label: 'AAFM Programs', href: '/services/education/aafm' },
   { label: 'IBM ICE', href: '/services/education/ibm-ice' },
   { label: 'Clinomic', href: '/services/education/clinomic' },
   { label: 'EduDron LMS', href: '/services/products/edudron' },
   { label: 'Total ERP', href: '/services/products/total-erp' },
+  { label: 'FinLEARN', href: '/services/education/finlearn' },
 ]
