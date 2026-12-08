@@ -1,7 +1,6 @@
 "use client"
 
 import { useState, useCallback } from "react"
-import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Menu, ChevronDown } from "lucide-react"
@@ -14,6 +13,7 @@ import {
   SheetClose,
 } from "@/components/ui/sheet"
 import { ThemeToggle } from "@/components/layout/theme-toggle"
+import { HeaderBrand } from "@/components/layout/header-brand"
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -82,18 +82,12 @@ export function Navbar() {
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="cursor-pointer shrink-0">
-          <Image
-            src="/images/logo/datagami-logo.webp"
-            alt="Datagami - Lead Digital Technology"
-            width={60}
-            height={40}
-            priority
-          />
+        <Link href="/" aria-label="Datagami home — Lead Digital Technology" className="cursor-pointer shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+          <HeaderBrand priority />
         </Link>
 
         {/* Desktop nav links */}
-        <div className="hidden md:flex items-center gap-1">
+        <div className="hidden lg:flex items-center gap-1">
           {navLinks.map((link) =>
             link.hasDropdown ? (
               <div
@@ -170,7 +164,7 @@ export function Navbar() {
         </div>
 
         {/* Desktop CTA + Theme Toggle */}
-        <div className="hidden md:flex items-center gap-2">
+        <div className="hidden lg:flex items-center gap-2">
           <ThemeToggle />
           <Link
             href="/contact#enquiry"
@@ -182,21 +176,16 @@ export function Navbar() {
 
         {/* Mobile hamburger */}
         <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
-          <SheetTrigger className="cursor-pointer md:hidden inline-flex items-center justify-center rounded-md p-2 text-dark hover:bg-muted transition-colors duration-200">
+          <SheetTrigger className="cursor-pointer lg:hidden inline-flex items-center justify-center rounded-md p-2 text-dark hover:bg-muted transition-colors duration-200">
             <Menu className="size-6" />
             <span className="sr-only">Open menu</span>
           </SheetTrigger>
 
           <SheetContent side="right" className="w-[300px] sm:max-w-[300px] p-0">
-            <SheetHeader className="border-b border-border-custom px-4 py-3">
+            <SheetHeader className="border-b border-border-custom px-4 py-3 pr-12">
               <div className="flex items-center justify-between">
                 <SheetTitle>
-                  <Image
-                    src="/images/logo/datagami-logo.webp"
-                    alt="Datagami"
-                    width={50}
-                    height={33}
-                  />
+                  <HeaderBrand />
                 </SheetTitle>
                 <ThemeToggle />
               </div>
