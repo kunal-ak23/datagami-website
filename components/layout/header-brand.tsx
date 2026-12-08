@@ -10,10 +10,10 @@ export function HeaderBrand({ priority = false }: { priority?: boolean }) {
           width={1800}
           height={400}
           sizes="(min-width: 640px) 200px, 180px"
-          className="h-auto w-full brightness-0 dark:brightness-100"
+          className="h-auto w-full brightness-0 [clip-path:inset(0_0_0_33%)] dark:brightness-100"
           priority={priority}
         />
-        {/* Preserve the original gold symbol while the wordmark changes with the theme. */}
+        {/* Keep the symbol separate from the wordmark filter, with stronger gold on white. */}
         <Image
           src="/images/logo/datagami-footer-font.png"
           alt=""
@@ -21,7 +21,7 @@ export function HeaderBrand({ priority = false }: { priority?: boolean }) {
           width={1800}
           height={400}
           sizes="(min-width: 640px) 200px, 180px"
-          className="pointer-events-none absolute inset-0 h-auto w-full [clip-path:inset(0_67%_0_0)]"
+          className="pointer-events-none absolute inset-0 h-auto w-full brightness-75 saturate-125 [clip-path:inset(0_67%_0_0)] dark:brightness-100 dark:saturate-100"
           priority={priority}
         />
       </span>
