@@ -1,0 +1,9 @@
+Lighthouse, local next start on port 3301, 23 Dec 2026. Machine load average 44-118: performance not comparable with live.
+_services_education_ibm-ice-desktop 100 100 100 100 LCP 0.8 s TBT 20 ms CLS 0
+_services_education_ibm-ice-mobile 89 100 100 100 LCP 1.1 s TBT 450 ms CLS 0
+_services_education_techlearn-desktop 100 100 100 100 LCP 0.8 s TBT 10 ms CLS 0
+_services_education_techlearn-mobile 76 100 100 100 LCP 2.9 s TBT 820 ms CLS 0
+_services_products_edudron-desktop 76 100 100 100 LCP 2.3 s TBT 10 ms CLS 0
+_services_products_edudron-mobile 68 100 100 100 LCP 2.5 s TBT 2,030 ms CLS 0
+home-desktop 98 100 100 100 LCP 0.8 s TBT 100 ms CLS 0.002
+home-mobile 71 100 100 100 LCP 2.8 s TBT 1,350 ms CLS 0

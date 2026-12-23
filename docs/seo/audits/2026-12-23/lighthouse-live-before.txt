@@ -1,0 +1,8 @@
+_services_education_ibm-ice-desktop 100 100 100 100 LCP 0.5 s CLS 0 TBT 0 ms
+_services_education_ibm-ice-mobile 85 100 100 100 LCP 2.7 s CLS 0 TBT 460 ms
+_services_education_techlearn-desktop 100 100 100 100 LCP 0.6 s CLS 0 TBT 30 ms
+_services_education_techlearn-mobile 90 100 100 100 LCP 2.6 s CLS 0 TBT 320 ms
+_services_products_edudron-desktop 99 95 100 100 LCP 0.6 s CLS 0 TBT 70 ms
+_services_products_edudron-mobile 78 95 100 100 LCP 2.4 s CLS 0 TBT 870 ms
+home-desktop 97 100 100 100 LCP 0.4 s CLS 0.002 TBT 140 ms
+home-mobile 83 100 0 100 LCP 2.2 s CLS 0 TBT 610 ms
