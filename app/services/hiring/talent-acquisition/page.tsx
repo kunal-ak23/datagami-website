@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { absUrl, graph, jsonLd, ORG_ID, serviceId, webPageId } from "@/lib/seo"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { HeroDark } from "@/components/sections/hero-dark"
 import { SectionHeader } from "@/components/sections/section-header"
@@ -141,23 +142,25 @@ const whyPartner = [
   },
 ]
 
-const serviceSchema = {
-  "@context": "https://schema.org",
+const serviceSchema = graph({
   "@type": "Service",
+  "@id": serviceId("/services/hiring/talent-acquisition"),
+  url: absUrl("/services/hiring/talent-acquisition"),
+  mainEntityOfPage: { "@id": webPageId("/services/hiring/talent-acquisition") },
   "name": "Recruitment & Staffing Services",
   "serviceType": "Recruitment as a Service (RaaS)",
   "description":
     "Recruitment & staffing as a service: permanent, contract, project-based and executive hiring across technology, life sciences, engineering, finance and more, from sourcing to onboarding.",
-  "provider": { "@type": "Organization", "name": "Datagami Technology Services", "url": "https://www.datagami.in" },
+  "provider": { "@id": ORG_ID },
   "areaServed": "IN",
-}
+})
 
 export default function RecruitmentStaffingPage() {
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+        dangerouslySetInnerHTML={{ __html: jsonLd(serviceSchema) }}
       />
 
       {/* Breadcrumbs */}
