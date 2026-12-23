@@ -21,7 +21,7 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: 'BFSI Degree Programs for Universities | FinLEARN',
+  title: 'FinLEARN: BFSI Degree Programs for Universities',
   description:
     'Industry-integrated FinTech, investment banking, wealth management and finance journalism programs for UG and PG degrees, in association with AAFM.',
   alternates: {
@@ -220,7 +220,7 @@ export default function FinLEARNPage() {
       {/* Hero */}
       <HeroDark
         heading="FinLEARN"
-        subtitle="Bridge the gap between academic finance education and industry expectations by integrating our comprehensive Banking, Financial Services & Insurance (BFSI) program into your curriculum."
+        subtitle="FinLEARN is Datagami's banking, financial services and insurance (BFSI) programme for universities: integrated FinTech, investment banking, wealth management and finance journalism programmes for UG and PG degrees, in association with AAFM, plus short-term BFSI certifications."
         accentColor="text-brand"
         badgeText="BFSI & Finance Program Excellence"
         stats={heroStats}

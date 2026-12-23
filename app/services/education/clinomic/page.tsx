@@ -24,9 +24,9 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: 'Clinical Research Training & Placement | Clinomic',
+  title: 'Clinomic Centre for Clinical Research Education',
   description:
-    'Clinomic is a 6-month clinical research training program with placement assistance, covering GCP, data management, regulatory affairs and pharmacovigilance.',
+    'Clinomic Centre for Clinical Research Education: a 6-month clinical research training program covering GCP, data management, regulatory affairs and pharmacovigilance.',
   alternates: {
     canonical: 'https://www.datagami.in/services/education/clinomic',
   },
@@ -128,7 +128,7 @@ export default function ClinomicPage() {
       {/* Hero */}
       <HeroDark
         heading="Clinomic"
-        subtitle="Centre for Clinical Research Education"
+        subtitle="Clinomic Centre for Clinical Research Education runs a 6-month clinical research training programme with Datagami, covering Good Clinical Practice, data management, regulatory affairs and pharmacovigilance, with placement assistance."
         accentColor="text-brand"
         badgeText="6-Month Program"
         stats={stats}

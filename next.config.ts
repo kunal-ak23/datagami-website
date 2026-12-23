@@ -115,6 +115,37 @@ const nextConfig: NextConfig = {
         destination: "/services/software/enterprise-solutions",
         permanent: true,
       },
+      // Old URLs still crawled by Google (Search Console, 23 Dec 2026), each sent to the page that now
+      // carries the same programme or article. URLs with no current equivalent are left as 404.
+      { source: "/programs/techlearn", destination: "/services/education/techlearn", permanent: true },
+      { source: "/programs/clinomic-center", destination: "/services/education/clinomic", permanent: true },
+      { source: "/course/certificate-program-in-bfsi", destination: "/services/education/finlearn", permanent: true },
+      { source: "/services/education", destination: "/services", permanent: true },
+      {
+        source: "/blog/navigating-new-education-policies-a-roadmap-for-universities",
+        destination: "/blog/navigating-education-policies-roadmap",
+        permanent: true,
+      },
+      {
+        source: "/blog/navigating-new-education-policies-a-university-s-guide",
+        destination: "/blog/navigating-new-education-policies",
+        permanent: true,
+      },
+      {
+        source: "/blog/enhancing-student-employability-strategies-for-higher-education",
+        destination: "/blog/enhancing-student-employability-strategies",
+        permanent: true,
+      },
+      {
+        source: "/blog/measuring-impact-demonstrating-value-in-university-industry-partnerships",
+        destination: "/blog/measuring-impact-university-industry-partnerships",
+        permanent: true,
+      },
+      {
+        source: "/blog/leveraging-edtech-for-transformative-learning-experiences",
+        destination: "/blog/leveraging-edtech-transformative-learning",
+        permanent: true,
+      },
       {
         source: "/contact-us",
         destination: "/contact",
