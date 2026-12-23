@@ -3,88 +3,42 @@ import Link from "next/link"
 import { HeroMinimal } from "@/components/sections/hero-minimal"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { BlogCard } from "@/components/cards/blog-card"
-import { prisma } from "@/lib/db"
+import { visibleBlogEntries } from "@/lib/blog-posts"
+import { breadcrumbJsonLd, graph, jsonLd, webPageJsonLd } from "@/lib/seo"
 
 import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const dynamic = "force-dynamic"
 
+const description =
+  "Articles from Datagami for universities and employers in India: degree-integrated programmes, skill courses, campus platforms, placements and hiring."
+
 export const metadata: Metadata = {
   title: "Higher Education & EdTech Insights",
-  description:
-    "Stay informed with expert insights on education technology, policy implementation, industry collaboration, and career readiness strategies for higher education.",
+  description,
   alternates: {
     canonical: "https://www.datagami.in/blog",
   },
   openGraph: {
-    title: "Blog - Insights on EdTech, Policy & Industry Collaboration",
-    description:
-      "Stay informed with expert insights on education technology, policy implementation, industry collaboration, and career readiness strategies for higher education.",
+    title: "Datagami Blog: Higher Education, Skills and Hiring",
+    description,
     images: ["/images/hero/hero-students-collaborating.png"],
   },
 }
 
+const pageGraph = graph(
+  webPageJsonLd({ path: "/blog", name: "Blog | Datagami", type: "CollectionPage", description }),
+  breadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Blog", path: "/blog" },
+  ]),
+)
+
 const categories = ["All", "Technology", "Education", "Finance", "Careers"] as const
 
-// Static fallback data used when no posts exist in the database
-const staticFeaturedPost = {
-  title: "The Future of EdTech in India",
-  category: "Technology",
-  excerpt:
-    "How artificial intelligence, cloud computing, and digital-first curricula are reshaping higher education across India, and what institutions need to do to stay ahead.",
-  date: "March 10, 2026",
-  slug: "#",
-}
-
-const staticBlogPosts = [
-  {
-    title: "How UPI is Transforming Financial Literacy",
-    category: "Finance",
-    excerpt:
-      "The UPI revolution isn't just about payments. It's creating an unprecedented opportunity to build financial literacy from the ground up.",
-    date: "February 28, 2026",
-    slug: "#",
-    imageSrc: "/images/blog/upi-fintech.png",
-  },
-  {
-    title: "Building Industry-Ready Graduates",
-    category: "Education",
-    excerpt:
-      "Universities that align curricula with employer expectations see dramatically better placement rates. Here's the playbook.",
-    date: "February 15, 2026",
-    slug: "#",
-    imageSrc: "/images/blog/career-readiness.png",
-  },
-  {
-    title: "Cloud Computing Career Paths in 2026",
-    category: "Careers",
-    excerpt:
-      "From cloud architect to DevOps engineer: the most in-demand cloud roles and the certifications that matter.",
-    date: "January 30, 2026",
-    slug: "#",
-    imageSrc: "/images/blog/cloud-computing-careers.png",
-  },
-  {
-    title: "Why LMS Adoption Fails (And How to Fix It)",
-    category: "Technology",
-    excerpt:
-      "Most learning management system rollouts fall short. We break down the five root causes and proven strategies for successful adoption.",
-    date: "January 18, 2026",
-    slug: "#",
-  },
-  {
-    title: "Clinical Research as a Career: A Complete Guide",
-    category: "Careers",
-    excerpt:
-      "Clinical research is one of the fastest-growing career paths in India. Here's everything you need to know to get started.",
-    date: "January 5, 2026",
-    slug: "#",
-  },
-]
-
 function formatDate(date: Date) {
-  return new Intl.DateTimeFormat("en-US", {
+  return new Intl.DateTimeFormat("en-IN", {
     year: "numeric",
     month: "long",
     day: "numeric",
@@ -93,18 +47,13 @@ function formatDate(date: Date) {
 }
 
 export default async function BlogPage() {
-  const posts = await prisma.blogPost.findMany({
-    where: { status: "PUBLISHED" },
-    orderBy: { publishedAt: "desc" },
-    include: { author: { select: { name: true } } },
-  })
-
-  const hasDbPosts = posts.length > 0
-  const featuredPost = hasDbPosts ? posts[0] : null
-  const gridPosts = hasDbPosts ? posts.slice(1) : null
+  const posts = await visibleBlogEntries()
+  const featuredPost = posts[0] ?? null
+  const gridPosts = posts.slice(1)
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(pageGraph) }} />
       <HeroMinimal image="/images/site/blog-desktop.jpg"
         heading="Blog"
         subtitle="Insights on education technology and digital transformation"
@@ -139,7 +88,7 @@ export default async function BlogPage() {
         </section>
 
         {/* Featured Post */}
-        {hasDbPosts && featuredPost ? (
+        {featuredPost ? (
           <section className="pb-12">
             <FadeIn>
               <Link
@@ -148,8 +97,8 @@ export default async function BlogPage() {
               >
                 <div className="md:w-1/2">
                   <img
-                    src={featuredPost.featuredImage || "/images/blog/future-edtech.png"}
-                    alt={featuredPost.featuredImageAlt || featuredPost.title}
+                    src={featuredPost.image || "/images/blog/future-edtech.png"}
+                    alt={featuredPost.imageAlt || featuredPost.title}
                     width={640}
                     height={360}
                     className="w-full h-full object-cover aspect-video md:aspect-auto md:min-h-[280px]"
@@ -158,15 +107,12 @@ export default async function BlogPage() {
 
                 <div className="p-8 md:w-1/2 flex flex-col justify-center">
                   <div className="flex items-center gap-3 mb-3">
-                    {featuredPost.category && (
-                      <span className="inline-flex px-3 py-1 rounded-full bg-brand/10 text-brand text-xs font-medium">
-                        {featuredPost.category}
-                      </span>
-                    )}
-                    {featuredPost.publishedAt && (
-                      <span className="text-xs text-muted-brand">
-                        {formatDate(featuredPost.publishedAt)}
-                      </span>
+                    <span className="inline-flex px-3 py-1 rounded-full bg-brand/10 text-brand text-xs font-medium">
+                      {featuredPost.category}
+                    </span>
+                    <span className="text-xs text-muted-brand">{formatDate(featuredPost.date)}</span>
+                    {featuredPost.draft && (
+                      <span className="inline-flex px-2 py-0.5 rounded bg-amber-100 text-amber-900 text-xs font-semibold">Draft</span>
                     )}
                   </div>
                   <h2 className="text-2xl font-bold text-dark mb-3">
@@ -179,69 +125,26 @@ export default async function BlogPage() {
           </section>
         ) : (
           <section className="pb-12">
-            <FadeIn>
-              <Link
-                href={`/blog/${staticFeaturedPost.slug}`}
-                className="block rounded-xl border border-border-custom overflow-hidden hover:shadow-lg transition-shadow duration-200 md:flex"
-              >
-                <div className="md:w-1/2">
-                  <img
-                    src="/images/blog/future-edtech.png"
-                    alt={staticFeaturedPost.title}
-                    width={640}
-                    height={360}
-                    className="w-full h-full object-cover aspect-video md:aspect-auto md:min-h-[280px]"
-                  />
-                </div>
-
-                <div className="p-8 md:w-1/2 flex flex-col justify-center">
-                  <div className="flex items-center gap-3 mb-3">
-                    <span className="inline-flex px-3 py-1 rounded-full bg-brand/10 text-brand text-xs font-medium">
-                      {staticFeaturedPost.category}
-                    </span>
-                    <span className="text-xs text-muted-brand">
-                      {staticFeaturedPost.date}
-                    </span>
-                  </div>
-                  <h2 className="text-2xl font-bold text-dark mb-3">
-                    {staticFeaturedPost.title}
-                  </h2>
-                  <p className="text-body leading-relaxed">{staticFeaturedPost.excerpt}</p>
-                </div>
-              </Link>
-            </FadeIn>
+            <p className="text-body">New articles are on the way. In the meantime, see our <Link href="/services" className="text-brand hover:underline">services</Link>.</p>
           </section>
         )}
 
         {/* Blog Grid */}
         <section className="pb-16">
           <StaggerChildren className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {hasDbPosts && gridPosts
-              ? gridPosts.map((post) => (
-                  <StaggerItem key={post.id}>
-                    <BlogCard
-                      title={post.title}
-                      category={post.category || "General"}
-                      excerpt={post.excerpt || ""}
-                      date={post.publishedAt ? formatDate(post.publishedAt) : ""}
-                      slug={post.slug}
-                      imageSrc={post.featuredImage || undefined}
-                      imageAlt={post.featuredImageAlt || undefined}
-                    />
-                  </StaggerItem>
-                ))
-              : staticBlogPosts.map((post) => (
-                  <StaggerItem key={post.title}>
-                    <BlogCard
-                      title={post.title}
-                      category={post.category}
-                      excerpt={post.excerpt}
-                      date={post.date}
-                      slug={post.slug}
-                      imageSrc={post.imageSrc}
-                    />
-                  </StaggerItem>
-                ))}
+            {gridPosts.map((post) => (
+              <StaggerItem key={post.slug}>
+                <BlogCard
+                  title={post.draft ? `[Draft] ${post.title}` : post.title}
+                  category={post.category}
+                  excerpt={post.excerpt}
+                  date={formatDate(post.date)}
+                  slug={post.slug}
+                  imageSrc={post.image}
+                  imageAlt={post.imageAlt}
+                />
+              </StaggerItem>
+            ))}
           </StaggerChildren>
         </section>
       </div>

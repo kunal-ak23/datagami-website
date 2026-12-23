@@ -328,3 +328,25 @@ h1, h2 {
   outline: 3px solid var(--brand-text);
   outline-offset: 3px;
 }
+
+/* File-based articles (components/blog/article-view.tsx) */
+.article-body .table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.article-body table {
+  min-width: 32rem;
+}
+.article-body figure img {
+  width: 100%;
+  height: auto;
+  background: #ffffff;
+  border: 1px solid var(--color-border-custom, #e5e5e5);
+}
+.article-body .bl-note {
+  border-left: 4px solid #ccd72b;
+  background: rgba(204, 215, 43, 0.08);
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  margin: 1.5rem 0;
+}
