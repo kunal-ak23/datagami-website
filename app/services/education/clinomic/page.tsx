@@ -241,7 +241,7 @@ export default function ClinomicPage() {
                 </div>
               </a>
               <a
-                href="tel:+911234567890"
+                href="tel:+919702934397"
                 className="flex items-center gap-3 text-dark hover:text-brand transition-colors"
               >
                 <div className="w-12 h-12 rounded-full bg-brand/10 flex items-center justify-center text-brand">
@@ -249,7 +249,7 @@ export default function ClinomicPage() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-brand">Phone</p>
-                  <p className="font-semibold">Contact Admissions</p>
+                  <p className="font-semibold">+91 97029 34397</p>
                 </div>
               </a>
             </div>
