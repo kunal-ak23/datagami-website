@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 830" width="720" height="830" role="img" aria-labelledby="t d">
+<title id="t">Six steps to plan a credit-linked skill course</title>
+<desc id="d">A vertical flow: choose courses and their slot, fix hours and credit value, get academic approvals, sign an agreement with any partner, teach and assess, award credits through the Academic Bank of Credits.</desc>
+<rect width="720" height="830" fill="#ffffff"/>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif" fill="#20211F">
+<text x="360" y="46" text-anchor="middle" font-size="24" font-weight="700">Planning a credit-linked skill course</text>
+<rect x="40" y="80" width="640" height="96" rx="14" fill="#ffffff" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="40" y="80" width="12" height="96" rx="4" fill="#CCD72B"/>
+<circle cx="100" cy="128.0" r="26" fill="#CCD72B"/>
+<text x="100" y="136.0" text-anchor="middle" font-size="22" font-weight="700">1</text>
+<text x="146" y="120" font-size="21" font-weight="700">Choose courses and their slot</text>
+<text x="146" y="150" font-size="17">Skill enhancement, minor, value-added or extra credits</text>
+<path d="M100 178 L100 196" stroke="#1A1A1A" stroke-width="3"/>
+<path d="M92 192 L100 202 L108 192 Z" fill="#1A1A1A"/>
+<rect x="40" y="204" width="640" height="96" rx="14" fill="#ffffff" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="40" y="204" width="12" height="96" rx="4" fill="#CCD72B"/>
+<circle cx="100" cy="252.0" r="26" fill="#CCD72B"/>
+<text x="100" y="260.0" text-anchor="middle" font-size="22" font-weight="700">2</text>
+<text x="146" y="244" font-size="21" font-weight="700">Fix hours and credit value</text>
+<text x="146" y="274" font-size="17">Split theory, practical and experiential hours</text>
+<path d="M100 302 L100 320" stroke="#1A1A1A" stroke-width="3"/>
+<path d="M92 316 L100 326 L108 316 Z" fill="#1A1A1A"/>
+<rect x="40" y="328" width="640" height="96" rx="14" fill="#ffffff" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="40" y="328" width="12" height="96" rx="4" fill="#CCD72B"/>
+<circle cx="100" cy="376.0" r="26" fill="#CCD72B"/>
+<text x="100" y="384.0" text-anchor="middle" font-size="22" font-weight="700">3</text>
+<text x="146" y="368" font-size="21" font-weight="700">Get academic approvals</text>
+<text x="146" y="398" font-size="17">Board of Studies, Academic Council, UGC if required</text>
+<path d="M100 426 L100 444" stroke="#1A1A1A" stroke-width="3"/>
+<path d="M92 440 L100 450 L108 440 Z" fill="#1A1A1A"/>
+<rect x="40" y="452" width="640" height="96" rx="14" fill="#ffffff" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="40" y="452" width="12" height="96" rx="4" fill="#CCD72B"/>
+<circle cx="100" cy="500.0" r="26" fill="#CCD72B"/>
+<text x="100" y="508.0" text-anchor="middle" font-size="22" font-weight="700">4</text>
+<text x="146" y="492" font-size="21" font-weight="700">Sign an agreement with any partner</text>
+<text x="146" y="522" font-size="17">An MoU for shared delivery or assessment</text>
+<path d="M100 550 L100 568" stroke="#1A1A1A" stroke-width="3"/>
+<path d="M92 564 L100 574 L108 564 Z" fill="#1A1A1A"/>
+<rect x="40" y="576" width="640" height="96" rx="14" fill="#ffffff" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="40" y="576" width="12" height="96" rx="4" fill="#CCD72B"/>
+<circle cx="100" cy="624.0" r="26" fill="#CCD72B"/>
+<text x="100" y="632.0" text-anchor="middle" font-size="22" font-weight="700">5</text>
+<text x="146" y="616" font-size="21" font-weight="700">Teach and assess</text>
+<text x="146" y="646" font-size="17">Internal, external or joint with industry</text>
+<path d="M100 674 L100 692" stroke="#1A1A1A" stroke-width="3"/>
+<path d="M92 688 L100 698 L108 688 Z" fill="#1A1A1A"/>
+<rect x="40" y="700" width="640" height="96" rx="14" fill="#ffffff" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="40" y="700" width="12" height="96" rx="4" fill="#CCD72B"/>
+<circle cx="100" cy="748.0" r="26" fill="#CCD72B"/>
+<text x="100" y="756.0" text-anchor="middle" font-size="22" font-weight="700">6</text>
+<text x="146" y="740" font-size="21" font-weight="700">Award credits through ABC</text>
+<text x="146" y="770" font-size="17">The university uploads credits to each student's account</text>
+</g></svg>
