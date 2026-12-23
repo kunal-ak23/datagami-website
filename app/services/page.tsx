@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import {
   GraduationCap,
   Monitor,
@@ -56,7 +57,18 @@ export default function ServicesPage() {
           ]}
         />
 
-        {/* ── Education Programs ── */}
+        {/* ── Summary ── */}
+        <section className="pt-8">
+          <p className="max-w-3xl text-body leading-relaxed">
+            Datagami&apos;s services for universities and businesses fall into four groups: degree-integrated
+            education programmes and short-term courses, the EduDron and Total ERP platforms, recruitment,
+            placement and consulting, and custom enterprise software. Each card below links to the full page for
+            that service, and the <Link href="/contact" className="text-brand font-medium hover:underline">contact page</Link>{" "}
+            explains how to start a conversation with the team in Mumbai.
+          </p>
+        </section>
+
+
         <section className="py-16">
           <FadeIn>
             <SectionHeader
