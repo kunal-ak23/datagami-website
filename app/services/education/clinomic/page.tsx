@@ -26,7 +26,7 @@ import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-childr
 export const metadata: Metadata = {
   title: 'Clinomic Centre for Clinical Research Education',
   description:
-    'Clinomic Centre for Clinical Research Education: a 6-month clinical research training program covering GCP, data management, regulatory affairs and pharmacovigilance.',
+    'Clinomic Centre for Clinical Research Education: 6-month clinical research training covering GCP, data management, regulatory affairs and pharmacovigilance.',
   alternates: {
     canonical: 'https://www.datagami.in/services/education/clinomic',
   },
