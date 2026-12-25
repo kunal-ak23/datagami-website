@@ -40,7 +40,7 @@ CP BFSI, AAFM)? How do internships and credits work? What does a Centre for Fina
 | Article idea | Primary source | Status |
 | --- | --- | --- |
 | Questions to ask before launching a BFSI degree with a partner | UGC guidelines on apprenticeship/internship-embedded degrees (2020); UGC CCFUP; BFSI Sector Skill Council | **Draft written** |
-| NISM certifications in a degree: what students sit and when | NISM (nism.ac.in) certification pages | Idea |
+| NISM certifications in a degree: which exams and when | NISM (nism.ac.in) certification pages; Datagami programme pages for the exam schedules | **Draft written** |
 | Business and finance journalism as a degree: what the curriculum covers | Programme page only; no outside source needed | Idea |
 
 ## Cluster 3: Skill courses and clinical research
@@ -97,6 +97,10 @@ contain? How do universities measure the value of industry partnerships? (ranks 
 3. /blog/credit-linked-skill-courses-nep-2020 (cluster 3)
 4. /blog/clinical-research-course-what-it-should-cover (cluster 3)
 5. /blog/permanent-contract-or-contract-to-hire-staffing (cluster 5)
+
+Drafted 25 Dec 2026, on the strength of Keyword Planner volumes (see [keyword-map.md](keyword-map.md)):
+
+6. /blog/nism-certifications-in-a-degree (cluster 2)
 
 ## Standard wording for core facts
 
