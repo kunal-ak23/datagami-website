@@ -12,16 +12,16 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: "Student Placement Services for Colleges",
+  title: "Student Placement and Campus Recruitment Support",
   description:
-    "Comprehensive placement support with 10K+ students placed across 30+ universities. Resume building, interview prep, industry networking, and job matching services.",
+    "Placement support for colleges: campus recruitment drives, resume building, skill assessment, employer matching and interview preparation for graduates.",
   alternates: {
     canonical: "https://www.datagami.in/services/hiring/student-placement",
   },
   openGraph: {
-    title: "Student Placement Services - 10K+ Students Placed Across India",
+    title: "Student Placement and Campus Recruitment Support | Datagami",
     description:
-      "Comprehensive placement support with 10K+ students placed across 30+ universities. Resume building, interview prep, industry networking, and job matching services.",
+      "Placement support for colleges: campus recruitment drives, resume building, skill assessment, employer matching and interview preparation for graduates.",
     images: ["/images/hero/hero-students-collaborating.png"],
   },
 }
@@ -81,8 +81,8 @@ export default function StudentPlacementPage() {
 
       {/* Hero */}
       <HeroFull
-        heading={studentPlacement.name}
-        subtitle={studentPlacement.description}
+        heading="Student Placement & Campus Recruitment"
+        subtitle="Placement services and campus recruitment support that connect programme graduates with employers in BFSI, IT, clinical research and emerging technology. Our placement cell maintains a 95% success rate across programs."
         backgroundImage="/images/site/student-placement-desktop.jpg"
       />
 

@@ -17,16 +17,16 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: "Recruitment & Staffing Services in India",
+  title: "Recruitment Agency in India and Staffing Services",
   description:
-    "Permanent, contract, project-based and executive hiring across IT, life sciences, engineering and finance, from sourcing through onboarding.",
+    "Recruitment agency in India for permanent hiring, contract staffing, IT staffing services, project teams and executive search, from sourcing to onboarding.",
   alternates: {
     canonical: "https://www.datagami.in/services/hiring/talent-acquisition",
   },
   openGraph: {
-    title: "Recruitment & Staffing Services (RaaS) | Datagami",
+    title: "Recruitment Agency in India and Staffing Services | Datagami",
     description:
-      "Recruitment & Staffing as a service: high-caliber professionals across IT, life sciences, engineering, finance and more, from sourcing to onboarding.",
+      "Recruitment agency in India for permanent hiring, contract staffing, IT staffing services, project teams and executive search, from sourcing to onboarding.",
     images: ["/images/hero/hero-talent-acquisition.png"],
   },
 }
@@ -177,8 +177,8 @@ export default function RecruitmentStaffingPage() {
 
       {/* Hero */}
       <HeroDark
-        heading="Recruitment & Staffing"
-        subtitle="Finding the right talent is critical to business success. Datagami delivers specialised recruitment and staffing solutions (Recruitment as a Service) that connect organisations with high-caliber professionals and help you hire faster, smarter and with greater confidence."
+        heading="Recruitment & Staffing Agency in India"
+        subtitle="Datagami is a recruitment agency in India offering talent acquisition services as Recruitment as a Service (RaaS): permanent hiring, contract and temporary staffing, IT staffing for software, data, cloud and cyber security roles, project-based teams and executive search, from sourcing to onboarding."
         accentColor="text-brand"
         badgeText="Recruitment as a Service"
         stats={heroStats}

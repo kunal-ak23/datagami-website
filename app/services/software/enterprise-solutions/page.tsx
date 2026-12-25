@@ -17,16 +17,16 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: "Custom Enterprise Software Development",
+  title: "Custom Software Development Company in India",
   description:
-    "Custom software, AI platforms, multi-tenant SaaS and managed infrastructure for BFSI, higher education and regulated enterprises.",
+    "Datagami is a custom software development company in Mumbai offering managed IT services, AI platforms and multi-tenant SaaS for BFSI and higher education.",
   alternates: {
     canonical: "https://www.datagami.in/services/software/enterprise-solutions",
   },
   openGraph: {
-    title: "Enterprise Software & Digital Solutions | Datagami LLP",
+    title: "Custom Software Development Company in India | Datagami",
     description:
-      "Custom software engineering, AI-enabled platforms, and enterprise infrastructure for institutions that demand control.",
+      "Datagami is a custom software development company in Mumbai offering managed IT services, AI platforms and multi-tenant SaaS for BFSI and higher education.",
     images: ["/images/hero/hero-team-innovation.png"],
   },
 }
@@ -250,8 +250,8 @@ export default function EnterpriseSolutionsPage() {
 
       {/* Hero */}
       <HeroDark
-        heading="Enterprise Software & Digital Solutions"
-        subtitle="Custom software engineering, AI-enabled platforms, and enterprise infrastructure for institutions that demand control. We architect systems. We don't deploy templates."
+        heading="Custom Software Development & Managed IT Services"
+        subtitle="Datagami is a custom software development company for institutions that demand control: custom software engineering, AI-enabled platforms, enterprise infrastructure and managed IT services. We architect systems. We don't deploy templates."
         accentColor="text-brand"
         badgeText="Datagami LLP · Capabilities"
         stats={heroStats}
