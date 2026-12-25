@@ -6,7 +6,9 @@ import {
   AccordionTrigger,
   AccordionContent,
 } from "@/components/ui/accordion"
+import { usePathname } from "next/navigation"
 import { generateFAQSchema } from "@/lib/schemas/faq"
+import { jsonLd } from "@/lib/seo"
 
 interface FAQ {
   question: string
@@ -22,7 +24,8 @@ export function FAQSection({
   faqs,
   title = "Frequently Asked Questions",
 }: FAQSectionProps) {
-  const schema = generateFAQSchema(faqs)
+  const pathname = usePathname() ?? "/"
+  const schema = generateFAQSchema(faqs, pathname === "/" ? "/" : pathname.replace(/\/$/, ""))
 
   return (
     <section className="py-16">
@@ -32,7 +35,7 @@ export function FAQSection({
         </h2>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          dangerouslySetInnerHTML={{ __html: jsonLd(schema) }}
         />
         <Accordion>
           {faqs.map((faq, index) => (

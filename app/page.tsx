@@ -48,7 +48,7 @@ const pillars = [
   {
     icon: <Monitor className="size-7" />,
     title: "Learning Platform",
-    description: "EduDron, an AI-powered LMS that runs the entire learner journey from one platform.",
+    description: "EduDron, Datagami's platform for learning, exams, admissions, campus administration and career guidance.",
     href: "#platform",
   },
   {
@@ -112,26 +112,28 @@ const featureRows = [
   {
     id: "platform",
     eyebrow: "Learning Platform",
-    title: "EduDron: the entire learner journey on one AI-powered platform",
+    title: "EduDron: learning, exams and campus administration on one platform",
     description:
-      "EduDron replaces 3–5 disconnected tools with a single intelligent LMS: AI-built courses, proctored exams, verified certificates, business simulations, career mapping and a built-in jobs portal.",
+      "EduDron, by Datagami, is a platform for Indian colleges and universities covering learning, exams, admissions, campus administration, governance and career guidance. Each institution gets its own branded space on the web, Android and iOS.",
     points: [
-      "AI-assisted course authoring",
-      "Proctored exams (instructor or AI-evaluated)",
-      "Verified digital credentials",
-      "Business simulations & career mapping",
-      "Integrated jobs portal",
-      "White-label, multi-tenant",
+      "AI-assisted course drafts, reviewed by educators",
+      "Exams with webcam invigilation",
+      "Certificates with a public verification page",
+      "RIASEC career-interest test",
+      "Career Bridge 360 jobs portal",
+      "Admissions, fees and governance modules",
     ],
+    // Figures published on edudron.com, as on 7 December 2026.
     stats: [
-      { v: "1", l: "platform replaces 3–5 tools" },
-      { v: "7", l: "tailored login types" },
-      { v: "10×", l: "faster course build" },
+      { v: "9", l: "institutions using EduDron (7 Dec 2026)" },
+      { v: "4,465", l: "learners enrolled (7 Dec 2026)" },
+      { v: "6,630", l: "certificates issued (7 Dec 2026)" },
     ],
+    external: { href: "https://www.edudron.com", label: "Visit edudron.com" },
     href: "/services/products/edudron",
     cta: "Explore EduDron",
     image: "/images/site/edudron-lms-mobile.jpg",
-    imageAlt: "EduDron AI-powered learning platform",
+    imageAlt: "EduDron learning platform on a phone and laptop",
   },
   {
     id: "talent",
@@ -192,7 +194,7 @@ const homeFaqs = [
   {
     question: "What does Datagami offer?",
     answer:
-      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (FinLEARN, AAFM Programs, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron AI-powered learning platform, recruitment & staffing services, and custom enterprise software & digital solutions, for universities, institutions and businesses.",
+      "Datagami is a B2B education-technology and enterprise solutions partner. We deliver degree-integrated education programs (FinLEARN, AAFM Programs, TechLEARN, IBM ICE) and skill-based short-term courses, the EduDron platform for colleges and universities (www.edudron.com), recruitment & staffing services, and custom enterprise software & digital solutions, for universities, institutions and businesses.",
   },
   {
     question: "How many universities does Datagami partner with?",
@@ -360,6 +362,14 @@ export default function Home() {
                       {row.cta}
                       <ArrowRight className="size-5" />
                     </Link>
+                    {row.external && (
+                      <a
+                        href={row.external.href}
+                        className="ml-0 sm:ml-4 mt-3 sm:mt-0 inline-flex items-center gap-2 border border-dark text-dark px-8 py-3 font-semibold hover:bg-background transition-colors"
+                      >
+                        {row.external.label}
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { graph, jsonLd, serviceJsonLd } from "@/lib/seo"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { HeroFull } from "@/components/sections/hero-full"
 import { SectionHeader } from "@/components/sections/section-header"
@@ -52,9 +53,20 @@ const focusAreas = [
   },
 ]
 
+const serviceSchema = graph(
+  serviceJsonLd({
+    path: "/services/hiring/consulting",
+    name: "Strategic Consulting",
+    serviceType: "Education and workforce consulting",
+    description:
+      "Advisory services for educational institutions, government bodies and enterprises that want to design, launch or scale workforce development programmes: discovery, strategy design, pilot execution, and scale and sustain.",
+  }),
+)
+
 export default function ConsultingPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(serviceSchema) }} />
       {/* Breadcrumbs */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Breadcrumbs

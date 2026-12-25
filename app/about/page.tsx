@@ -1,5 +1,7 @@
 import type { Metadata } from "next"
 import Image from "next/image"
+import Link from "next/link"
+import { EDUDRON_SUMMARY, EDUDRON_URL } from "@/lib/seo"
 import { mumbaiOfficeFullAddress } from "@/lib/data/office"
 import { MapPin, Target, Eye, Linkedin } from "lucide-react"
 import { HeroFull } from "@/components/sections/hero-full"
@@ -65,6 +67,10 @@ const aboutFaqs = [
     answer: `Datagami's office is in Mumbai (${mumbaiOfficeFullAddress}), serving universities and businesses across India.`,
   },
   {
+    question: "Is EduDron a Datagami product?",
+    answer: `Yes. ${EDUDRON_SUMMARY} Its product site is www.edudron.com.`,
+  },
+  {
     question: "What is Datagami's mission?",
     answer: "Our mission is to transform education by creating meaningful connections between learning and real-world application, leveraging cutting-edge technology solutions that bridge the skills gap effectively, and ensuring every student graduates with the skills and confidence to thrive.",
   },
@@ -88,6 +94,47 @@ export default function AboutPage() {
             { label: "About Us" },
           ]}
         />
+
+        {/* ── What Datagami does ── */}
+        <section className="pt-8 pb-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-2xl font-bold text-dark mb-4">What does Datagami do?</h2>
+            <p className="text-body leading-relaxed mb-4">
+              Datagami Technology Services Private Limited is a Mumbai-based company that works with
+              universities, institutions and businesses across India. It runs degree-integrated education
+              programmes, builds the EduDron platform for colleges and universities, provides recruitment and
+              staffing, and develops custom enterprise software. Every service is listed on the 
+              <Link href="/services" className="text-brand font-medium underline-offset-2 hover:underline">services page</Link>.
+            </p>
+            <ul className="list-disc pl-5 space-y-2 text-body leading-relaxed">
+              <li>
+                <strong className="text-dark">Education programmes:</strong> 
+                <Link href="/services/education/techlearn" className="text-brand font-medium underline-offset-2 hover:underline">TechLEARN</Link> technology specialisations, 
+                <Link href="/services/education/ibm-ice" className="text-brand font-medium underline-offset-2 hover:underline">IBM ICE</Link>, 
+                <Link href="/services/education/aafm" className="text-brand font-medium underline-offset-2 hover:underline">AAFM finance degrees</Link>, 
+                <Link href="/services/education/finlearn" className="text-brand font-medium underline-offset-2 hover:underline">FinLEARN</Link>, 
+                <Link href="/services/education/clinomic" className="text-brand font-medium underline-offset-2 hover:underline">Clinomic clinical research training</Link> and 
+                <Link href="/services/education/short-term-courses" className="text-brand font-medium underline-offset-2 hover:underline">skill-based short-term courses</Link>.
+              </li>
+              <li>
+                <strong className="text-dark">Platforms:</strong> {EDUDRON_SUMMARY} See 
+                <a href={EDUDRON_URL} className="text-brand font-medium underline-offset-2 hover:underline">edudron.com</a> and the 
+                <Link href="/services/products/edudron" className="text-brand font-medium underline-offset-2 hover:underline">EduDron overview</Link>. Datagami also offers 
+                <Link href="/services/products/total-erp" className="text-brand font-medium underline-offset-2 hover:underline">Total ERP</Link> for higher education.
+              </li>
+              <li>
+                <strong className="text-dark">Hiring and consulting:</strong> 
+                <Link href="/services/hiring/talent-acquisition" className="text-brand font-medium underline-offset-2 hover:underline">recruitment and staffing</Link>, 
+                <Link href="/services/hiring/student-placement" className="text-brand font-medium underline-offset-2 hover:underline">student placement</Link> and 
+                <Link href="/services/hiring/consulting" className="text-brand font-medium underline-offset-2 hover:underline">strategic consulting</Link>.
+              </li>
+              <li>
+                <strong className="text-dark">Enterprise software:</strong> 
+                <Link href="/services/software/enterprise-solutions" className="text-brand font-medium underline-offset-2 hover:underline">custom software, AI-enabled platforms and managed infrastructure</Link>.
+              </li>
+            </ul>
+          </div>
+        </section>
 
         {/* ── Mission & Vision ── */}
         <section className="py-12">

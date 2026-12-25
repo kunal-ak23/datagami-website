@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
 }
 
-const listSchema = generateItemListSchema("AAFM degree programs", aafmPrograms)
+const listSchema = generateItemListSchema("AAFM degree programs", aafmPrograms, aafm.href)
 
 export default function AafmPage() {
   return (

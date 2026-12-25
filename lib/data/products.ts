@@ -13,17 +13,17 @@ export interface Product {
 
 export const edudronLms: Product = {
   name: 'EduDron LMS',
-  tagline: 'AI-powered learning, assessment & placement platform',
+  tagline: 'Learning, exams and campus administration platform',
   href: '/services/products/edudron',
   description:
-    'One AI-powered platform for the entire learner journey: AI-assisted course authoring, proctored exams with instructor or AI evaluation, verified digital credentials, business simulations, psychometric career mapping, deep reports & analytics, and an integrated jobs portal. Seven tailored login types over a single, securely isolated multi-tenant platform.',
+    'EduDron, by Datagami, is a platform for Indian colleges and universities covering learning, exams, admissions, campus administration, governance and career guidance: AI-assisted course drafts reviewed by educators, exams with webcam invigilation, verifiable certificates, a career-interest test and the Career Bridge 360 jobs portal.',
   features: [
-    'AI-Assisted Course Authoring',
-    'Proctored Exams (Instructor or AI Evaluation)',
-    'Reports & Analytics',
-    'Verified Digital Credentials',
-    'Business Simulations & Career Mapping',
-    'White-Label Multi-Tenancy',
+    'AI-Assisted Course Drafts',
+    'Exams with Webcam Invigilation',
+    'Verifiable Certificates',
+    'Career-Interest Test',
+    'Career Bridge 360 Jobs Portal',
+    'Campus Administration Modules',
   ],
   cardImage: '/images/cards/edudron-lms-card.png',
 }

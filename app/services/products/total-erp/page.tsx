@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { absUrl, graph, jsonLd, ORG_ID, softwareId, webPageId } from "@/lib/seo"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { HeroFull } from "@/components/sections/hero-full"
 import { SectionHeader } from "@/components/sections/section-header"
@@ -93,16 +94,18 @@ const steps = [
   },
 ]
 
-const softwareSchema = {
-  "@context": "https://schema.org",
+// No Offer: the site publishes no price for Total ERP.
+const softwareSchema = graph({
   "@type": "SoftwareApplication",
-  "name": "Total ERP",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web",
-  "description": "Comprehensive university management system for academic and administrative operations",
-  "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": "0", "priceCurrency": "INR" },
-  "provider": { "@type": "Organization", "name": "Datagami Technology Services" }
-}
+  "@id": softwareId("/services/products/total-erp"),
+  name: "Total ERP",
+  applicationCategory: "BusinessApplication",
+  operatingSystem: "Web",
+  url: absUrl("/services/products/total-erp"),
+  description: "University management system for academic and administrative operations: admissions, academics, examinations, finance, HR and payroll, budgeting and library management.",
+  publisher: { "@id": ORG_ID },
+  mainEntityOfPage: { "@id": webPageId("/services/products/total-erp") },
+})
 
 const totalErpFaqs = [
   {
@@ -124,7 +127,7 @@ export default function TotalErpPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
+        dangerouslySetInnerHTML={{ __html: jsonLd(softwareSchema) }}
       />
 
       {/* Breadcrumbs */}

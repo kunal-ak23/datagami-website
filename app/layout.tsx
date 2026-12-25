@@ -1,8 +1,8 @@
 import { plusJakartaSans, playfairDisplay } from '@/lib/fonts'
 import type { Metadata } from 'next'
 import './globals.css'
-import { organizationSchema, localBusinessSchemas } from '@/lib/schemas/organization'
-import { websiteSchema } from '@/lib/schemas/website'
+import { siteGraph, jsonLd } from '@/lib/seo'
+import { PageGraph } from '@/components/seo/page-graph'
 import { Navbar } from '@/components/layout/navbar'
 import { Footer } from '@/components/layout/footer'
 
@@ -73,23 +73,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             }
           } catch (e) {}
         `}} />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-        />
-        {localBusinessSchemas.map((schema, i) => (
-          <script
-            key={i}
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-          />
-        ))}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(siteGraph) }} />
+        <link rel="alternate" type="application/rss+xml" title="Datagami blog" href="/blog/feed.xml" />
       </head>
       <body className="font-sans antialiased">
+        <PageGraph />
 
         <Navbar />
         <main className="relative z-[1]">{children}</main>

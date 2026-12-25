@@ -1,6 +1,5 @@
 import Link from "next/link"
 import { ChevronRight } from "lucide-react"
-import { generateBreadcrumbSchema } from "@/lib/schemas/breadcrumbs"
 
 interface BreadcrumbItem {
   label: string
@@ -12,16 +11,10 @@ interface BreadcrumbsProps {
 }
 
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
-  const schemaItems = items
-    .filter((item): item is BreadcrumbItem & { href: string } => !!item.href)
-  const schema = generateBreadcrumbSchema(schemaItems)
-
+  // BreadcrumbList structured data comes from components/seo/page-graph.tsx (registered pages) and the
+  // blog pages, so it always ends with the current URL. This component renders only the visible trail.
   return (
     <nav aria-label="Breadcrumb" className="py-4">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-      />
       <ol className="flex flex-wrap items-center gap-1 text-sm text-muted-brand">
         {items.map((item, i) => {
           const isLast = i === items.length - 1

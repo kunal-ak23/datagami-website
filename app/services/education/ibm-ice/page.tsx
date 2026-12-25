@@ -18,7 +18,7 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: "IBM ICE Program for Universities",
+  title: "IBM ICE: IBM Innovation Centre for Education Programme",
   description:
     "IBM Innovation Centre for Education (IBM ICE) embeds certified technology specialisations, project-based learning and digital badges into university degrees.",
   alternates: {
@@ -164,7 +164,7 @@ export default function IBMICEPage() {
       {/* Hero */}
       <HeroDark
         heading="IBM ICE"
-        subtitle="IBM Innovation Centre for Education: the future is now. Industry-aligned, IBM-certified technology specialisations embedded into your degree programs through Project-Based Learning."
+        subtitle="IBM ICE (IBM Innovation Centre for Education) is a university partnership programme that embeds IBM-certified, industry-aligned technology specialisations into degree programmes through project-based learning and IBM digital badges. Datagami works with universities to set it up and run it."
         accentColor="text-brand"
         badgeText="IBM University Partnership"
         stats={heroStats}

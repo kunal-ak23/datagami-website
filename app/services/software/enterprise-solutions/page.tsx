@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { absUrl, graph, jsonLd, ORG_ID, serviceId, webPageId } from "@/lib/seo"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { HeroDark } from "@/components/sections/hero-dark"
 import { SectionHeader } from "@/components/sections/section-header"
@@ -16,16 +17,16 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: "Custom Enterprise Software Development",
+  title: "Custom Software Development Company in India",
   description:
-    "Custom software, AI platforms, multi-tenant SaaS and managed infrastructure for BFSI, higher education and regulated enterprises.",
+    "Datagami is a custom software development company in Mumbai offering managed IT services, AI platforms and multi-tenant SaaS for BFSI and higher education.",
   alternates: {
     canonical: "https://www.datagami.in/services/software/enterprise-solutions",
   },
   openGraph: {
-    title: "Enterprise Software & Digital Solutions | Datagami LLP",
+    title: "Custom Software Development Company in India | Datagami",
     description:
-      "Custom software engineering, AI-enabled platforms, and enterprise infrastructure for institutions that demand control.",
+      "Datagami is a custom software development company in Mumbai offering managed IT services, AI platforms and multi-tenant SaaS for BFSI and higher education.",
     images: ["/images/hero/hero-team-innovation.png"],
   },
 }
@@ -162,7 +163,7 @@ const principles = [
 const engagementModels = [
   { icon: <Target className="size-6 text-brand" />, title: "Fixed-Scope Project Delivery", description: "Defined deliverables, timelines and outcomes, ideal for bounded transformation projects." },
   { icon: <Users className="size-6 text-brand" />, title: "Dedicated Engineering Teams", description: "Embedded squads operating as an extension of your in-house technology function." },
-  { icon: <CreditCard className="size-6 text-brand" />, title: "SaaS Licensing", description: "Subscription access to Datagami's product platforms: EduDron, Total ERP, and others." },
+  { icon: <CreditCard className="size-6 text-brand" />, title: "SaaS Licensing", description: "Access to Datagami's product platforms, EduDron and Total ERP, with terms agreed per institution." },
   { icon: <Headset className="size-6 text-brand" />, title: "Managed Services Retainer", description: "Ongoing operational management of infrastructure, platforms and continuous improvement." },
   { icon: <RefreshCw className="size-6 text-brand" />, title: "Build–Operate–Transfer (BOT)", description: "We build, operate, and progressively transfer to your team for capability-building engagements." },
 ]
@@ -214,23 +215,25 @@ const capabilitiesIndex = [
   { icon: <Landmark className="size-5 text-brand" />, label: "Industries Served", href: "#industries" },
 ]
 
-const serviceSchema = {
-  "@context": "https://schema.org",
+const serviceSchema = graph({
   "@type": "Service",
+  "@id": serviceId("/services/software/enterprise-solutions"),
+  url: absUrl("/services/software/enterprise-solutions"),
+  mainEntityOfPage: { "@id": webPageId("/services/software/enterprise-solutions") },
   "name": "Enterprise Software & Digital Solutions",
   "serviceType": "Custom software engineering, enterprise infrastructure and AI solutions",
   "description":
     "Custom software engineering, AI-enabled platforms, NOC/SOC enterprise infrastructure, and multi-tenant SaaS for regulated, scale-sensitive institutions.",
-  "provider": { "@type": "Organization", "name": "Datagami LLP", "url": "https://www.datagami.in" },
+  "provider": { "@id": ORG_ID },
   "areaServed": ["IN", "AE", "ZA"],
-}
+})
 
 export default function EnterpriseSolutionsPage() {
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+        dangerouslySetInnerHTML={{ __html: jsonLd(serviceSchema) }}
       />
 
       {/* Breadcrumbs */}
@@ -247,8 +250,8 @@ export default function EnterpriseSolutionsPage() {
 
       {/* Hero */}
       <HeroDark
-        heading="Enterprise Software & Digital Solutions"
-        subtitle="Custom software engineering, AI-enabled platforms, and enterprise infrastructure for institutions that demand control. We architect systems. We don't deploy templates."
+        heading="Custom Software Development & Managed IT Services"
+        subtitle="Datagami is a custom software development company for institutions that demand control: custom software engineering, AI-enabled platforms, enterprise infrastructure and managed IT services. We architect systems. We don't deploy templates."
         accentColor="text-brand"
         badgeText="Datagami LLP · Capabilities"
         stats={heroStats}
@@ -638,7 +641,7 @@ export default function EnterpriseSolutionsPage() {
       <FadeIn>
         <StatsBar
           stats={[
-            { value: "5,000+", label: "Active Learners (EduDron)" },
+            { value: "4,465", label: "Learners enrolled on EduDron (7 Dec 2026)" },
             { value: "Multi", label: "University ERP Deployments" },
             { value: "5+", label: "Years Since 2020" },
             { value: "3", label: "Countries (IN · UAE · ZA)" },

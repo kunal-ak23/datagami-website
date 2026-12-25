@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { absUrl, graph, jsonLd, ORG_ID, serviceId, webPageId } from "@/lib/seo"
 import Breadcrumbs from "@/components/layout/breadcrumbs"
 import { HeroDark } from "@/components/sections/hero-dark"
 import { SectionHeader } from "@/components/sections/section-header"
@@ -16,16 +17,16 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: "Recruitment & Staffing Services in India",
+  title: "Recruitment Agency in India and Staffing Services",
   description:
-    "Permanent, contract, project-based and executive hiring across IT, life sciences, engineering and finance, from sourcing through onboarding.",
+    "Recruitment agency in India for permanent hiring, contract staffing, IT staffing services, project teams and executive search, from sourcing to onboarding.",
   alternates: {
     canonical: "https://www.datagami.in/services/hiring/talent-acquisition",
   },
   openGraph: {
-    title: "Recruitment & Staffing Services (RaaS) | Datagami",
+    title: "Recruitment Agency in India and Staffing Services | Datagami",
     description:
-      "Recruitment & Staffing as a service: high-caliber professionals across IT, life sciences, engineering, finance and more, from sourcing to onboarding.",
+      "Recruitment agency in India for permanent hiring, contract staffing, IT staffing services, project teams and executive search, from sourcing to onboarding.",
     images: ["/images/hero/hero-talent-acquisition.png"],
   },
 }
@@ -141,23 +142,25 @@ const whyPartner = [
   },
 ]
 
-const serviceSchema = {
-  "@context": "https://schema.org",
+const serviceSchema = graph({
   "@type": "Service",
+  "@id": serviceId("/services/hiring/talent-acquisition"),
+  url: absUrl("/services/hiring/talent-acquisition"),
+  mainEntityOfPage: { "@id": webPageId("/services/hiring/talent-acquisition") },
   "name": "Recruitment & Staffing Services",
   "serviceType": "Recruitment as a Service (RaaS)",
   "description":
     "Recruitment & staffing as a service: permanent, contract, project-based and executive hiring across technology, life sciences, engineering, finance and more, from sourcing to onboarding.",
-  "provider": { "@type": "Organization", "name": "Datagami Technology Services", "url": "https://www.datagami.in" },
+  "provider": { "@id": ORG_ID },
   "areaServed": "IN",
-}
+})
 
 export default function RecruitmentStaffingPage() {
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+        dangerouslySetInnerHTML={{ __html: jsonLd(serviceSchema) }}
       />
 
       {/* Breadcrumbs */}
@@ -174,8 +177,8 @@ export default function RecruitmentStaffingPage() {
 
       {/* Hero */}
       <HeroDark
-        heading="Recruitment & Staffing"
-        subtitle="Finding the right talent is critical to business success. Datagami delivers specialised recruitment and staffing solutions (Recruitment as a Service) that connect organisations with high-caliber professionals and help you hire faster, smarter and with greater confidence."
+        heading="Recruitment & Staffing Agency in India"
+        subtitle="Datagami is a recruitment agency in India offering talent acquisition services as Recruitment as a Service (RaaS): permanent hiring, contract and temporary staffing, IT staffing for software, data, cloud and cyber security roles, project-based teams and executive search, from sourcing to onboarding."
         accentColor="text-brand"
         badgeText="Recruitment as a Service"
         stats={heroStats}

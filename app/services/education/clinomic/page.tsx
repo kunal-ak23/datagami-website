@@ -24,16 +24,16 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: 'Clinical Research Training & Placement | Clinomic',
+  title: 'Clinomic: 6-Month Clinical Research Course',
   description:
-    'Clinomic is a 6-month clinical research training program with placement assistance, covering GCP, data management, regulatory affairs and pharmacovigilance.',
+    'Clinomic Centre for Clinical Research Education runs a 6-month clinical research course covering GCP, data management, regulatory affairs and pharmacovigilance.',
   alternates: {
     canonical: 'https://www.datagami.in/services/education/clinomic',
   },
   openGraph: {
-    title: 'Clinomic - Clinical Research & Regulatory Affairs Training | 6 Months',
+    title: 'Clinomic: 6-Month Clinical Research Course | Datagami',
     description:
-      '6-month clinical research education program with 95% placement rate and 500+ placements. Covers GCP, data management, regulatory affairs, and pharmacovigilance.',
+      'Clinomic Centre for Clinical Research Education runs a 6-month clinical research course covering GCP, data management, regulatory affairs and pharmacovigilance.',
     images: ['/images/hero/hero-students-collaborating.png'],
   },
 }
@@ -127,8 +127,8 @@ export default function ClinomicPage() {
 
       {/* Hero */}
       <HeroDark
-        heading="Clinomic"
-        subtitle="Centre for Clinical Research Education"
+        heading="Clinomic Clinical Research Course"
+        subtitle="Clinomic Centre for Clinical Research Education runs a 6-month clinical research course with Datagami for graduates in life sciences, pharmacy, biotechnology and related fields, covering Good Clinical Practice, data management, regulatory affairs and pharmacovigilance, with placement assistance."
         accentColor="text-brand"
         badgeText="6-Month Program"
         stats={stats}
@@ -241,7 +241,7 @@ export default function ClinomicPage() {
                 </div>
               </a>
               <a
-                href="tel:+911234567890"
+                href="tel:+919702934397"
                 className="flex items-center gap-3 text-dark hover:text-brand transition-colors"
               >
                 <div className="w-12 h-12 rounded-full bg-brand/10 flex items-center justify-center text-brand">
@@ -249,7 +249,7 @@ export default function ClinomicPage() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-brand">Phone</p>
-                  <p className="font-semibold">Contact Admissions</p>
+                  <p className="font-semibold">+91 97029 34397</p>
                 </div>
               </a>
             </div>
