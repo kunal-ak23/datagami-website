@@ -24,16 +24,16 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: 'Clinomic Centre for Clinical Research Education',
+  title: 'Clinomic: 6-Month Clinical Research Course',
   description:
-    'Clinomic Centre for Clinical Research Education: 6-month clinical research training covering GCP, data management, regulatory affairs and pharmacovigilance.',
+    'Clinomic Centre for Clinical Research Education runs a 6-month clinical research course covering GCP, data management, regulatory affairs and pharmacovigilance.',
   alternates: {
     canonical: 'https://www.datagami.in/services/education/clinomic',
   },
   openGraph: {
-    title: 'Clinomic - Clinical Research & Regulatory Affairs Training | 6 Months',
+    title: 'Clinomic: 6-Month Clinical Research Course | Datagami',
     description:
-      '6-month clinical research education program with 95% placement rate and 500+ placements. Covers GCP, data management, regulatory affairs, and pharmacovigilance.',
+      'Clinomic Centre for Clinical Research Education runs a 6-month clinical research course covering GCP, data management, regulatory affairs and pharmacovigilance.',
     images: ['/images/hero/hero-students-collaborating.png'],
   },
 }
@@ -127,8 +127,8 @@ export default function ClinomicPage() {
 
       {/* Hero */}
       <HeroDark
-        heading="Clinomic"
-        subtitle="Clinomic Centre for Clinical Research Education runs a 6-month clinical research training programme with Datagami, covering Good Clinical Practice, data management, regulatory affairs and pharmacovigilance, with placement assistance."
+        heading="Clinomic Clinical Research Course"
+        subtitle="Clinomic Centre for Clinical Research Education runs a 6-month clinical research course with Datagami for graduates in life sciences, pharmacy, biotechnology and related fields, covering Good Clinical Practice, data management, regulatory affairs and pharmacovigilance, with placement assistance."
         accentColor="text-brand"
         badgeText="6-Month Program"
         stats={stats}

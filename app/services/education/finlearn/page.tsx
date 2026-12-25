@@ -21,16 +21,16 @@ import { FadeIn } from "@/components/motion/fade-in"
 import { StaggerChildren, StaggerItem } from "@/components/motion/stagger-children"
 
 export const metadata: Metadata = {
-  title: 'FinLEARN: BFSI Degree Programs for Universities',
+  title: 'FinLEARN: BFSI and Banking & Finance Courses',
   description:
-    'Industry-integrated FinTech, investment banking, wealth management and finance journalism programs for UG and PG degrees, in association with AAFM.',
+    'BFSI courses and banking and finance programmes for UG and PG degrees: FinTech, investment banking, wealth management and finance journalism, with AAFM.',
   alternates: {
     canonical: 'https://www.datagami.in/services/education/finlearn',
   },
   openGraph: {
-    title: 'FinLEARN by Datagami - BFSI & Finance Programs | 95% Placement Rate',
+    title: 'FinLEARN: BFSI and Banking & Finance Courses | Datagami',
     description:
-      'Industry-integrated finance programs in FinTech & Investment Banking, Wealth Management, and Business & Finance Journalism. Embed into any UG or PG degree, plus short-term BFSI certifications. In association with AAFM.',
+      'BFSI courses and banking and finance programmes for UG and PG degrees: FinTech, investment banking, wealth management and finance journalism, with AAFM.',
     images: ['/images/site/finlearn-desktop.jpg'],
   },
 }
@@ -219,8 +219,8 @@ export default function FinLEARNPage() {
 
       {/* Hero */}
       <HeroDark
-        heading="FinLEARN"
-        subtitle="FinLEARN is Datagami's banking, financial services and insurance (BFSI) programme for universities: integrated FinTech, investment banking, wealth management and finance journalism programmes for UG and PG degrees, in association with AAFM, plus short-term BFSI certifications."
+        heading="FinLEARN: BFSI Courses and Degree Programmes"
+        subtitle="FinLEARN is Datagami's banking, financial services and insurance (BFSI) programme for universities, in association with AAFM: BFSI courses and banking and finance programmes in FinTech, investment banking, wealth management and finance journalism that sit inside UG and PG degrees, plus short-term BFSI certifications."
         accentColor="text-brand"
         badgeText="BFSI & Finance Program Excellence"
         stats={heroStats}
